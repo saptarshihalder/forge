@@ -81,3 +81,6 @@ The kit saves to the browser's storage. A service worker keeps a copy, so it ope
 ## Hosting
 
 `npm run build` writes `dist/`. Any static host will do, over HTTPS so that the kit can work offline.
+
+For GitHub Pages, open Settings, then Pages, and set the source to GitHub Actions. Every push to `main`
+that passes the checks is then put online.
