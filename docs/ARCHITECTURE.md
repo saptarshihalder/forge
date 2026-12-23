@@ -22,6 +22,17 @@ where each step can run, and which missing one is cheapest to add.
                                     trust, reliability, cash
 ```
 
+For one workshop or one order, a second path uses the same machines and beliefs:
+
+```
+ items.tsv, rates.tsv, materials.tsv
+        |
+   shop.ts      what to make, the range, what to ask first
+     |    \
+ grow.ts   job.ts <--- tender.ts      how to grow; who does what, days, quote
+                                      returns.ts: what a district plan really costs and earns
+```
+
 The engine is plain TypeScript with no dependencies. Node runs it directly, the browser gets the same
 files, and there is no server.
 
@@ -38,6 +49,15 @@ that none has it falls quickly. A visit replaces the guess with a count.
 the usual greedy method can fail badly. But the same fact makes a different exact method possible. For any price
 of money there is a provably best set, and as money gets cheaper the best sets only grow. So the plan
 is a ladder: no rung makes you regret the one below. Proof in the [paper](PAPER.md#the-ladder).
+
+**What to make.** Every item is tried 400 times with different prices, minutes and payment delays. Output stops at
+whichever runs out first: orders, machines, hands or cash. The same trials say which unknown is worth asking about.
+
+**Growing.** Each machine or sum of money is a step that takes as long as the profit needs to pay for it. The quickest way up is a
+shortest path.
+
+**An order.** A tender is read with word and number matching, so it works offline and its mistakes are easy to see. Work is
+split by speed, moves in small lots, and the slowest step sets the pace.
 
 **The seed.** 64 machines and skills, 48 of which matter to this question: buy 16, build 32.
 
@@ -58,13 +78,16 @@ complete an order for a thousand, so never wait for a particular shop.
 WebGL2 shader: shapes become a height map, the height map is lit, and heat spreads through it. Where
 WebGL2 is missing, plain flat drawings stand in.
 
+The kit is one page with a home screen: what to make, plan an order, visit, bills, test, letter. The walkthrough swaps in a made-up
+workshop, saves nothing while it runs, and puts the real records back.
+
 The kit saves to the browser's storage. A service worker keeps a copy, so it opens without signal.
 
 ## Checking it
 
 | Command | What it shows |
 |---|---|
-| `npm test` | 45 tests, including brute force on small cases |
+| `npm test` | 56 tests, including brute force on small cases |
 | `python research/verify.py engine.json` | the engine's answers, recomputed by different methods in Python |
 | `python research/holdout.py` | how well beliefs predict clusters they were not told about |
 | `node research/compare.ts` | the planner against rules of thumb and exhaustive search |

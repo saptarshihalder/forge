@@ -41,6 +41,16 @@ Parliament passed amendments to the MSMED Act in August 2026
 ([government note](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc2026811951101.pdf)).
 Check which parts are in force.
 
+## Selling to the government
+
+Under the public procurement policy for micro and small enterprises, central ministries and public companies
+aim to buy a quarter of their needs from them. Registered small makers are generally exempt from tender fees and
+bid deposits, though not from the security deposit after winning
+([Vikaspedia](https://www.vikaspedia.in/schemesall/schemes-for-entrepreneurs/procurement-and-marketing-support/public-procurement-policy-ppp-for-mses-order-2012),
+[Lok Sabha reply](https://eparlib.nic.in/bitstream/123456789/2970161/1/AS268.pdf)).
+Traders and works contracts can be treated differently. The tender's own terms decide. Sharing one order between
+several workshops may need the buyer's consent, so read the clause on subcontracting.
+
 ## Paying for a shared machine
 
 The central scheme for this is MSE-CDP, which funds Common Facility Centres for clusters

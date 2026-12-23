@@ -9,7 +9,17 @@
 | `data/capabilities.tsv` | 64 machines and skills, with prices to buy, build or borrow | Ours. Planning estimates, good to about 40% either way. |
 | `data/shoptypes.tsv` | What each kind of workshop tends to own | Ours. Judgement, not measurement. |
 | `data/products/*.forge` | 40 products and how each part is made | Ours. Quantities and prices are typical, not quoted. |
+| `data/items.tsv` | 52 things small workshops sell: steps, minutes, weight, price range, monthly sales, search words | Ours. Estimates. Prices come from our cost of making each one plus a margin, so they are not market quotations. |
+| `data/rates.tsv` | Job-work charge, running cost and small-machine price for 47 machines and skills | Ours, set against published [CNC cost guides](https://www.mechhub.in/blog/CNC_Machining_Cost_in_India_2026) and [listings](https://www.dial4trade.com/mechsword-technologies/lathe-cnc-job-work-pdid-8563373.htm), which disagree by a factor of two or more. |
+| `data/materials.tsv` | Price a kilo of 12 materials | Ours. Check locally; steel moves month to month. |
 | `data/national.json` | National plan | Computed by `npm run national`. |
+
+The wage in `engine/shop.ts`, ₹85 an hour, sits a little above the skilled minimum in
+[West Bengal](https://hrinformative.com/west-bengal-minimum-wages-revised-01-july-2026/) and
+[Madhya Pradesh](https://www.keka.com/library/minimum-wages/madhya-pradesh) in late 2026. The ratios in `engine/returns.ts` are from the Annual Survey of Industries,
+[2023-24 by industry](https://mospi.gov.in/uploads/publications_reports/publications_reports1759229789833_2b8ed8ad-314e-46b7-b123-b08cb17f1233_ASI_Summary_Results_2023-24C.pdf) and
+[2024-25 totals](https://www.mospi.gov.in/uploads/publications_reports/publications_reports1790761607830_02ca8547-c087-4c5c-9826-5d58740ee63f_Factsheet_ASI_2024-25.pdf). They describe registered factories, not small
+workshops, which pay less and make less for each worker.
 
 ## What is not known
 

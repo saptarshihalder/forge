@@ -116,12 +116,27 @@ plans between rungs are usually good and occasionally poor. Rungs are always opt
 **What blocks production.** In 79 of 124 districts, the capability most often stopping work is a test or a
 certificate, not a machine tool.
 
-**Howrah.** ₹5 lakh raises expected value added from ₹11.3 to ₹24.7 crore a year, against ₹17.0 crore for cheapest first
+**Howrah.** If every line ran full and sold out, ₹5 lakh would raise value added from ₹11.3 to ₹24.7 crore a year, against ₹17.0 crore for cheapest first
 and ₹16.9 crore for most requested first.
 
-**All districts.** Holding output to what India imported in each category, ₹83.4 crore over 66 districts gives ₹3,366 crore a
-year, up from ₹302 crore, within .54% of the upper bound. Full build-out costs ₹324 crore and gives ₹6,355 crore. That
+**All districts.** Holding output to what India imported in each category, ₹83.4 crore over 66 districts allows ₹3,366 crore a
+year, up from ₹302 crore, within .54% of the upper bound. Full build-out costs ₹324 crore and allows ₹6,355 crore. That
 is about 0.14% of India's manufacturing output ([World Bank](https://api.worldbank.org/v2/country/IND;CHN;VNM/indicator/NV.IND.MANF.ZS?format=json), 2025).
+
+**From ceiling to forecast.** Those figures rank plans. They are not returns: they use our product files' value-added shares, mostly
+near 30%, where official averages for metal products, electrical goods, machinery and vehicles are 17 to 22%
+([ASI 2023-24](https://mospi.gov.in/uploads/publications_reports/publications_reports1759229789833_2b8ed8ad-314e-46b7-b123-b08cb17f1233_ASI_Summary_Results_2023-24C.pdf)),
+and they assume every line sells. `engine/returns.ts` corrects for both. Shares sold, new to India and already owned are our judgement.
+
+| ₹83.4 crore of missing machines, all India | Low | Likely | High |
+|---|---|---|---|
+| Share of possible new sales won | 10% | 30% | 60% |
+| Share of those new to India | 50% | 70% | 85% |
+| Value added per rupee of sales | .15 | .19 | .22 |
+| New value added a year, ₹ crore | 77 | 403 | 1,148 |
+| Ordinary machines and sheds, ₹ crore, once | 158 | 296 | 356 |
+| Stock and unpaid bills, ₹ crore, once | 146 | 439 | 878 |
+| Net present value, ten years at 14%, ₹ crore | 110 | 1,017 | 2,950 |
 
 **Reliability.** 6,000 pieces from 24 simulated small shops, share of orders on time:
 
@@ -134,12 +149,35 @@ is about 0.14% of India's manufacturing output ([World Bank](https://api.worldba
 
 Under about 25 days the single supplier wins. Breakdown rates are assumed.
 
+## One workshop
+
+The same question for a single owner: which of $n$ items to make, given machines $M$, hands, idle share $f$ and cash $c$. For each item we
+try every split of its missing steps between sending out and buying. A month's output is
+
+$$x=\min\Big(d,\ \min_{m}\frac{h_m f}{t_m},\ \frac{H f}{\sum_m t_m},\ \frac{30\,c}{u\,(T_{make}+T_{pay})}\Big),$$
+
+where $d$ is demand, $h_m$ machine hours, $t_m$ hours a piece, $H$ labour hours and $u$ the money spent on a piece. The last term is cash: it returns only
+when the customer pays. Price, steel, minutes, outside charges, rejects, payment days and demand are drawn 400 times from triangles. Items are
+ranked by mean first-year gain after set-up, times the chance that the outside steps can be hired nearby.
+
+**What to ask.** For each unknown $\theta$ of the leading items we estimate $E_\theta[\max_i E(v_i\mid\theta)]-\max_i E(v_i)$ by grouping the trials, and divide by a guessed cost of
+asking. This is the expected value of partial perfect information, for one unknown at a time.
+
+**Growth.** States are sets of added machines, levels of working money and numbers of product lines. An edge costs its price over 60% of current profit, and at least two months.
+Dijkstra's method gives the earliest arrival at every state, over at most five machines picked by gain per rupee. Side-by-side products are chosen greedily, so the path is exact
+only for that rule.
+
+With three lathes, two welding sets, a press, eight people and ₹50,000 in Howrah, the best single product leaves about ₹3,000 a month after wages (one in ten
+worse than -₹300, one in ten better than ₹6,700). If the buyer sends the steel, the best leaves about ₹15,000. All of the item data behind this are our estimates.
+
 ## Limits
 
 - Capabilities are treated as independent within a district. Real shops cluster, so chances for a whole product are likely off in both directions.
-- Having a machine is not having spare hours on it. Capacity, working capital and willingness are not modelled.
+- Having a machine is not having spare hours on it. The district ladder does not model capacity, working capital or willingness. The workshop model below does the first two.
 - Import substitution is an accounting limit on demand, not a forecast that Indian goods win on price.
+- The 52 items, their prices, minutes and monthly sales are estimates. Prices were set from our own costs plus a margin, so they cannot show that any item is unusually profitable.
 - Nothing has been validated in the field.
+- We do not simulate twenty years of growth. Such a model should first reproduce how known districts grew, and we have not collected that history.
 
 ## What would change our minds
 
