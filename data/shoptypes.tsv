@@ -1,40 +1,40 @@
-id	name	core	common	some	rare	labels
-general	Repair and general job shops	weld,turn	shear,drill,wind	bend,panel,braze,tig,powder,fit,frp,slot	stamp,mill,cast.cu,tube,harness,code,grind.surf,bore,rubber,pattern,cast.al,turn.cnc,forge,harden,profile	
-rebuild	Engine rebuilders and crankshaft grinders	bore,hone,grind.cyl	turn,weld,drill	balance,test.p,mill	slot,harden,spring	
-foundry	Iron foundries	cast.fe,pattern	turn,drill,blast,weld	cast.cu,cast.al,bore,powder,ndt,gauge	cast.inv,tool	Foundry
-castforge	Castings and forgings	cast.fe,forge,pattern	turn,drill,harden,blast,weld	bore,mill,cast.al,cast.cu,gear,ndt,shear	carb,induct,cast.inv	Castings & Forging;Castings & Metal Fabrication
-forging	Forging shops	forge,shear	turn,harden,tool,blast	drill,mill,induct,zinc,ndt	carb	Forging
-machinetools	Machine tool makers	turn,drill,mill,fit	bore,grind.cyl,grind.surf,slot,cast.fe,gear,panel	harden,turn.cnc,tool,gauge,pattern,hone,induct	edm,carb,code	Machine Tools
-auto	Auto component makers	turn,turn.cnc,drill,stamp	mill,grind.cyl,tool,weld,zinc,powder,harden,rubber,fit,gauge	gear,forge,die.al,induct,carb,spring,slot,hone,draw,tube,inject,harness,bend,profile,edm,thread,balance,ndt	sinter,smt,cast.inv,chrome	Auto Components;Auto Parts;Auto components
-engg	General engineering	turn,weld,drill,shear	mill,bend,fit,bore,powder,panel	turn.cnc,grind.cyl,grind.surf,profile,stamp,slot,gear,tube,tig,harden,blast,test.p,tool,test.r	balance,hone,edm,ndt,galv,spring	Engineering Equipment;Engineering Cluster;Mechanical Engineering Equipment;Light Engineering;Engineering & Fabrication;Oil Mills Machinery
-fab	Metal fabrication	weld,shear,bend	powder,drill,tube,stamp,fit	profile,turn,tig,blast,zinc,wire	galv,draw,panel	Metal Fabrication;Steel Furniture;Tin Container
-rolling	Steel re-rolling	shear	turn,weld	forge,wire,bore	galv,harden,ndt	Steel Re-rolling;M S Rods
-pumps	Pump, motor and engine makers	turn,drill,fit,cast.fe	wind,pattern,grind.cyl,test.p,test.r,bore,powder,test.e,varnish,cert	lam,die.al,cast.cu,balance,turn.cnc,hone,mill,gear,slot,harden,rubber,panel	induct,magnet,cast.inv,gauge	Power Driven Pumps;Hand Pumpsets;Diesel Engines;Electric Motors
-electrical	Electrical equipment	panel,wind,fit	test.e,shear,bend,stamp,powder,harness,varnish,braze	lam,inject,weld,turn,drill,cert,smt,tool,chrome,magnet,code	pack,pcb,test.r,balance	Electrical Engineering Equipment;Electrical Goods
-electronics	Electronics	smt,harness,fit	test.e,code,panel,inject,cert	pcb,pack,tool,stamp,powder,magnet,braze	extrude,die.al,edm	Electronic Goods
-plastics	Plastic processing	inject	extrude,tool,fit	edm,mill,foam,cert	frp,rubber,chrome	Moulded Plastic Products;Plastic Processing;Plastic Products
-toys	Toy makers	inject,fit	tool,cert	edm,stamp,harness	code,smt	Toys;Toys (Plastic)
-rubber	Rubber goods	rubber	tool	extrude,turn,stamp	foam,inject,test.r	Rubber Goods;Rubber Products
-handtools	Hand and cutting tools	forge,shear,harden	stamp,grind.surf,chrome,turn,drill,tool	zinc,mill,induct,blast,slot,ndt,powder	carb,grind.cyl,cert	Handtools;Cutting Tools;Scissors;Surgical Instruments
-fasteners	Fastener makers	thread,wire	harden,zinc,forge,turn	tool,galv,ndt,shear	carb,induct	Nuts/ Bolts;Industrial Fasteners
-cycle	Bicycle and sewing-machine parts	stamp,turn,fit,shear	tube,braze,weld,chrome,zinc,powder,drill,thread,wire	harden,carb,grind.cyl,forge,cast.fe,tool,rubber,turn.cnc,spring,gear	induct,sinter,die.al	Bicycle Parts;Sewing M/C Components
-locks	Locks and hardware	stamp,drill,cast.cu,fit	turn,spring,chrome,shear,slot,mill	die.al,zinc,tool,powder,cast.inv,wire,harden,cert	edm	Locks;Building Hardware;Sanitary Fittings
-utensils	Utensil makers	draw,shear	stamp,tig,turn,chrome	tool,weld,braze,cast.al	cert,grind.surf	Aluminium Utensils;Brass Utensils;Brass and German Silver Utensils;Bell/Metal Utensils;Stainless Steel Utensils & Cutlery;Steel Utensils;Utensils
-brass	Brass parts and brassware	cast.cu,turn	chrome,drill,braze	turn.cnc,forge,stamp,tool,cast.inv,pattern,harness	gauge	Brass Parts;Brassware;Brass & Gunmetal Statues
-agri	Farm implements	weld,shear,turn,drill	bend,powder,stamp,fit,cast.fe,pattern	harden,profile,gear,balance,forge,tube,blast,test.r,cert	carb,induct,mill	Agricultural Implements;Agriculture Implements;Agriculture Implements and Tractor Trailer;Wheat Threshers
-plating	Electroplaters	zinc,chrome	powder	galv,blast	gauge	Electro Plating;Electroplating;Gold Plating & Imitation Jewellery
-wire	Wire drawers	wire	spring,thread	zinc,galv,wind,harness	extrude	Wire Drawing;Copper Coated Wires
-instruments	Instrument makers	turn,fit,drill	mill,cast.cu,panel,gauge,chrome	smt,code,grind.cyl,grind.surf,powder,test.e,turn.cnc,edm	pcb,cast.inv	Scientific Instruments;Survey Instruments;Weights & Measures
-appliance	Fans, mixers and grinders	wind,fit,turn,test.e	stamp,powder,balance,die.al,inject,varnish,cert,drill,draw	lam,tool,magnet,smt,chrome,grind.cyl,harness,code,cast.al,test.r	sinter	Mixies & Grinders;Wet Grinding Machines;Ceiling Fan;Electric Fan;Electric Fans
-textilem	Textile machinery	turn,drill,mill,fit	cast.fe,gear,grind.cyl,slot,shear,weld,pattern	turn.cnc,harden,carb,chrome,spring,induct,bore,balance,panel,code	sinter	Textile Machinery;Textile Machinery Parts
-bearing	Bearing makers	turn.cnc,grind.cyl,harden,gauge	hone,forge,tool,stamp,turn	grind.surf,carb	sinter	Ball Bearing
-body	Vehicle bodies and rigs	weld,shear,bend	tube,powder,frp,drill,fit,panel	profile,turn,harness,bore,foam,test.p	tig	Rigs
-frp	Fibreglass moulders	frp	fit	foam,powder	tool	Fibre Glass
-sheetwork	Lamps and sheet goods	stamp,shear	draw,bend,braze	chrome,powder,turn,tool	wire	Sheetwork (Globe, Lamp)
-clocks	Clock makers	inject,fit	smt,tool	stamp,harness,cert	code	Wall Clocks
-wood	Wood and furniture		pattern		foam,powder	Wood Product & Furniture;Wooden Furniture;Furniture;Woodwork;Wood Products;Timber Joinery/ Furniture;Plywood/Board/Blackboard
-scrap	Ship breaking and scrap	shear	weld	forge,turn	bore	Ship Breaking
-heavy	Heavy fabrication for power and rail	weld,shear,drill,turn	bend,profile,tig,ndt,blast,bore,powder,fit,test.p,mill	gear,panel,tube,galv,harden,grind.cyl,gauge,balance,wind,varnish,lam,turn.cnc	edm,hone,carb	
-aero	Aerospace and defence machining	turn.cnc,mill,drill,gauge	grind.cyl,grind.surf,edm,tool,bore,chrome,harden,ndt,turn,fit	tig,gear,hone,cast.inv,code,profile,harness,test.r,carb	smt,balance	
-evs	Electric vehicle makers	fit,harness,weld,test.e	pack,tube,powder,panel,code,magnet,smt,test.r,cert	wind,inject,turn.cnc,die.al,bend,frp,profile	pcb,balance	
-cooling	Cooling and refrigeration	gas,shear,bend,fit	braze,foam,powder,panel,test.e,test.p,cert	tube,draw,inject,harness,wind,test.r,tig	smt	
+id	name	core	common	some	rare	labels	name_hi	name_bn
+general	Repair and general job shops	weld,turn	shear,drill,wind	bend,panel,braze,tig,powder,fit,frp,slot	stamp,mill,cast.cu,tube,harness,code,grind.surf,bore,rubber,pattern,cast.al,turn.cnc,forge,harden,profile		मरम्मत और जॉब वर्क	মেরামত ও জব ওয়ার্ক
+rebuild	Engine rebuilders and crankshaft grinders	bore,hone,grind.cyl	turn,weld,drill	balance,test.p,mill	slot,harden,spring		इंजन मरम्मत, क्रैंक ग्राइंडिंग	ইঞ্জিন মেরামত, ক্র্যাঙ্ক গ্রাইন্ডিং
+foundry	Iron foundries	cast.fe,pattern	turn,drill,blast,weld	cast.cu,cast.al,bore,powder,ndt,gauge	cast.inv,tool	Foundry	लोहे की ढलाई	লোহার ঢালাই
+castforge	Castings and forgings	cast.fe,forge,pattern	turn,drill,harden,blast,weld	bore,mill,cast.al,cast.cu,gear,ndt,shear	carb,induct,cast.inv	Castings & Forging;Castings & Metal Fabrication	ढलाई और फोर्जिंग	ঢালাই ও ফোর্জিং
+forging	Forging shops	forge,shear	turn,harden,tool,blast	drill,mill,induct,zinc,ndt	carb	Forging	फोर्जिंग	ফোর্জিং
+machinetools	Machine tool makers	turn,drill,mill,fit	bore,grind.cyl,grind.surf,slot,cast.fe,gear,panel	harden,turn.cnc,tool,gauge,pattern,hone,induct	edm,carb,code	Machine Tools	मशीन टूल	মেশিন টুল
+auto	Auto component makers	turn,turn.cnc,drill,stamp	mill,grind.cyl,tool,weld,zinc,powder,harden,rubber,fit,gauge	gear,forge,die.al,induct,carb,spring,slot,hone,draw,tube,inject,harness,bend,profile,edm,thread,balance,ndt	sinter,smt,cast.inv,chrome	Auto Components;Auto Parts;Auto components	ऑटो पार्ट्स	অটো পার্টস
+engg	General engineering	turn,weld,drill,shear	mill,bend,fit,bore,powder,panel	turn.cnc,grind.cyl,grind.surf,profile,stamp,slot,gear,tube,tig,harden,blast,test.p,tool,test.r	balance,hone,edm,ndt,galv,spring	Engineering Equipment;Engineering Cluster;Mechanical Engineering Equipment;Light Engineering;Engineering & Fabrication;Oil Mills Machinery	जनरल इंजीनियरिंग	জেনারেল ইঞ্জিনিয়ারিং
+fab	Metal fabrication	weld,shear,bend	powder,drill,tube,stamp,fit	profile,turn,tig,blast,zinc,wire	galv,draw,panel	Metal Fabrication;Steel Furniture;Tin Container	फैब्रिकेशन	ফ্যাব্রিকেশন
+rolling	Steel re-rolling	shear	turn,weld	forge,wire,bore	galv,harden,ndt	Steel Re-rolling;M S Rods	स्टील री-रोलिंग	স্টিল রি-রোলিং
+pumps	Pump, motor and engine makers	turn,drill,fit,cast.fe	wind,pattern,grind.cyl,test.p,test.r,bore,powder,test.e,varnish,cert	lam,die.al,cast.cu,balance,turn.cnc,hone,mill,gear,slot,harden,rubber,panel	induct,magnet,cast.inv,gauge	Power Driven Pumps;Hand Pumpsets;Diesel Engines;Electric Motors	पंप, मोटर और इंजन	পাম্প, মোটর ও ইঞ্জিন
+electrical	Electrical equipment	panel,wind,fit	test.e,shear,bend,stamp,powder,harness,varnish,braze	lam,inject,weld,turn,drill,cert,smt,tool,chrome,magnet,code	pack,pcb,test.r,balance	Electrical Engineering Equipment;Electrical Goods	बिजली का सामान	বৈদ্যুতিক সরঞ্জাম
+electronics	Electronics	smt,harness,fit	test.e,code,panel,inject,cert	pcb,pack,tool,stamp,powder,magnet,braze	extrude,die.al,edm	Electronic Goods	इलेक्ट्रॉनिक्स	ইলেকট্রনিক্স
+plastics	Plastic processing	inject	extrude,tool,fit	edm,mill,foam,cert	frp,rubber,chrome	Moulded Plastic Products;Plastic Processing;Plastic Products	प्लास्टिक	প্লাস্টিক
+toys	Toy makers	inject,fit	tool,cert	edm,stamp,harness	code,smt	Toys;Toys (Plastic)	खिलौने	খেলনা
+rubber	Rubber goods	rubber	tool	extrude,turn,stamp	foam,inject,test.r	Rubber Goods;Rubber Products	रबर का सामान	রবারের জিনিস
+handtools	Hand and cutting tools	forge,shear,harden	stamp,grind.surf,chrome,turn,drill,tool	zinc,mill,induct,blast,slot,ndt,powder	carb,grind.cyl,cert	Handtools;Cutting Tools;Scissors;Surgical Instruments	हाथ के औज़ार	হাতের যন্ত্রপাতি
+fasteners	Fastener makers	thread,wire	harden,zinc,forge,turn	tool,galv,ndt,shear	carb,induct	Nuts/ Bolts;Industrial Fasteners	नट-बोल्ट	নাট-বোল্ট
+cycle	Bicycle and sewing-machine parts	stamp,turn,fit,shear	tube,braze,weld,chrome,zinc,powder,drill,thread,wire	harden,carb,grind.cyl,forge,cast.fe,tool,rubber,turn.cnc,spring,gear	induct,sinter,die.al	Bicycle Parts;Sewing M/C Components	साइकिल और सिलाई मशीन के पुर्ज़े	সাইকেল ও সেলাই মেশিনের পার্টস
+locks	Locks and hardware	stamp,drill,cast.cu,fit	turn,spring,chrome,shear,slot,mill	die.al,zinc,tool,powder,cast.inv,wire,harden,cert	edm	Locks;Building Hardware;Sanitary Fittings	ताले और हार्डवेयर	তালা ও হার্ডওয়্যার
+utensils	Utensil makers	draw,shear	stamp,tig,turn,chrome	tool,weld,braze,cast.al	cert,grind.surf	Aluminium Utensils;Brass Utensils;Brass and German Silver Utensils;Bell/Metal Utensils;Stainless Steel Utensils & Cutlery;Steel Utensils;Utensils	बर्तन	বাসনপত্র
+brass	Brass parts and brassware	cast.cu,turn	chrome,drill,braze	turn.cnc,forge,stamp,tool,cast.inv,pattern,harness	gauge	Brass Parts;Brassware;Brass & Gunmetal Statues	पीतल के पुर्ज़े	পিতলের পার্টস
+agri	Farm implements	weld,shear,turn,drill	bend,powder,stamp,fit,cast.fe,pattern	harden,profile,gear,balance,forge,tube,blast,test.r,cert	carb,induct,mill	Agricultural Implements;Agriculture Implements;Agriculture Implements and Tractor Trailer;Wheat Threshers	खेती के औज़ार	কৃষি যন্ত্রপাতি
+plating	Electroplaters	zinc,chrome	powder	galv,blast	gauge	Electro Plating;Electroplating;Gold Plating & Imitation Jewellery	इलेक्ट्रोप्लेटिंग	ইলেক্ট্রোপ্লেটিং
+wire	Wire drawers	wire	spring,thread	zinc,galv,wind,harness	extrude	Wire Drawing;Copper Coated Wires	तार	তার
+instruments	Instrument makers	turn,fit,drill	mill,cast.cu,panel,gauge,chrome	smt,code,grind.cyl,grind.surf,powder,test.e,turn.cnc,edm	pcb,cast.inv	Scientific Instruments;Survey Instruments;Weights & Measures	मापने के यंत्र	মাপার যন্ত্র
+appliance	Fans, mixers and grinders	wind,fit,turn,test.e	stamp,powder,balance,die.al,inject,varnish,cert,drill,draw	lam,tool,magnet,smt,chrome,grind.cyl,harness,code,cast.al,test.r	sinter	Mixies & Grinders;Wet Grinding Machines;Ceiling Fan;Electric Fan;Electric Fans	पंखे, मिक्सर, ग्राइंडर	পাখা, মিক্সার, গ্রাইন্ডার
+textilem	Textile machinery	turn,drill,mill,fit	cast.fe,gear,grind.cyl,slot,shear,weld,pattern	turn.cnc,harden,carb,chrome,spring,induct,bore,balance,panel,code	sinter	Textile Machinery;Textile Machinery Parts	कपड़ा मिल की मशीनें	কাপড়কলের মেশিন
+bearing	Bearing makers	turn.cnc,grind.cyl,harden,gauge	hone,forge,tool,stamp,turn	grind.surf,carb	sinter	Ball Bearing	बेयरिंग	বিয়ারিং
+body	Vehicle bodies and rigs	weld,shear,bend	tube,powder,frp,drill,fit,panel	profile,turn,harness,bore,foam,test.p	tig	Rigs	गाड़ियों की बॉडी	গাড়ির বডি
+frp	Fibreglass moulders	frp	fit	foam,powder	tool	Fibre Glass	फाइबरग्लास	ফাইবারগ্লাস
+sheetwork	Lamps and sheet goods	stamp,shear	draw,bend,braze	chrome,powder,turn,tool	wire	Sheetwork (Globe, Lamp)	शीट मेटल का सामान	শিট মেটালের জিনিস
+clocks	Clock makers	inject,fit	smt,tool	stamp,harness,cert	code	Wall Clocks	घड़ियाँ	ঘড়ি
+wood	Wood and furniture		pattern		foam,powder	Wood Product & Furniture;Wooden Furniture;Furniture;Woodwork;Wood Products;Timber Joinery/ Furniture;Plywood/Board/Blackboard	लकड़ी और फ़र्नीचर	কাঠ ও আসবাব
+scrap	Ship breaking and scrap	shear	weld	forge,turn	bore	Ship Breaking	कबाड़ और जहाज़ तोड़ना	স্ক্র্যাপ ও জাহাজ ভাঙা
+heavy	Heavy fabrication for power and rail	weld,shear,drill,turn	bend,profile,tig,ndt,blast,bore,powder,fit,test.p,mill	gear,panel,tube,galv,harden,grind.cyl,gauge,balance,wind,varnish,lam,turn.cnc	edm,hone,carb		भारी फैब्रिकेशन	ভারী ফ্যাব্রিকেশন
+aero	Aerospace and defence machining	turn.cnc,mill,drill,gauge	grind.cyl,grind.surf,edm,tool,bore,chrome,harden,ndt,turn,fit	tig,gear,hone,cast.inv,code,profile,harness,test.r,carb	smt,balance		हवाई और रक्षा पुर्ज़े	বিমান ও প্রতিরক্ষা পার্টস
+evs	Electric vehicle makers	fit,harness,weld,test.e	pack,tube,powder,panel,code,magnet,smt,test.r,cert	wind,inject,turn.cnc,die.al,bend,frp,profile	pcb,balance		इलेक्ट्रिक गाड़ियाँ	বৈদ্যুতিক গাড়ি
+cooling	Cooling and refrigeration	gas,shear,bend,fit	braze,foam,powder,panel,test.e,test.p,cert	tube,draw,inject,harness,wind,test.r,tig	smt		कूलिंग और फ्रिज	কুলিং ও ফ্রিজ

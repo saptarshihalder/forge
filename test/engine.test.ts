@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { believe, chanceNone } from '../engine/belief.ts';
 import { bootstrap } from '../engine/bootstrap.ts';
-import { bridge, clear, parseDebts, type Debt } from '../engine/clearing.ts';
+import { agree, bridge, circles, clear, parseDebts, type Debt } from '../engine/clearing.ts';
 import { COUPONS, band, judge, unit, type Reading } from '../engine/coupon.ts';
 import { factory, neighbourhood, odds, simulate, type Order } from '../engine/fountain.ts';
 import { km, lgamma, normCdf, rng } from '../engine/num.ts';
@@ -197,4 +197,24 @@ test('debt files are read forgivingly', () => {
   assert.deepEqual(debts, [{ from: 'Sen Foundry', to: 'Das, Works', amount: 120000, ref: 'B-7' }, { from: 'P', to: 'Q', amount: 50, ref: undefined }]);
   assert.equal(errors.length, 2);
   assert.equal(total(debts), 120050);
+});
+
+test('a bill both sides report is counted once, at the smaller figure', () => {
+  const bills = agree([
+    { from: 'Das Pumps', to: 'Roy  Foundry', amount: 90000, by: 'debtor' }, { from: 'das pumps ', to: 'Roy Foundry', amount: 100000, by: 'creditor' },
+    { from: 'Roy Foundry', to: 'Das Pumps', amount: 50000, by: 'debtor' }, { from: 'Roy Foundry', to: 'roy foundry', amount: 5, by: 'debtor' },
+  ]);
+  assert.deepEqual(bills.map((b) => [b.from, b.to, b.amount, b.said]), [['Das Pumps', 'Roy  Foundry', 90000, 'differ'], ['Roy  Foundry', 'Das Pumps', 50000, 'debtor']]);
+});
+
+test('every firm in a circle gives up exactly as much as it is let off', () => {
+  const c = clear([
+    { from: 'a', to: 'b', amount: 90 }, { from: 'b', to: 'c', amount: 120 }, { from: 'c', to: 'a', amount: 70 }, { from: 'c', to: 'd', amount: 10 },
+    { from: 'x', to: 'y', amount: 30 }, { from: 'y', to: 'x', amount: 20 },
+  ]), groups = circles(c);
+  assert.deepEqual(groups.map((g) => g.toSorted().join('')).toSorted(), ['abc', 'xy']);
+  for (const f of groups.flat()) {
+    const off = c.debts.filter((d) => d.from === f).reduce((a, d) => a + d.cleared, 0), up = c.debts.filter((d) => d.to === f).reduce((a, d) => a + d.cleared, 0);
+    assert.ok(off > 0 && Math.abs(off - up) < 0.005, f);
+  }
 });

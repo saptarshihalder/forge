@@ -26,6 +26,8 @@ export type Letter = (typeof LETTERS)[number];
 export interface ShopType {
   id: string;
   name: string;
+  hi: string;
+  bn: string;
   has: Map<string, Letter>;
   labels: string[];
 }
@@ -116,7 +118,7 @@ export function buildWorld(src: Sources): World {
   const capIds = new Set(caps.map((c) => c.id));
 
   const types = new Map(tsv(src.shoptypes).map((r): [string, ShopType] => [r.id, {
-    id: r.id, name: r.name, labels: list(r.labels, ';'),
+    id: r.id, name: r.name, hi: r.name_hi, bn: r.name_bn, labels: list(r.labels, ';'),
     has: new Map(LETTERS.flatMap((l) => list(r[l]).map((c): [string, Letter] => [c, l]))),
   }]));
 

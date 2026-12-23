@@ -35,6 +35,7 @@ export function Days() {
         <p class="stopping">
           <b>When to stop.</b> If 30 doors give fewer than 10 answers, or nobody has signed a notice by day 35, stop and find out why before spending another day.
         </p>
+        <p class="kit-link"><a class="btn" href="field.html">Open the field kit</a> <span>The forms, drawings, notices and letters for all five steps, in English, Hindi and Bangla.</span></p>
       </div>
     </section>
   );

@@ -161,6 +161,7 @@ export function Hero() {
           </p>
           <p class="hero-act">
             <a class="btn" href="#product">See how it works</a>
+            <a class="btn quiet" href="field.html">Open the field kit</a>
           </p>
         </div>
         <div class="hero-map" ref={map} />

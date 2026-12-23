@@ -130,6 +130,49 @@ export function bridge(cleared: Cleared, cash: number): { settled: number; used:
   };
 }
 
+/** One side's word on what is owed. */
+export interface Claim extends Debt {
+  by: 'debtor' | 'creditor';
+}
+export interface Agreed extends Debt {
+  /** who has confirmed it; when the two sides differ, the smaller figure counts */
+  said: 'both' | 'debtor' | 'creditor' | 'differ';
+}
+
+const same = (name: string) => name.trim().replace(/\s+/g, ' ').toLowerCase();
+
+/** Both ends of a bill will often report it. Count it once, at the figure both accept. */
+export function agree(claims: Claim[]): Agreed[] {
+  const spelt = new Map<string, string>(), pairs = new Map<string, { from: string; to: string; debtor?: number; creditor?: number }>();
+  const known = (n: string) => spelt.get(same(n)) ?? (spelt.set(same(n), n.trim()), n.trim());
+  for (const c of claims) {
+    if (!same(c.from) || !same(c.to) || same(c.from) === same(c.to) || !(c.amount > 0)) continue;
+    const id = `${same(c.from)}\n${same(c.to)}`, p = pairs.get(id) ?? { from: known(c.from), to: known(c.to) };
+    p[c.by] = (p[c.by] ?? 0) + c.amount;
+    pairs.set(id, p);
+  }
+  return [...pairs.values()].map(({ from, to, debtor, creditor }) => ({
+    from, to, amount: Math.min(debtor ?? Infinity, creditor ?? Infinity),
+    said: debtor === undefined ? 'creditor' : creditor === undefined ? 'debtor' : debtor === creditor ? 'both' : 'differ',
+  }));
+}
+
+/** Firms joined by cancelled bills. Each group must sign together, or not at all. */
+export function circles(c: Cleared): string[][] {
+  const next = new Map<string, Set<string>>();
+  const join = (a: string, b: string) => next.set(a, (next.get(a) ?? new Set()).add(b));
+  for (const d of c.debts) if (d.cleared > 0) join(d.from, d.to), join(d.to, d.from);
+  const seen = new Set<string>(), out: string[][] = [];
+  for (const start of next.keys()) {
+    if (seen.has(start)) continue;
+    const group = [start];
+    seen.add(start);
+    for (const f of group) for (const g of next.get(f)!) if (!seen.has(g)) seen.add(g), group.push(g);
+    out.push(group);
+  }
+  return out;
+}
+
 /** debtor, creditor, amount[, bill number]. A header row is optional; Rs, commas and quotes are fine. */
 export function parseDebts(csv: string): { debts: Debt[]; errors: string[] } {
   const debts: Debt[] = [], errors: string[] = [];

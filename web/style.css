@@ -355,6 +355,9 @@ input[type='range']::-moz-range-thumb { width: 26px; height: 26px; border-radius
 .steps .cost b { display: block; color: var(--chalk); }
 .stopping { max-width: 46rem; border-top: 1px solid var(--line); padding-top: 18px; font-size: 1.12rem; }
 
+.kit-link { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 28px; }
+.kit-link span { flex: 1 1 260px; }
+
 .limits dl { margin-top: 36px; }
 .limits dl > div { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 6px clamp(20px, 3vw, 48px); padding: 18px 0; border-top: 1px solid var(--line); }
 .limits dt { font-size: 1.35rem; line-height: 1.2; font-weight: 700; font-stretch: 88%; }
