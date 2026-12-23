@@ -100,14 +100,15 @@ class Calendar {
 
 /** `killed[i]` is the day someone shuts shop i. */
 export function simulate(shops: Shop[], order: Order, policy: Policy, seed: number | string, killed: number[] = []): Run {
-  const r = rng(seed);
   const team = policy === 'single' ? [factory(shops)] : shops;
   const cal = team.map((s, i) => new Calendar(s, rng(`${seed}/${i}`), killed[i] ?? NEVER));
   const deliveries: Delivery[] = [];
-  const pace = team.map((s) => s.rate * r.lognormal(0.1));
+  // Every shop has its own luck, so stopping one does not change what happens to the others.
+  const luck = team.map((_, i) => rng(`${seed}/lots/${i}`)), pace = team.map((s, i) => s.rate * luck[i].lognormal(0.1));
   const make = (i: number, from: number, pieces: number) => {
-    const end = cal[i].finish(from, (pieces / pace[i]) * r.lognormal(0.15));
-    const d = { shop: i, start: from, end, good: end >= NEVER ? 0 : Math.round(pieces * (1 - team[i].scrap * r.lognormal(0.4))) };
+    const slow = luck[i].lognormal(0.15), bad = team[i].scrap * luck[i].lognormal(0.4);
+    const end = cal[i].finish(from, (pieces / pace[i]) * slow);
+    const d = { shop: i, start: from, end, good: end >= NEVER ? 0 : Math.round(pieces * (1 - bad)) };
     deliveries.push(d);
     return d;
   };
