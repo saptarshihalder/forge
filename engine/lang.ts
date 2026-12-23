@@ -181,6 +181,7 @@ export function matter(material: string): Set<Matter> {
   return out;
 }
 
+/** "other" is any material Forge does not recognise; it is only refused where the step is unmistakable. */
 const NEEDS: Record<string, { ok: Matter[]; why: string }> = {
   'cast.fe': { ok: ['cast iron'], why: 'cast.fe pours iron' },
   'cast.al': { ok: ['aluminium'], why: 'cast.al pours aluminium' },
@@ -194,6 +195,17 @@ const NEEDS: Record<string, { ok: Matter[]; why: string }> = {
   carb: { ok: ['steel'], why: 'carb works on steel' },
   induct: { ok: ['steel', 'cast iron'], why: 'induct works on steel and iron' },
   galv: { ok: ['steel', 'cast iron'], why: 'galv coats steel and iron' },
+  weld: { ok: ['steel', 'cast iron', 'aluminium', 'other'], why: 'weld joins metal' },
+  tig: { ok: ['steel', 'aluminium', 'copper alloy', 'other'], why: 'tig joins metal' },
+  bend: { ok: ['steel', 'aluminium', 'copper alloy', 'other'], why: 'bend folds sheet metal' },
+  tube: { ok: ['steel', 'aluminium', 'copper alloy', 'other'], why: 'tube bends metal tube' },
+  stamp: { ok: ['steel', 'aluminium', 'copper alloy', 'other'], why: 'stamp cuts sheet metal' },
+  draw: { ok: ['steel', 'aluminium', 'copper alloy', 'other'], why: 'draw stretches sheet metal' },
+  profile: { ok: ['steel', 'aluminium', 'copper alloy', 'other'], why: 'profile cuts metal plate' },
+  shear: { ok: ['steel', 'aluminium', 'copper alloy', 'other'], why: 'shear cuts metal' },
+  mill: { ok: ['steel', 'cast iron', 'aluminium', 'copper alloy', 'plastic', 'zinc alloy', 'other'], why: 'mill cuts metal and hard plastic' },
+  turn: { ok: ['steel', 'cast iron', 'aluminium', 'copper alloy', 'plastic', 'zinc alloy', 'other'], why: 'turn cuts metal and hard plastic' },
+  'turn.cnc': { ok: ['steel', 'cast iron', 'aluminium', 'copper alloy', 'plastic', 'zinc alloy', 'other'], why: 'turn.cnc cuts metal and hard plastic' },
 };
 
 // [earlier, later, message, help]: true whenever `later` runs after `earlier` on the same part.
