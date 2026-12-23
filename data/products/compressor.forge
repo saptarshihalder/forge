@@ -1,0 +1,22 @@
+product compressor
+name: Air compressor, 2 HP
+hi: एयर कंप्रेसर
+bn: এয়ার কম্প্রেসার
+sector: shop
+trade: 841480
+standard: IS 5456
+line: 5000 a year at Rs 19000, value added 30%, 60 jobs
+
+part crankcase, 1 x 7 kg grey iron: pattern > cast.fe > bore > drill
+part cylinder, 1 x 4 kg grey iron: cast.fe > bore > hone > drill
+part crankshaft, 1 x 2.4 kg forged steel: forge | cast.fe > turn > grind.cyl > balance
+part piston, 1 x 0.4 kg aluminium: cast.al | die.al > turn.cnc
+part connecting rod, 1 x 0.4 kg aluminium: cast.al | die.al > bore
+part valve reeds, 4 x 0.01 kg spring steel: stamp > harden
+part air tank, 1 x 22 kg steel plate: shear > bend > weld > powder
+part flywheel, 1 x 6 kg grey iron: cast.fe > turn > slot > balance
+part belt guard, 1 x 1.2 kg steel wire: wire > powder
+buy 1 x 2 HP motor
+buy 1 x pressure switch
+test: test.p, test.r, ndt
+ship: fit

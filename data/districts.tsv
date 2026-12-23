@@ -1,0 +1,125 @@
+id	name	state	lat	lon	places	added	counts	source
+hyderabad	Hyderabad	Telangana	17.40	78.45	Balanagar, Jeedimetla	aero		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+warangal	Warangal	Telangana	17.98	79.59	Warangal			Ministry of MSME / UNIDO cluster list
+tirupati	Tirupati	Andhra Pradesh	13.65	79.50	Srikalahasti, Sri City	electronics,cooling		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+east-godavari	East Godavari	Andhra Pradesh	17.00	81.80	Rajahmundry			Ministry of MSME / UNIDO cluster list
+krishna	Krishna	Andhra Pradesh	16.18	81.13	Machilipatnam			Ministry of MSME / UNIDO cluster list
+ntr	NTR	Andhra Pradesh	16.51	80.63	Vijayawada	body		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+visakhapatnam	Visakhapatnam	Andhra Pradesh	17.69	83.20	Visakhapatnam	heavy,rolling		Added from public knowledge; not on the UNIDO list
+begusarai	Begusarai	Bihar	25.45	86.05	Barauni			Ministry of MSME / UNIDO cluster list
+patna	Patna	Bihar	25.60	85.12	Patna			Ministry of MSME / UNIDO cluster list
+durg	Durg	Chhattisgarh	21.20	81.35	Bhilai	heavy		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+raipur	Raipur	Chhattisgarh	21.26	81.62	Raipur			Ministry of MSME / UNIDO cluster list
+delhi	Delhi	Delhi	28.65	77.15	Okhla, Naraina, Wazirpur			Ministry of MSME / UNIDO cluster list
+ahmedabad	Ahmedabad	Gujarat	23.03	72.58	Ahmedabad			Ministry of MSME / UNIDO cluster list
+amreli	Amreli	Gujarat	21.45	71.28	Savarkundla			Ministry of MSME / UNIDO cluster list
+bhavnagar	Bhavnagar	Gujarat	21.76	72.15	Alang, Bhavnagar			Ministry of MSME / UNIDO cluster list
+jamnagar	Jamnagar	Gujarat	22.47	70.06	Jamnagar			Ministry of MSME / UNIDO cluster list
+morbi	Morbi	Gujarat	22.82	70.83	Morbi			Ministry of MSME / UNIDO cluster list
+rajkot	Rajkot	Gujarat	22.30	70.80	Rajkot	auto		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+surat	Surat	Gujarat	21.19	72.83	Surat			Ministry of MSME / UNIDO cluster list
+surendranagar	Surendranagar	Gujarat	22.60	71.40	Chotila			Ministry of MSME / UNIDO cluster list
+vadodara	Vadodara	Gujarat	22.31	73.18	Vadodara	electrical,heavy		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+ambala	Ambala	Haryana	30.36	76.80	Ambala			Ministry of MSME / UNIDO cluster list
+faridabad	Faridabad	Haryana	28.40	77.31	Faridabad			Ministry of MSME / UNIDO cluster list
+gurugram	Gurugram	Haryana	28.45	77.02	Gurugram, Manesar			Ministry of MSME / UNIDO cluster list
+karnal	Karnal	Haryana	29.69	76.98	Karnal			Ministry of MSME / UNIDO cluster list
+panchkula	Panchkula	Haryana	30.77	76.90	Pinjore			Ministry of MSME / UNIDO cluster list
+panipat	Panipat	Haryana	29.32	76.98	Samalkha			Ministry of MSME / UNIDO cluster list
+rohtak	Rohtak	Haryana	28.90	76.60	Rohtak			Ministry of MSME / UNIDO cluster list
+yamunanagar	Yamunanagar	Haryana	30.14	77.28	Jagadhri			Ministry of MSME / UNIDO cluster list
+solan	Solan	Himachal Pradesh	30.92	76.93	Parwanoo, Baddi	electrical		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+jammu	Jammu	Jammu & Kashmir	32.72	74.86	Jammu			Ministry of MSME / UNIDO cluster list
+srinagar	Srinagar	Jammu & Kashmir	34.09	74.80	Srinagar			Ministry of MSME / UNIDO cluster list
+seraikela	Seraikela Kharsawan	Jharkhand	22.76	86.02	Adityapur	castforge		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+east-singhbhum	East Singhbhum	Jharkhand	22.80	86.25	Jamshedpur	heavy		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+bokaro	Bokaro	Jharkhand	23.67	86.15	Bokaro			Ministry of MSME / UNIDO cluster list
+ranchi	Ranchi	Jharkhand	23.34	85.31	Ranchi	heavy		Added from public knowledge; not on the UNIDO list
+dhanbad	Dhanbad	Jharkhand	23.80	86.43	Dhanbad	engg		Added from public knowledge; not on the UNIDO list
+bengaluru	Bengaluru Urban	Karnataka	12.97	77.59	Peenya, Bommasandra	aero		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+belagavi	Belagavi	Karnataka	15.85	74.50	Belagavi	aero		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+dharwad	Dharwad	Karnataka	15.40	75.08	Hubballi			Ministry of MSME / UNIDO cluster list
+shivamogga	Shivamogga	Karnataka	13.93	75.57	Shivamogga	foundry		Added from public knowledge; not on the UNIDO list
+mysuru	Mysuru	Karnataka	12.30	76.65	Mysuru	electronics		Added from public knowledge; not on the UNIDO list
+ernakulam	Ernakulam	Kerala	9.98	76.30	Kochi	heavy		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+kottayam	Kottayam	Kerala	9.59	76.52	Kottayam			Ministry of MSME / UNIDO cluster list
+palakkad	Palakkad	Kerala	10.78	76.65	Kanjikode	rolling,electrical		Added from public knowledge; not on the UNIDO list
+thiruvananthapuram	Thiruvananthapuram	Kerala	8.52	76.94	Thiruvananthapuram	aero,electronics		Added from public knowledge; not on the UNIDO list
+ahilyanagar	Ahilyanagar	Maharashtra	19.09	74.74	Ahilyanagar			Ministry of MSME / UNIDO cluster list
+sambhajinagar	Chhatrapati Sambhajinagar	Maharashtra	19.88	75.34	Waluj			Ministry of MSME / UNIDO cluster list
+gadchiroli	Gadchiroli	Maharashtra	20.18	80.00	Gadchiroli			Ministry of MSME / UNIDO cluster list
+jalgaon	Jalgaon	Maharashtra	21.01	75.56	Jalgaon	plastics		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+jalna	Jalna	Maharashtra	19.84	75.88	Jalna	rolling		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+kolhapur	Kolhapur	Maharashtra	16.70	74.24	Kolhapur			Ministry of MSME / UNIDO cluster list
+mumbai	Mumbai	Maharashtra	19.08	72.88	Andheri, Bhandup			Ministry of MSME / UNIDO cluster list
+thane	Thane	Maharashtra	19.22	73.05	Thane, Navi Mumbai	engg,plastics,electrical		Added from public knowledge; not on the UNIDO list
+nagpur	Nagpur	Maharashtra	21.15	79.09	Butibori, Hingna	aero		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+nashik	Nashik	Maharashtra	20.00	73.78	Satpur, Ambad	electrical,auto		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+pune	Pune	Maharashtra	18.55	73.83	Pimpri-Chinchwad, Chakan	machinetools,castforge,evs		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+sangli	Sangli	Maharashtra	16.86	74.57	Miraj	foundry		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+satara	Satara	Maharashtra	17.68	74.00	Satara	foundry,engg		Added from public knowledge; not on the UNIDO list
+sindhudurg	Sindhudurg	Maharashtra	16.10	73.70	Sindhudurg			Ministry of MSME / UNIDO cluster list
+solapur	Solapur	Maharashtra	17.66	75.91	Solapur	castforge		Added from public knowledge; not on the UNIDO list
+bhopal	Bhopal	Madhya Pradesh	23.26	77.41	Govindpura	heavy	engg=626,fab=90,electrical=22,plastics=3,rubber=3,general=1472,wood=900	DTIC Bhopal, existing micro and small units, 2015-16 profile
+raisen	Raisen	Madhya Pradesh	23.10	77.53	Mandideep	heavy	fab=98,electrical=25,auto=25,general=101,wood=315	DCMSME Raisen profile 2010-11 (electrical and transport 50 split evenly)
+dewas	Dewas	Madhya Pradesh	22.97	76.05	Dewas			Ministry of MSME / UNIDO cluster list
+dhar	Dhar	Madhya Pradesh	22.61	75.60	Pithampur			Ministry of MSME / UNIDO cluster list
+indore	Indore	Madhya Pradesh	22.72	75.86	Sanwer Road		fab=430,engg=101,electrical=53,auto=53,plastics=200,rubber=65,general=920,wood=30	DCMSME Indore profile 2015-16 (electrical and transport 106 split evenly; rubber and plastic 265)
+jabalpur	Jabalpur	Madhya Pradesh	23.18	79.95	Jabalpur	heavy		Added from public knowledge; not on the UNIDO list
+gwalior	Gwalior	Madhya Pradesh	26.22	78.18	Malanpur	engg		Added from public knowledge; not on the UNIDO list
+cuttack	Cuttack	Odisha	20.47	85.89	Jagatpur			Ministry of MSME / UNIDO cluster list
+khordha	Khordha	Odisha	20.27	85.75	Bhubaneswar	fab,plastics		Added from public knowledge; not on the UNIDO list
+sundargarh	Sundargarh	Odisha	22.25	84.86	Rourkela	heavy,castforge		Added from public knowledge; not on the UNIDO list
+fatehgarh-sahib	Fatehgarh Sahib	Punjab	30.66	76.30	Mandi Gobindgarh			Ministry of MSME / UNIDO cluster list
+gurdaspur	Gurdaspur	Punjab	31.82	75.20	Batala			Ministry of MSME / UNIDO cluster list
+jalandhar	Jalandhar	Punjab	31.33	75.58	Jalandhar	brass		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+kapurthala	Kapurthala	Punjab	31.25	75.76	Phagwara			Ministry of MSME / UNIDO cluster list
+ludhiana	Ludhiana	Punjab	30.90	75.85	Ludhiana			Ministry of MSME / UNIDO cluster list
+moga	Moga	Punjab	30.82	75.17	Moga			Ministry of MSME / UNIDO cluster list
+patiala	Patiala	Punjab	30.34	76.39	Patiala			Ministry of MSME / UNIDO cluster list
+mohali	SAS Nagar	Punjab	30.70	76.70	Mohali	electronics,auto		Added from public knowledge; not on the UNIDO list
+amritsar	Amritsar	Punjab	31.63	74.87	Amritsar	fasteners		Added from public knowledge; not on the UNIDO list
+jaipur	Jaipur	Rajasthan	26.91	75.79	Jaipur			Ministry of MSME / UNIDO cluster list
+nagaur	Nagaur	Rajasthan	27.20	73.73	Nagaur			Ministry of MSME / UNIDO cluster list
+sikar	Sikar	Rajasthan	27.61	75.14	Shekhawati			Ministry of MSME / UNIDO cluster list
+alwar	Alwar	Rajasthan	28.02	76.55	Bhiwadi, Neemrana	auto,cooling		Added from public knowledge; not on the UNIDO list
+jodhpur	Jodhpur	Rajasthan	26.28	73.02	Jodhpur	utensils,wood		Added from public knowledge; not on the UNIDO list
+kota	Kota	Rajasthan	25.18	75.85	Kota	engg		Added from public knowledge; not on the UNIDO list
+chennai	Chennai	Tamil Nadu	13.08	80.22	Ambattur, Guindy	engg		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+kancheepuram	Kancheepuram	Tamil Nadu	12.90	79.85	Sriperumbudur, Oragadam	auto,electronics		Added from public knowledge; not on the UNIDO list
+coimbatore	Coimbatore	Tamil Nadu	11.02	76.96	Coimbatore	textilem,auto		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+krishnagiri	Krishnagiri	Tamil Nadu	12.74	77.83	Hosur	auto,evs,machinetools		Added from public knowledge; not on the UNIDO list
+namakkal	Namakkal	Tamil Nadu	11.32	77.95	Tiruchengode			Ministry of MSME / UNIDO cluster list
+karur	Karur	Tamil Nadu	10.96	78.08	Karur	body		Added from public knowledge; not on the UNIDO list
+salem	Salem	Tamil Nadu	11.66	78.15	Salem	rolling		Added from public knowledge; not on the UNIDO list
+tiruchirappalli	Tiruchirappalli	Tamil Nadu	10.79	78.70	Tiruchirappalli	heavy		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+virudhunagar	Virudhunagar	Tamil Nadu	9.58	77.95	Virudhunagar, Sivakasi			Ministry of MSME / UNIDO cluster list
+madurai	Madurai	Tamil Nadu	9.93	78.12	Madurai	rubber		Added from public knowledge; not on the UNIDO list
+ranipet	Ranipet	Tamil Nadu	12.93	79.33	Ranipet	heavy		Added from public knowledge; not on the UNIDO list
+agra	Agra	Uttar Pradesh	27.18	78.01	Agra	pumps		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+aligarh	Aligarh	Uttar Pradesh	27.88	78.08	Aligarh			Ministry of MSME / UNIDO cluster list
+noida	Gautam Buddha Nagar	Uttar Pradesh	28.50	77.45	Noida			Ministry of MSME / UNIDO cluster list
+ghaziabad	Ghaziabad	Uttar Pradesh	28.70	77.46	Ghaziabad			Ministry of MSME / UNIDO cluster list
+hathras	Hathras	Uttar Pradesh	27.60	78.05	Hathras			Ministry of MSME / UNIDO cluster list
+kanpur	Kanpur Nagar	Uttar Pradesh	26.45	80.33	Dada Nagar, Panki	engg,plastics,heavy		Added from public knowledge; not on the UNIDO list
+lucknow	Lucknow	Uttar Pradesh	26.85	80.95	Lucknow	auto,aero		Added from public knowledge; not on the UNIDO list
+meerut	Meerut	Uttar Pradesh	28.98	77.71	Meerut			Ministry of MSME / UNIDO cluster list
+moradabad	Moradabad	Uttar Pradesh	28.84	78.77	Moradabad			Ministry of MSME / UNIDO cluster list
+saharanpur	Saharanpur	Uttar Pradesh	29.97	77.55	Saharanpur			Ministry of MSME / UNIDO cluster list
+varanasi	Varanasi	Uttar Pradesh	25.32	82.98	Varanasi	heavy		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+prayagraj	Prayagraj	Uttar Pradesh	25.44	81.85	Naini	electrical		Added from public knowledge; not on the UNIDO list
+jhansi	Jhansi	Uttar Pradesh	25.45	78.57	Jhansi	heavy,electrical		Added from public knowledge; not on the UNIDO list
+haridwar	Haridwar	Uttarakhand	29.95	78.05	Roorkee, SIDCUL	heavy,electrical		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+udham-singh-nagar	Udham Singh Nagar	Uttarakhand	29.00	79.45	Pantnagar, Rudrapur	auto		Added from public knowledge; not on the UNIDO list
+howrah	Howrah	West Bengal	22.59	88.26	Belilious Road, Dasnagar, Liluah		fab=3140,rubber=1150,plastics=1150,wood=798,general=1135	Howrah District Industries Centre, units set up May 2011 to April 2021 (metal fabrication 3,140; rubber and plastic 2,300 split evenly; wood 798; miscellaneous 1,135)
+hooghly	Hooghly	West Bengal	22.90	88.36	Dankuni, Uttarpara	engg,textilem,rubber		Added from public knowledge; not on the UNIDO list
+kolkata	Kolkata	West Bengal	22.54	88.38	Kolkata	electrical,plastics		Ministry of MSME / UNIDO cluster list; some types added from public knowledge
+nadia	Nadia	West Bengal	23.41	88.50	Matiari			Ministry of MSME / UNIDO cluster list
+purulia	Purulia	West Bengal	23.33	86.36	Jhalda			Ministry of MSME / UNIDO cluster list
+south-24-parganas	South 24 Parganas	West Bengal	22.33	88.45	Baruipur			Ministry of MSME / UNIDO cluster list
+north-24-parganas	North 24 Parganas	West Bengal	22.75	88.50	Barrackpore	engg,electronics		Added from public knowledge; not on the UNIDO list
+paschim-bardhaman	Paschim Bardhaman	West Bengal	23.60	87.15	Durgapur, Asansol	heavy,rolling,castforge		Added from public knowledge; not on the UNIDO list
+darjeeling	Darjeeling	West Bengal	26.72	88.42	Siliguri	engg		Added from public knowledge; not on the UNIDO list
+kamrup	Kamrup Metropolitan	Assam	26.15	91.75	Guwahati	fab,plastics		Added from public knowledge; not on the UNIDO list
+west-tripura	West Tripura	Tripura	23.85	91.30	Bodhjungnagar	rubber		Added from public knowledge; not on the UNIDO list
+goa	South Goa	Goa	15.35	74.00	Verna, Margao	fab,electronics		Added from public knowledge; not on the UNIDO list

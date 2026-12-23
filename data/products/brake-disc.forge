@@ -1,0 +1,12 @@
+product brake-disc
+name: Motorcycle brake disc
+hi: ब्रेक डिस्क
+bn: ব্রেক ডিস্ক
+sector: move
+trade: 870830
+standard: IS 2742
+line: 150000 a year at Rs 650, value added 35%, 45 jobs
+
+part disc, 1 x 1.1 kg SS410 steel: profile | stamp > turn.cnc > drill > induct > grind.surf
+part bolts, 5 x 0.02 kg alloy steel: thread > harden > zinc
+test: gauge, ndt, test.r

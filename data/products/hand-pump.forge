@@ -1,0 +1,21 @@
+product hand-pump
+name: India Mark II hand pump
+hi: हैंडपंप
+bn: টিউবওয়েল
+sector: civic
+trade: 841320
+standard: IS 15500
+line: 10000 a year at Rs 7500, value added 30%, 55 jobs
+
+part head and stand, 1 x 48 kg structural steel: shear > weld > drill > galv
+part water tank, 1 x 14 kg steel plate: shear > bend > weld > galv
+part handle, 1 x 15 kg steel bar: shear > weld > drill > galv
+part cylinder, 1 x 5.5 kg grey iron: pattern > cast.fe > turn > hone
+part brass liner, 1 x 1.4 kg brass: cast.cu > bore > hone
+part plunger and check valve, 1 x 1.6 kg gunmetal: cast.cu > turn.cnc
+part connecting rods, 10 x 2.6 kg steel bar: thread > zinc
+part cup washers, 4 x 0.02 kg nitrile rubber: rubber
+buy 2 x 6204 bearing
+buy 10 x galvanised riser pipe
+test: test.p, ndt
+ship: fit, cert

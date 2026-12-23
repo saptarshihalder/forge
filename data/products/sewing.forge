@@ -1,0 +1,20 @@
+product sewing
+name: Sewing machine head
+hi: सिलाई मशीन
+bn: সেলাই মেশিন
+sector: home
+trade: 845210
+standard: IS 1610
+line: 15000 a year at Rs 5500, value added 32%, 80 jobs
+
+part arm and bed, 1 x 9.5 kg grey iron: pattern > cast.fe > mill > bore > drill > powder
+part shafts, 3 x 0.4 kg EN8 steel: turn.cnc > harden > grind.cyl
+part cams, 4 x 0.2 kg case-hardening steel: forge > turn > mill > carb > grind.surf
+part needle bar, 1 x 0.05 kg steel: turn.cnc > grind.cyl > chrome
+part shuttle and race, 1 x 0.15 kg alloy steel: forge > turn.cnc > harden > hone
+part cover plates, 4 x 0.1 kg steel: stamp > chrome
+part hand wheel, 1 x 1.2 kg grey iron: cast.fe > turn > chrome
+part springs, 6 x 0.002 kg spring wire: spring
+part screws, 40 x 0.003 kg steel wire: thread > zinc
+test: test.r
+ship: fit, cert

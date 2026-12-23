@@ -1,0 +1,18 @@
+product battery
+name: Lithium battery pack, 48 V
+hi: बैटरी पैक
+bn: ব্যাটারি প্যাক
+sector: power
+trade: 850760
+standard: AIS 156
+line: 6000 a year at Rs 28000, value added 18%, 45 jobs
+
+part pack, 1 x 11 kg LFP cells: pack
+part busbars, 16 x 0.02 kg copper: stamp > chrome
+part case, 1 x 3.5 kg steel sheet: shear > bend > weld > powder
+part management board, 1 x 0.15 kg FR4: pcb > smt > code
+part wiring, 1 x 0.3 kg copper: harness
+part seals, 1 x 0.05 kg silicone rubber: rubber
+buy 16 x 30 Ah LFP cell
+test: test.e, test.r
+ship: fit, cert

@@ -1,0 +1,21 @@
+product wheelchair
+name: Folding wheelchair
+hi: व्हीलचेयर
+bn: হুইলচেয়ার
+sector: move
+trade: 871310
+standard: IS 7454
+line: 12000 a year at Rs 6500, value added 33%, 60 jobs
+
+part side frames, 2 x 2.6 kg steel tube: tube > drill > weld > powder
+part cross brace, 1 x 1.8 kg steel tube: shear > drill > weld > powder
+part push rims, 2 x 0.5 kg steel tube: tube > weld > chrome
+part footrests, 2 x 0.3 kg aluminium: cast.al | inject
+part brakes, 2 x 0.2 kg steel strip: stamp > zinc
+part castor forks, 2 x 0.3 kg steel: stamp > powder
+part armrests, 2 x 0.2 kg polyurethane: foam
+buy 2 x spoked wheel
+buy 2 x castor
+buy 1 x upholstery set
+test: test.r
+ship: fit, cert

@@ -1,0 +1,18 @@
+product gate-valve
+name: Gate valve, 80 mm
+hi: गेट वाल्व
+bn: গেট ভালভ
+sector: civic
+trade: 848180
+standard: IS 14846
+line: 22000 a year at Rs 3800, value added 36%, 70 jobs
+
+part body, 1 x 11 kg grey iron: pattern > cast.fe > bore > drill > powder
+part bonnet, 1 x 5 kg grey iron: cast.fe > turn > drill > powder
+part wedge, 1 x 2.4 kg iron and rubber: cast.fe > mill > rubber
+part stem, 1 x 0.7 kg stainless steel: turn.cnc > thread
+part seat rings, 2 x 0.2 kg bronze: cast.cu > turn.cnc > hone
+part hand wheel, 1 x 1.1 kg grey iron: cast.fe > powder
+buy 1 x gland packing
+test: test.p, ndt
+ship: fit, cert

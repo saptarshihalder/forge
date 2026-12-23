@@ -1,0 +1,18 @@
+product lock
+name: Mortise door lock
+hi: दरवाज़े का ताला
+bn: দরজার তালা
+sector: home
+trade: 830140
+standard: IS 2209
+line: 120000 a year at Rs 600, value added 38%, 85 jobs
+
+part case, 1 x 0.35 kg steel sheet: stamp > zinc
+part bolts, 2 x 0.08 kg brass: cast.cu > mill
+part levers, 6 x 0.01 kg steel: stamp
+part cylinder, 1 x 0.12 kg brass: turn.cnc > drill > slot
+part springs, 7 x 0.002 kg spring wire: spring
+part handles, 2 x 0.25 kg zinc alloy: die.al | cast.cu > chrome
+part keys, 3 x 0.01 kg brass: stamp > mill
+test: test.r
+ship: fit, cert

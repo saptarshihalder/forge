@@ -1,0 +1,16 @@
+product vise
+name: Bench vise, 150 mm
+hi: बेंच वाइस
+bn: বেঞ্চ ভাইস
+sector: shop
+trade: 820570
+standard: IS 2586
+line: 25000 a year at Rs 2600, value added 38%, 70 jobs
+
+part body, 1 x 9 kg grey iron: pattern > cast.fe > mill > drill > powder
+part sliding jaw, 1 x 5 kg grey iron: cast.fe > mill > drill > powder
+part jaw plates, 2 x 0.3 kg EN31 steel: shear > drill > harden > grind.surf
+part lead screw, 1 x 1.4 kg EN8 steel: turn.cnc
+part nut, 1 x 0.5 kg grey iron: cast.fe > turn
+part handle, 1 x 0.4 kg steel bar: turn > zinc
+ship: fit

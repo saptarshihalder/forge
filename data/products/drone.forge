@@ -1,0 +1,23 @@
+product drone
+name: Spraying drone, 10 litre
+hi: कृषि ड्रोन
+bn: কৃষি ড্রোন
+sector: civic
+trade: 880623
+standard: DGCA type certificate
+line: 250 a year at Rs 380000, value added 30%, 45 jobs
+
+part centre body, 1 x 1.4 kg fibre composite: frp > mill > drill
+part arm joints, 12 x 0.08 kg aluminium: mill > chrome
+part motors, 6 x 0.35 kg electrical steel and magnets: turn.cnc > lam > wind > magnet > balance
+part speed controllers, 6 x 0.08 kg FR4: pcb > smt > code
+part flight controller, 1 x 0.1 kg FR4: pcb > smt > code
+part battery, 2 x 4.5 kg lithium cells: pack
+part spray tank, 1 x 1.2 kg polyethylene: inject | frp
+part landing gear, 1 x 0.7 kg aluminium tube: tube > chrome
+part wiring, 1 x 0.4 kg copper: harness
+buy 6 x folding propeller
+buy 1 x GNSS receiver
+buy 1 x pump and nozzles
+test: test.e, test.r
+ship: fit, cert

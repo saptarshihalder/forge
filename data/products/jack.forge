@@ -1,0 +1,18 @@
+product jack
+name: Hydraulic bottle jack, 5 tonne
+hi: हाइड्रोलिक जैक
+bn: হাইড্রলিক জ্যাক
+sector: shop
+trade: 842542
+standard: IS 4552
+line: 50000 a year at Rs 1500, value added 33%, 65 jobs
+
+part cylinder, 1 x 0.7 kg seamless tube: turn.cnc > hone
+part base, 1 x 1.2 kg grey iron: cast.fe | forge > turn > drill
+part ram, 1 x 0.6 kg EN8 steel: turn.cnc > grind.cyl > chrome
+part pump plunger, 1 x 0.05 kg alloy steel: turn.cnc > harden > grind.cyl
+part reservoir, 1 x 0.5 kg steel tube: shear > turn > powder
+part seals, 1 x 0.02 kg polyurethane: rubber
+part handle, 1 x 0.4 kg steel tube: shear > zinc
+test: test.p
+ship: fit

@@ -1,0 +1,21 @@
+product mixer
+name: Mixer grinder, 750 W
+hi: मिक्सर ग्राइंडर
+bn: মিক্সার গ্রাইন্ডার
+sector: home
+trade: 850940
+standard: IS 4250
+line: 35000 a year at Rs 2600, value added 28%, 75 jobs
+
+part field coil, 1 x 0.9 kg electrical steel: lam > wind > varnish
+part armature, 1 x 0.6 kg electrical steel: lam > wind > varnish > turn > balance
+part body, 1 x 0.9 kg ABS: tool > inject
+part jars, 3 x 0.45 kg stainless steel: draw > tig > chrome
+part blades, 3 x 0.05 kg stainless steel: stamp > harden > grind.surf
+part couplers, 4 x 0.03 kg nylon: inject
+part end brackets, 2 x 0.15 kg aluminium: die.al > drill
+part wiring, 1 x 0.1 kg copper: harness
+buy 2 x sintered bush
+buy 1 x rotary switch
+test: test.e, test.r
+ship: fit, cert

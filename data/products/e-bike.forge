@@ -1,0 +1,22 @@
+product e-bike
+name: Electric bicycle
+hi: ई-साइकिल
+bn: ই-সাইকেল
+sector: move
+trade: 871160
+standard: IS 10613, AIS 156
+line: 5000 a year at Rs 28000, value added 24%, 70 jobs
+
+part frame, 1 x 4.2 kg steel tube: tube > weld > powder
+part fork and handlebar, 1 x 1.8 kg steel tube: tube > weld > chrome
+part motor stator, 1 x 1.4 kg electrical steel: lam > wind > varnish
+part motor magnet ring, 1 x 0.7 kg steel and magnets: turn.cnc > magnet
+part hub shell, 2 x 0.5 kg aluminium: die.al > turn.cnc > drill
+part motor controller, 1 x 0.2 kg FR4: pcb > smt > code
+part battery, 1 x 2.6 kg lithium cells: pack
+part battery case, 1 x 0.6 kg ABS: inject
+part wiring, 1 x 0.4 kg copper: harness
+buy 2 x rim, tyre and tube
+buy 1 x brake set
+test: test.e, test.r
+ship: fit, cert

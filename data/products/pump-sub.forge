@@ -1,0 +1,21 @@
+product pump-sub
+name: Borewell submersible pump, 2 HP
+hi: सबमर्सिबल पंप
+bn: সাবমার্সিবল পাম্প
+sector: farm
+trade: 841370
+standard: IS 8034
+line: 12000 a year at Rs 8500, value added 32%, 75 jobs
+
+part stages, 12 x 0.12 kg noryl: tool > inject
+part outer tube, 1 x 2.2 kg stainless steel: shear > turn > tig
+part shaft, 1 x 1.4 kg stainless steel: turn.cnc > slot > grind.cyl
+part stator, 1 x 5.5 kg electrical steel: lam > wind
+part rotor, 1 x 2.6 kg steel and copper: lam > braze > turn > balance
+part end housings, 2 x 1.3 kg grey iron: cast.fe | cast.inv > turn.cnc > drill
+part thrust bearing set, 1 x 0.3 kg steel and carbon: turn > grind.surf > hone
+part rubber set, 1 x 0.2 kg nitrile rubber: rubber
+buy 60 x metre submersible cable
+buy 1 x starter capacitor
+test: test.p, test.e, test.r
+ship: fit, cert

@@ -1,0 +1,23 @@
+product e-rickshaw
+name: E-rickshaw
+hi: ई-रिक्शा
+bn: টোটো (ই-রিকশা)
+sector: move
+trade: 870380
+standard: CMVR type approval
+line: 1500 a year at Rs 115000, value added 22%, 80 jobs
+
+part chassis, 1 x 95 kg structural steel: shear > tube > weld > blast > powder
+part body panels, 6 x 6 kg steel sheet: stamp | frp > powder
+part roof frame, 1 x 14 kg steel tube: tube > weld > powder
+part leaf springs, 4 x 5 kg spring steel: shear > forge > harden
+part front fork, 1 x 9 kg steel tube: tube > weld
+part battery, 1 x 38 kg lithium cells: pack
+part dashboard, 1 x 2 kg ABS: inject | frp
+part wiring loom, 1 x 2.2 kg copper: harness
+part seats, 3 x 3 kg polyurethane: foam
+buy 1 x motor and transaxle
+buy 3 x wheel and tyre
+buy 1 x windscreen
+test: test.e, test.r
+ship: fit, cert

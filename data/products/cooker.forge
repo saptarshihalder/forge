@@ -1,0 +1,18 @@
+product cooker
+name: Pressure cooker, 5 litre
+hi: प्रेशर कुकर
+bn: প্রেশার কুকার
+sector: home
+trade: 761510
+standard: IS 2347
+line: 70000 a year at Rs 1100, value added 30%, 55 jobs
+
+part body, 1 x 1.1 kg aluminium: shear > draw > turn > chrome
+part lid, 1 x 0.5 kg aluminium: shear > draw > drill > chrome
+part handles, 2 x 0.12 kg phenolic: tool > inject
+part gasket, 1 x 0.05 kg nitrile rubber: rubber
+part weight valve, 1 x 0.08 kg brass: turn > drill > chrome
+part bracket, 2 x 0.06 kg steel: stamp > zinc
+buy 1 x fusible safety plug
+test: test.p
+ship: fit, cert

@@ -1,0 +1,18 @@
+product reducer
+name: Worm gear reducer
+hi: गियर बॉक्स
+bn: গিয়ার বক্স
+sector: shop
+trade: 848340
+standard: IS 7403
+line: 11000 a year at Rs 7500, value added 40%, 75 jobs
+
+part housing, 1 x 11 kg grey iron: pattern > cast.fe > bore > drill > powder
+part worm shaft, 1 x 1.8 kg 20MnCr5 steel: turn.cnc > gear > carb > grind.cyl
+part worm wheel, 1 x 1.6 kg phosphor bronze: cast.cu > turn > gear
+part output shaft, 1 x 2.2 kg EN8 steel: turn.cnc > slot > grind.cyl
+part covers, 3 x 0.8 kg grey iron: cast.fe > turn > drill
+buy 4 x taper roller bearing
+buy 3 x oil seal
+test: gauge, test.r
+ship: fit

@@ -1,0 +1,18 @@
+product ev-charger
+name: EV charger, 7.4 kW AC
+hi: ईवी चार्जर
+bn: ইভি চার্জার
+sector: power
+trade: 850440
+standard: IS 17017
+line: 5000 a year at Rs 16000, value added 30%, 45 jobs
+
+part control board, 1 x 0.2 kg FR4: pcb > smt > code
+part relay board, 1 x 0.4 kg FR4: pcb > smt
+part enclosure, 1 x 3.5 kg steel sheet: shear > bend > powder
+part power wiring, 1 x 1 kg copper: panel > harness
+part seals, 1 x 0.05 kg silicone rubber: rubber
+part front cover, 1 x 0.6 kg polycarbonate: inject
+buy 1 x Type 2 cable and connector
+test: test.p, test.e, test.r
+ship: fit, cert

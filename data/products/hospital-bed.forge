@@ -1,0 +1,17 @@
+product hospital-bed
+name: Hospital bed
+hi: अस्पताल का बेड
+bn: হাসপাতালের বেড
+sector: civic
+trade: 940290
+line: 6000 a year at Rs 14000, value added 32%, 65 jobs
+
+part frame, 1 x 38 kg steel tube: shear > tube > weld > powder
+part perforated top, 4 x 5 kg steel sheet: shear > stamp > bend > powder
+part head and foot boards, 2 x 4 kg steel tube: tube > weld > powder
+part crank screws, 2 x 1.6 kg EN8 steel: turn > weld > zinc
+part side rails, 2 x 3 kg steel tube: tube > weld > chrome
+part bushes, 12 x 0.02 kg nylon: inject
+buy 4 x locking castor
+test: test.r
+ship: fit

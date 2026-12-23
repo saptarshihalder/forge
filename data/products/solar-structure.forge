@@ -1,0 +1,15 @@
+product solar-structure
+name: Solar mounting structure, per kW
+hi: सोलर स्ट्रक्चर
+bn: সোলার স্ট্রাকচার
+sector: power
+trade: 730890
+standard: IS 2062, IS 4759
+line: 30000 a year at Rs 4500, value added 20%, 55 jobs
+
+part columns, 2 x 9 kg structural steel: shear > drill > weld > galv
+part rafters and purlins, 6 x 3.5 kg structural steel: shear > bend > drill > galv
+part base plates, 2 x 2.2 kg steel plate: profile > drill > galv
+part panel clamps, 8 x 0.06 kg steel: stamp > zinc
+part bolts, 24 x 0.05 kg steel wire: thread > galv
+test: ndt

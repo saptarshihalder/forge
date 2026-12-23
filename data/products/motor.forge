@@ -1,0 +1,20 @@
+product motor
+name: Three-phase motor, 5 HP
+hi: इंडक्शन मोटर
+bn: ইন্ডাকশন মোটর
+sector: power
+trade: 850152
+standard: IS 12615
+line: 9000 a year at Rs 11500, value added 28%, 65 jobs
+
+part frame, 1 x 14 kg grey iron: pattern > cast.fe > bore > drill > powder
+part end shields, 2 x 3 kg grey iron: cast.fe > turn.cnc > drill
+part stator, 1 x 11 kg electrical steel: lam > wind > varnish
+part rotor, 1 x 7 kg steel and aluminium: lam > die.al > turn > balance
+part shaft, 1 x 3.2 kg EN8 steel: turn.cnc > slot > grind.cyl
+part fan cover, 1 x 0.7 kg steel sheet: stamp > powder
+part cooling fan, 1 x 0.1 kg polypropylene: inject
+part terminal box, 1 x 0.6 kg aluminium: cast.al | stamp > powder
+buy 2 x 6306 bearing
+test: test.e, test.r
+ship: fit, cert

@@ -1,0 +1,19 @@
+product blower
+name: Centrifugal blower, 5 HP
+hi: ब्लोअर
+bn: ব্লোয়ার
+sector: shop
+trade: 841459
+standard: IS 4894
+line: 3500 a year at Rs 22000, value added 35%, 60 jobs
+
+part impeller, 1 x 9 kg steel plate: profile > bend > weld > balance
+part volute, 1 x 28 kg steel sheet: profile > bend > weld > powder
+part hub, 1 x 3 kg grey iron: cast.fe > turn > slot
+part shaft, 1 x 5 kg EN8 steel: turn > slot > grind.cyl
+part base frame, 1 x 32 kg structural steel: shear > weld > powder
+part belt guard, 1 x 2 kg steel wire: wire > powder
+buy 1 x 5 HP motor
+buy 2 x pillow-block bearing
+test: test.r
+ship: fit

@@ -1,0 +1,19 @@
+product chaff-cutter
+name: Chaff cutter, 2 HP
+hi: चारा कटाई मशीन
+bn: খড় কাটার মেশিন
+sector: farm
+trade: 843610
+standard: IS 11459
+line: 5000 a year at Rs 16000, value added 33%, 60 jobs
+
+part flywheel, 1 x 32 kg grey iron: pattern > cast.fe > turn > drill > slot > balance
+part blades, 2 x 1.6 kg high-carbon steel: shear > forge > harden > grind.surf
+part feed rollers, 2 x 5 kg grey iron: cast.fe > turn > slot
+part gears, 4 x 1.2 kg grey iron: cast.fe > turn > gear
+part body, 1 x 24 kg steel: shear > bend > weld > powder
+part shaft, 1 x 4 kg EN8 steel: turn > slot
+buy 1 x 2 HP motor
+buy 4 x pillow-block bearing
+test: test.r
+ship: fit

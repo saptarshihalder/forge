@@ -1,0 +1,19 @@
+product seed-drill
+name: Seed drill, 9 row
+hi: सीड ड्रिल
+bn: সিড ড্রিল
+sector: farm
+trade: 843239
+standard: IS 6813
+line: 1800 a year at Rs 55000, value added 33%, 70 jobs
+
+part frame, 1 x 95 kg structural steel: shear > weld > drill > blast > powder
+part seed box, 2 x 14 kg steel sheet: shear > bend > weld > powder
+part metering rollers, 18 x 0.15 kg aluminium: cast.al | inject > turn > drill
+part furrow openers, 9 x 2.8 kg medium-carbon steel: forge | profile > harden
+part sprockets, 6 x 0.5 kg steel plate: profile > drill > harden
+part ground wheel, 1 x 12 kg steel: bend > weld > powder
+part seed tubes, 18 x 0.2 kg PVC: extrude
+buy 6 x metre roller chain
+test: test.r
+ship: fit

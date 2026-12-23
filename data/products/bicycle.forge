@@ -1,0 +1,24 @@
+product bicycle
+name: Bicycle
+hi: साइकिल
+bn: সাইকেল
+sector: move
+trade: 871200
+standard: IS 10613
+line: 30000 a year at Rs 4200, value added 26%, 90 jobs
+
+part frame, 1 x 3.6 kg steel tube: shear > weld | braze > powder
+part fork, 1 x 1.1 kg steel tube: tube > braze > powder
+part handlebar, 1 x 0.7 kg steel tube: tube > chrome
+part rims, 2 x 0.9 kg steel strip: bend > weld > chrome
+part spokes, 72 x 0.007 kg steel wire: wire > thread > zinc
+part hubs, 2 x 0.3 kg steel: turn > drill > zinc
+part crank set, 1 x 0.9 kg forged steel: forge > drill > chrome
+part axle and cups, 1 x 0.4 kg case-hardening steel: turn.cnc > carb > grind.cyl
+part mudguards, 2 x 0.4 kg steel sheet: stamp > powder
+part pedals and grips, 1 x 0.3 kg plastic: inject
+buy 2 x tyre and tube
+buy 1 x chain and freewheel
+buy 1 x saddle
+test: test.r
+ship: fit, cert

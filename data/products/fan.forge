@@ -1,0 +1,20 @@
+product fan
+name: BLDC ceiling fan
+hi: बीएलडीसी पंखा
+bn: বিএলডিসি পাখা
+sector: home
+trade: 841451
+standard: IS 374
+line: 40000 a year at Rs 2400, value added 28%, 70 jobs
+
+part stator, 1 x 0.8 kg electrical steel: lam > wind > varnish
+part magnet ring, 1 x 0.4 kg steel and ferrite: magnet > balance
+part motor covers, 2 x 0.5 kg aluminium: die.al > turn.cnc > drill > powder
+part blades, 3 x 0.35 kg aluminium sheet: stamp > powder
+part shaft, 1 x 0.3 kg EN8 steel: turn.cnc > slot
+part downrod and canopy, 1 x 0.5 kg steel and plastic: shear > powder
+part driver board, 1 x 0.06 kg FR4: pcb > smt > code
+buy 2 x 6202 bearing
+buy 1 x remote control
+test: test.e, test.r
+ship: fit, cert

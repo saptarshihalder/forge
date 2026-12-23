@@ -1,0 +1,19 @@
+product stove
+name: LPG stove, two burner
+hi: गैस चूल्हा
+bn: গ্যাস ওভেন
+sector: home
+trade: 732111
+standard: IS 4246
+line: 40000 a year at Rs 1800, value added 28%, 50 jobs
+
+part body, 1 x 1.6 kg stainless steel: shear > stamp > bend
+part pan supports, 2 x 0.4 kg steel wire: wire > weld > chrome
+part burners, 2 x 0.35 kg brass: cast.cu | forge > turn.cnc > drill
+part mixing tubes, 2 x 0.25 kg aluminium: die.al | cast.al > drill
+part gas taps, 2 x 0.15 kg brass: cast.cu | forge > turn.cnc > drill > hone
+part jets, 2 x 0.01 kg brass: turn.cnc
+part knobs, 2 x 0.02 kg phenolic: inject
+part feet, 4 x 0.01 kg rubber: rubber
+test: test.p
+ship: fit, cert

@@ -1,0 +1,16 @@
+product toy-car
+name: Toy car
+hi: खिलौना कार
+bn: খেলনা গাড়ি
+sector: civic
+trade: 950300
+standard: IS 9873
+line: 500000 a year at Rs 180, value added 35%, 80 jobs
+
+part moulds, 1 x 0.01 kg P20 steel: tool > edm
+part body and chassis, 2 x 0.05 kg ABS: inject
+part wheels, 4 x 0.01 kg PVC: inject | rubber
+part axles, 2 x 0.005 kg steel wire: wire > zinc
+buy 1 x pull-back motor
+test: ndt
+ship: fit, cert

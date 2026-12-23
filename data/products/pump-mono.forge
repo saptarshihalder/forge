@@ -1,0 +1,21 @@
+product pump-mono
+name: Monoblock water pump, 1 HP
+hi: मोनोब्लॉक पानी पंप
+bn: মনোব্লক জলের পাম্প
+sector: farm
+trade: 841370
+standard: IS 9079
+line: 30000 a year at Rs 3200, value added 32%, 70 jobs
+
+part casing, 1 x 3.4 kg grey iron: pattern > cast.fe > turn > drill > powder
+part impeller, 1 x 0.3 kg bronze: cast.cu | inject > turn > balance
+part shaft, 1 x 0.8 kg EN8 steel: turn.cnc > grind.cyl
+part stator, 1 x 3.1 kg electrical steel: lam > wind > varnish
+part rotor, 1 x 1.8 kg steel and aluminium: lam > die.al > turn > balance
+part motor body, 1 x 1.6 kg aluminium: cast.al | die.al > turn > drill
+part seals, 1 x 0.05 kg nitrile rubber: rubber
+buy 2 x 6203 bearing
+buy 1 x mechanical seal
+buy 1 x run capacitor
+test: test.p, test.e, test.r
+ship: fit, cert

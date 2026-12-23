@@ -1,0 +1,20 @@
+product transformer
+name: Distribution transformer, 25 kVA
+hi: ट्रांसफॉर्मर
+bn: ট্রান্সফরমার
+sector: power
+trade: 850421
+standard: IS 1180
+line: 1600 a year at Rs 75000, value added 24%, 60 jobs
+
+part core, 1 x 75 kg CRGO steel: lam
+part windings, 1 x 42 kg aluminium wire: wind > varnish
+part leads, 1 x 2 kg copper: braze
+part tank, 1 x 55 kg steel plate: shear > bend > weld > blast > powder
+part radiators, 2 x 9 kg steel sheet: shear > weld > powder
+part cover, 1 x 11 kg steel plate: profile > drill > powder
+part gaskets, 1 x 0.8 kg nitrile rubber: rubber
+buy 7 x bushing
+buy 90 x litre transformer oil
+test: test.p, test.e, ndt
+ship: fit, cert

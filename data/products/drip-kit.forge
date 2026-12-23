@@ -1,0 +1,18 @@
+product drip-kit
+name: Drip irrigation kit, 1 acre
+hi: ड्रिप सिंचाई किट
+bn: ড্রিপ সেচ কিট
+sector: farm
+trade: 842482
+standard: IS 13488
+line: 3000 a year at Rs 28000, value added 28%, 40 jobs
+
+part drip line, 1 x 28 kg LLDPE: extrude
+part main pipe, 1 x 22 kg PVC: extrude
+part emitters, 4000 x 0.002 kg LLDPE: tool > inject
+part connectors, 120 x 0.01 kg polypropylene: tool > inject
+part filter body, 1 x 1.2 kg polypropylene: tool > inject
+part filter screen, 1 x 0.2 kg stainless steel: wire | stamp
+part gaskets, 20 x 0.005 kg EPDM: rubber
+test: test.p
+ship: fit, cert

@@ -1,0 +1,15 @@
+product manhole
+name: Manhole cover and frame
+hi: मैनहोल ढक्कन
+bn: ম্যানহোলের ঢাকনা
+sector: civic
+trade: 732510
+standard: IS 1726
+line: 20000 a year at Rs 4500, value added 30%, 70 jobs
+
+part cover, 1 x 52 kg ductile iron: pattern > cast.fe > blast > turn
+part frame, 1 x 34 kg ductile iron: pattern > cast.fe > blast > turn
+part cushion ring, 1 x 0.4 kg rubber: rubber
+part hinge pin, 1 x 0.6 kg steel bar: turn > zinc
+test: ndt
+ship: cert

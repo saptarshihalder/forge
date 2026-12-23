@@ -1,0 +1,22 @@
+product freezer
+name: Deep freezer, 200 litre
+hi: डीप फ्रीज़र
+bn: ডিপ ফ্রিজার
+sector: home
+trade: 841830
+standard: IS 7872
+line: 5000 a year at Rs 19000, value added 25%, 60 jobs
+
+part outer cabinet, 1 x 14 kg steel sheet: shear > bend > powder
+part inner liner, 1 x 6 kg aluminium sheet: shear > bend
+part insulation, 1 x 5 kg polyurethane: foam
+part cooling coil, 1 x 3 kg copper tube: tube > braze
+part sealed circuit, 1 x 0.2 kg refrigerant: braze > gas
+part lid, 1 x 4 kg steel and polyurethane: bend > foam > powder
+part door gasket, 1 x 0.3 kg PVC: extrude
+part baskets, 2 x 1 kg steel wire: wire > powder
+part wiring, 1 x 0.3 kg copper: harness
+buy 1 x hermetic compressor
+buy 1 x thermostat
+test: test.p, test.e, test.r
+ship: fit, cert

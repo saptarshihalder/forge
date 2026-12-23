@@ -1,0 +1,389 @@
+no	state	district	place	product	shop_type	forge_districts
+1	Andhra Pradesh	Anantpur	Rayadurg	Readymade Garments		
+2	Andhra Pradesh	Anantpur	Chitradurg	Jeans Garments		
+3	Andhra Pradesh	Chittoor	Nagari	Powerloom		
+4	Andhra Pradesh	Chittoor	Ventimalta, Srikalahasti, Chundur	Brass Utensils	utensils	tirupati
+5	Andhra Pradesh	East Godavari	East Godavari	Rice Mills		
+6	Andhra Pradesh	East Godavari	Rajahmundry	Graphite Crucibles		
+7	Andhra Pradesh	East Godavari	East Godavari	Coir & Coir Products		
+8	Andhra Pradesh	East Godavari	Rajahmundry	Aluminium Utensils	utensils	east-godavari
+9	Andhra Pradesh	East Godavari & West Godavari	East Godavari(EG) & West Godavari	Refractory Products		
+10	Andhra Pradesh	Guntur	Guntur	Powerloom		
+11	Andhra Pradesh	Guntur	Guntur	Lime Calcination		
+12	Andhra Pradesh	Guntur	Macherla	Wooden Furniture	wood	
+13	Andhra Pradesh	Hyderabad	Hyderabad	Ceiling Fan	appliance	hyderabad
+14	Andhra Pradesh	Hyderabad	Hyderabad	Electronic Goods	electronics	hyderabad
+15	Andhra Pradesh	Hyderabad	Hyderabad	Pharmaceuticals- Bulk Drugs		
+16	Andhra Pradesh	Hyderabad	Musheerabad	Leather Tanning		
+17	Andhra Pradesh	Hyderabad	Hyderabad	Hand Pumpsets	pumps	hyderabad
+18	Andhra Pradesh	Hyderabad	Hyderabad	Foundry	foundry	hyderabad
+19	Andhra Pradesh	Karimnagar	Sirsilla	Powerloom		
+20	Andhra Pradesh	Krishna	Machilipatnam	Gold Plating & Imitation Jewellery	plating	krishna
+21	Andhra Pradesh	Krishna	Vijayawada	Rice Mills		
+22	Andhra Pradesh	Krishna	Chundur, Kavadiguda, Charminar,Vijayawada	Steel Furniture	fab	ntr
+23	Andhra Pradesh	Kurnool	Adoni	Oil Mills		
+24	Andhra Pradesh	Kurnool	Kurnool	Artificial Diamonds		
+25	Andhra Pradesh	Kurnool, Cuddapah	Kurnool (Banaganapalle, Bethamcheria, Kolimigundla) Cuddapah	Polished Slabs		
+26	Andhra Pradesh	Prakasam	Markapuram	Stone Slate		
+27	Andhra Pradesh	Ranga Reddy	Balanagar, Jeedimetla & Kukatpally	Machine Tools	machinetools	hyderabad
+28	Andhra Pradesh	Srikakulam	Palasa	Cashew Processing		
+29	Andhra Pradesh	Visakhapatnam,East Godavari	Visakhapatnam, Kakinada	Marine Foods		
+30	Andhra Pradesh	Warangal	Warangal	Powerloom		
+31	Andhra Pradesh	Warangal	Warangal	Brassware	brass	warangal
+32	Andhra Pradesh	West Godavari	West Godavari	Rice Mills		
+33	Bihar	Begusarai	Barauni	Engineering & Fabrication	engg	begusarai
+34	Bihar	Muzzafarpur	Muzzafarpur	Food Products		
+35	Bihar	Patna	Patna	Brass and German Silver Utensils	utensils	patna
+36	Chhattisgarh	Durg, Rajnandgaon, Raipur	Durg, Rajnandgaon, Raipur	Steel Re-rolling	rolling	durg,raipur
+37	Chhattisgarh	Durg, Raipur	Durg, Raipur	Castings & Metal Fabrication	castforge	durg,raipur
+38	Delhi	North West Delhi	Wazirpur, Badli	Stainless Steel Utensils & Cutlery	utensils	delhi
+39	Delhi	South & West Delhi	Okhla, Mayapuri	Chemicals		
+40	Delhi	West & South	Naraina & Okhla	Electrical Engineering Equipment	electrical	delhi
+41	Delhi	West & South	Naraina & Okhla	Electronic Goods	electronics	delhi
+42	Delhi	North Delhi	Lawrence Road	Food Products		
+43	Delhi	South Delhi	Okhla, Wazirpur Flatted Factories Complex	Leather Products		
+44	Delhi	South, West Delhi	Okhla, Mayapuri, Anand Parbat	Mechanical Engineering Equipment	engg	delhi
+45	Delhi	West,South, East Delhi	Naraina, Okhla, Patparganj	Packaging Material		
+46	Delhi	West & South	Naraina & Okhla	Paper Products		
+47	Delhi	West & South	Naraina Udyog Nagar & Okhla	Plastic Products	plastics	delhi
+48	Delhi	West, South, North West	Naraina, Okhla, Shivaji Marg, Najafgarh Road	Rubber Products	rubber	delhi
+49	Delhi	North East Delhi	Shahadara & Vishwasnagar	Wire Drawing	wire	delhi
+50	Delhi	West & North West	Mayapuri & Wazirpur	Metal Fabrication	fab	delhi
+51	Delhi	West & North East	Kirtinagar & Tilak Nagar	Furniture	wood	delhi
+52	Delhi	North West Delhi	Wazirpur	Electro Plating	plating	delhi
+53	Delhi	South,West,North West & North West	Okhla, Mayapuri, Naraina, Wazirpur, Badli & G.T. Karnal Road	Auto Components	auto	delhi
+54	Delhi	North East Delhi, East Delhi & South	Shahdara, Gandhinagar, Okhla & Maidangari	Hosiery		
+55	Delhi	South & North East	Okhla & Shahdara	Readymade Garments		
+56	Delhi	South Delhi	Okhla	Sanitary Fittings	locks	delhi
+57	Gujarat	Ahmedabad	Ahmedabad	Pharmaceuticals		
+58	Gujarat	Ahmedabad	Ahmedabad	Dyes & Intermediates		
+59	Gujarat	Ahmedabad	Ahmedabad	Moulded Plastic Products	plastics	ahmedabad
+60	Gujarat	Ahmedabad	Ahmedabad	Readymade Garments		
+61	Gujarat	Ahmedabad	Ahmedabad	Textile Machinery Parts	textilem	ahmedabad
+62	Gujarat	Ahmedabad	Ahmedabad, Dhanduka	Diamond Processing		
+63	Gujarat	Ahmedabad	Ahmedabad	Machine Tools	machinetools	ahmedabad
+64	Gujarat	Ahmedabad	Ahmedabad	Castings & Forging	castforge	ahmedabad
+65	Gujarat	Ahmedabad	Ahmedabad	Steel Utensils	utensils	ahmedabad
+66	Gujarat	Ahmedabad	Ahmedabad	Wood Product & Furniture	wood	ahmedabad
+67	Gujarat	Ahmedabad	Ahmedabad	Paper Products		
+68	Gujarat	Ahmedabad	Ahmedabad	Leather Footwear		
+69	Gujarat	Ahmedabad	Ahmedabad	Washing Powder & Soap		
+70	Gujarat	Ahmedabad	Ahmedabad	Marble Slabs		
+71	Gujarat	Ahmedabad	Ahmedabad	Power Driven Pumps	pumps	ahmedabad
+72	Gujarat	Ahmedabad	Ahmedabad	Electronic Goods	electronics	ahmedabad
+73	Gujarat	Ahmedabad	Ahmedabad	Auto Parts	auto	ahmedabad
+74	Gujarat	Amreli	Savarkundla	Weights & Measures	instruments	amreli
+75	Gujarat	Amrelli, Juna Garh, Rajkot	Amrelli Juna Garh Rajkot belt	Oil Mills Machinery	engg	amreli,rajkot
+76	Gujarat	Bhavnagar	Alang	Ship Breaking	scrap	bhavnagar
+77	Gujarat	Bhavnagar	Bhavnagar	Steel Re-rolling	rolling	bhavnagar
+78	Gujarat	Bhavnagar	Bhavnagar	Machine Tools	machinetools	bhavnagar
+79	Gujarat	Bhavnagar	Bhavnagar	Plastic Processing	plastics	bhavnagar
+80	Gujarat	Bhavnagar	Bhavnagar	Diamond Processing		
+81	Gujarat	Gandhinagar	Kalol	Powerloom		
+82	Gujarat	Jamnagar	Jamnagar	Brass Parts	brass	jamnagar
+83	Gujarat	Jamnagar	Jamnagar	Wood Product & Furniture	wood	jamnagar
+84	Gujarat	Mahesana	Vijapur	Cotton Cloth Weaving		
+85	Gujarat	Rajkot	Dhoraji, Gondal, Rajkot	Oil Mills		
+86	Gujarat	Rajkot	Jetpur	Textile Printing		
+87	Gujarat	Rajkot	Morvi & Wankaner	Flooring Tiles(Clay)		
+88	Gujarat	Rajkot	Morvi	Wall Clocks	clocks	morbi
+89	Gujarat	Rajkot	Rajkot	Diesel Engines	pumps	rajkot
+90	Gujarat	Rajkot	Rajkot	Electric Motors	pumps	rajkot
+91	Gujarat	Rajkot	Rajkot	Castings & Forging	castforge	rajkot
+92	Gujarat	Rajkot	Rajkot	Machine Tools	machinetools	rajkot
+93	Gujarat	Rajkot	Rajkot	Diamond Processing		
+94	Gujarat	Surat	Surat, Choryasi	Diamond Processing		
+95	Gujarat	Surat	Surat	Powerloom		
+96	Gujarat	Surat	Surat	Wood Product & Furniture	wood	surat
+97	Gujarat	Surat	Surat	Textile Machinery	textilem	surat
+98	Gujarat	Surendranagar	Surendranagar & Thangadh	Ceramics		
+99	Gujarat	Surendranagar	Chotila	Sanitary Fittings	locks	surendranagar
+100	Gujarat	Vadodara	Vadodara	Pharmaceuticals- Bulk Drugs		
+101	Gujarat	Vadodara	Vadodara	Plastic Processing	plastics	vadodara
+102	Gujarat	Vadodara	Vadodara	Wood Product & Furniture	wood	vadodara
+103	Gujarat	Valsad	Pardi	Dyes & Intermediates		
+104	Gujarat	Valsad/Bharuch	Vapi/Ankleshwar	Chemicals		
+105	Gujarat	Valsad/Bharuch	Vapi/Ankleshwar	Pharmaceuticals- Bulk Drugs		
+106	Goa	South Goa	Margao	Pharmaceutical		
+107	Haryana	Ambala	Ambala	Mixies & Grinders	appliance	ambala
+108	Haryana	Ambala	Ambala	Scientific Instruments	instruments	ambala
+109	Haryana	Bhiwani	Bhiwani	Powerloom		
+110	Haryana	Bhiwani	Bhiwani	Stone Crushing		
+111	Haryana	Faridabad	Faridabad	Auto Components	auto	faridabad
+112	Haryana	Faridabad	Faridabad	Engineering Cluster	engg	faridabad
+113	Haryana	Faridabad	Faridabad	Stone Crushing		
+114	Haryana	Gurgaon	Gurgaon	Auto Components	auto	gurugram
+115	Haryana	Gurgaon	Gurgaon	Electronic Goods	electronics	gurugram
+116	Haryana	Gurgaon	Gurgaon	Electrical Engineering Equipment	electrical	gurugram
+117	Haryana	Gurgaon	Gurgaon	Readymade Garments		
+118	Haryana	Gurgaon	Gurgaon	Mechanical Engineering Equipment	engg	gurugram
+119	Haryana	Kaithal	Kaithal	Rice Mills		
+120	Haryana	Karnal	Karnal	Agricultural Implements	agri	karnal
+121	Haryana	Karnal, Kurukshetra,Panipat	Karnal,Kurukshetra,Panipat	Rice Mills		
+122	Haryana	Panchkula	Pinjore	Engineering Equipment	engg	panchkula
+123	Haryana	Panchkula	Panchkula	Stone Crushing		
+124	Haryana	Panipat	Panipat	Powerloom		
+125	Haryana	Panipat	Panipat	Shoddy Yarn		
+126	Haryana	Panipat	Samalkha	Foundry	foundry	panipat
+127	Haryana	Panipat	Panipat	Cotton Spinning		
+128	Haryana	Rohtak	Rohtak	Nuts/ Bolts	fasteners	rohtak
+129	Haryana	Yamuna Nagar	Yamuna Nagar	Plywood/Board/Blackboard	wood	yamunanagar
+130	Haryana	Yamunanagar	Jagadhri	Utensils	utensils	yamunanagar
+131	Himachal Pradesh	Kullu & Sirmaur	Kullu & Sirmaur	Food Processing		
+132	Himachal Pradesh	Kangra	Damtal	Stone Crushing		
+133	Himachal Pradesh	Solan	Parwanoo	Engineering Equipment	engg	solan
+134	Jammu & Kashmir	Anantnag	Anantnag	Cricket Bat		
+135	Jammu & Kashmir	Jammu	Jammu	Steel Re-rolling	rolling	jammu
+136	Jammu & Kashmir	Jammu/ Kathua	Jammu/ Kathua	Oil Mills		
+137	Jammu & Kashmir	Jammu/ Kathua	Jammu/ Kathua	Rice Mills		
+138	Jammu & Kashmir	Srinagar	Srinagar	Timber Joinery/ Furniture	wood	srinagar
+139	Jharkhand	Sarikela-Kharsawan	Adityapur	Auto Components	auto	seraikela
+140	Jharkhand	East Singhbhum	Jamshedpur	Engineering & Fabrication	engg	east-singhbhum
+141	Jharkhand	Bokaro	Bokaro	Engineering & Fabrication	engg	bokaro
+142	Karnataka	Bangalore	Bangalore	Machine Tools	machinetools	bengaluru
+143	Karnataka	Bangalore	Bangalore	Powerloom		
+144	Karnataka	Bangalore	Bangalore	Electronic Goods	electronics	bengaluru
+145	Karnataka	Bangalore	Bangalore	Readymade Garments		
+146	Karnataka	Bangalore	Bangalore	Light Engineering	engg	bengaluru
+147	Karnataka	Bangalore	Bangalore	Leather Products		
+148	Karnataka	Belgaum	Belgaum	Foundry	foundry	belagavi
+149	Karnataka	Belgaum	Belgaum	Powerloom		
+150	Karnataka	Bellary	Bellary	Jeans Garments		
+151	Karnataka	Bijapur	Bijapur	Oil Mills		
+152	Karnataka	Dharwad	Hubli, Dharwad	Agriculture Implements and Tractor Trailer	agri	dharwad
+153	Karnataka	Gadag	Gadag Betgeri	Powerloom		
+154	Karnataka	Gulburga	Gulburga Gadagh belt	Dal Mills		
+155	Karnataka	Hassan	Arasikare	Coir & Coir Products		
+156	Karnataka	Mysore	Mysore	Food Products		
+157	Karnataka	Mysore	Mysore	Silk		
+158	Karnataka	Raichur	Raichur	Leather Products		
+159	Karnataka	Shimoga	Shimoga	Rice Mills		
+160	Karnataka	South Kannada	Mangalore	Food Products		
+161	Kerala	Alappuzha	Alappuzha	Coir & Coir Products		
+162	Kerala	Ernakulam	Ernakulam	Rubber Products	rubber	ernakulam
+163	Kerala	Ernakulam	Ernakulam	Powerloom		
+164	Kerala	Ernakulam	Kochi	Sea Food Processing		
+165	Kerala	Kannur	Kannur	Powerloom		
+166	Kerala	Kollam	Kollam	Coir & Coir Products		
+167	Kerala	Kottayam	Kottayam	Rubber Products	rubber	kottayam
+168	Kerala	Mallappuram	Mallappuram	Powerloom		
+169	Kerala	Palakkad	Palakkad	Powerloom		
+170	Kerala		Faizlure	Powerloom		
+171	Maharashtra	Ahmednagar	Ahmednagar	Auto Components	auto	ahilyanagar
+172	Maharashtra	Akola	Akola	Oil Mills (Cotton seed)		
+173	Maharashtra	Akola	Akola	Dal Mills		
+174	Maharashtra	Aurangabad	Aurangabad	Auto Components	auto	sambhajinagar
+175	Maharashtra	Aurangabad	Aurangabad	Pharmaceuticals- Bulk Drugs		
+176	Maharashtra	Bhandara	Bhandara	Rice Mills		
+177	Maharashtra	Chandrapur	Chandrapur	Roofing Tiles		
+178	Maharashtra	Chandrapur	Chandrapur	Rice Mills		
+179	Maharashtra	Dhule	Dhule	Chilly Powder		
+180	Maharashtra	Gadchiroli	Gadchiroli	Castings & Forging	castforge	gadchiroli
+181	Maharashtra	Gadchiroli	Gadchiroli	Rice Mills		
+182	Maharashtra	Gondia	Gondiya	Rice Mills		
+183	Maharashtra	Jalgaon	Jalgaon	Dal Mills		
+184	Maharashtra	Jalgaon	Jalgaon	Agriculture Implements	agri	jalgaon
+185	Maharashtra	Jalna	Jalna	Engineering Equipment	engg	jalna
+186	Maharashtra	Kolhapur	Kolhapur	Diesel Engines	pumps	kolhapur
+187	Maharashtra	Kolhapur	Kolhapur	Foundry	foundry	kolhapur
+188	Maharashtra	Kolhapur	Ichalkaranji	Powerloom		
+189	Maharashtra	Mumbai	Mumbai	Electronic Goods	electronics	mumbai
+190	Maharashtra	Mumbai	Mumbai	Pharmaceutical - Basic Drugs		
+191	Maharashtra	Mumbai	Mumbai	Toys (Plastic)	toys	mumbai
+192	Maharashtra	Mumbai	Mumbai	Readymade Garments		
+193	Maharashtra	Mumbai	Mumbai	Hosiery		
+194	Maharashtra	Mumbai	Mumbai	Machine Tools	machinetools	mumbai
+195	Maharashtra	Mumbai	Mumbai	Engineering Equipment	engg	mumbai
+196	Maharashtra	Mumbai	Mumbai	Chemicals		
+197	Maharashtra	Mumbai	Mumbai	Packaging Material		
+198	Maharashtra	Mumbai	Mumbai	Handtools	handtools	mumbai
+199	Maharashtra	Mumbai	Mumbai	Plastic Products	plastics	mumbai
+200	Maharashtra	Nagpur	Nagpur	Powerloom		
+201	Maharashtra	Nagpur	Nagpur	Engineering & Fabrication	engg	nagpur
+202	Maharashtra	Nagpur	Nagpur	Steel Furniture	fab	nagpur
+203	Maharashtra	Nagpur	Nagpur(Butibori)	Readymade Garments		
+204	Maharashtra	Nagpur	Nagpur	Handtools	handtools	nagpur
+205	Maharashtra	Nagpur	Nagpur	Food Processing		
+206	Maharashtra	Nanded	Nanded	Dal Mills		
+207	Maharashtra	Nashik	Malegaon	Powerloom		
+208	Maharashtra	Nashik	Nashik	Steel Furniture	fab	nashik
+209	Maharashtra	Pune	Pune	Auto Components	auto	pune
+210	Maharashtra	Pune	Pune	Electronic Goods	electronics	pune
+211	Maharashtra	Pune	Pune	Food Products		
+212	Maharashtra	Pune	Pune	Readymade Garments		
+213	Maharashtra	Pune	Pune	Pharmaceuticals- Bulk Drugs		
+214	Maharashtra	Pune	Pune	Fibre Glass	frp	pune
+215	Maharashtra	Ratnagiri	Ratnagiri	Canned & Processed Fish		
+216	Maharashtra	Sangli	Sangli	M S Rods	rolling	sangli
+217	Maharashtra	Sangli	Madhavanagar	Powerloom		
+218	Maharashtra	Satara	Satara	Leather Tanning		
+219	Maharashtra	Sholapur	Sholapur	Powerloom		
+220	Maharashtra	Sindhudurg	Sindhudurg	Cashew Processing		
+221	Maharashtra	Sindhudurg	Sindhudurg	Copper Coated Wires	wire	sindhudurg
+222	Maharashtra	Thane	Bhiwandi	Powerloom		
+223	Maharashtra	Thane	Kalyan	Confectionery		
+224	Maharashtra	Thane	Vashind	Chemicals		
+225	Maharashtra	Thane	Tarapur, Thane-Belapur	Pharmaceuticals- Bulk Drugs		
+226	Maharashtra	Thane	Thane	Sea Food		
+227	Maharashtra	Wardha	Wardha	Solvent Oil		
+228	Maharashtra	Yavatmal	Yavatmal	Dal Mills		
+229	Madhya Pradesh	Bhopal	Bhopal	Engineering Equipment	engg	bhopal
+230	Madhya Pradesh	Dewas	Dewas	Electrical Goods	electrical	dewas
+231	Madhya Pradesh	East Nimar	Burhanpur	Powerloom		
+232	Madhya Pradesh	Indore	Indore	Pharmaceuticals-Bulk Drugs		
+233	Madhya Pradesh	Indore	Indore	Readymade Garments		
+234	Madhya Pradesh	Indore	Indore	Food Processing		
+235	Madhya Pradesh	Indore	Pithampur	Auto Components	auto	dhar
+236	Madhya Pradesh	Jabalpur	Jabalpur	Readymade Garments		
+237	Madhya Pradesh	Jabalpur	Jabalpur	Powerloom		
+238	Madhya Pradesh	Ujjain	Ujjain	Powerloom		
+239	Orissa	Balangir	Balangir	Rice Mills		
+240	Orissa	Balasore	Balasore	Rice Mills		
+241	Orissa	Balasore	Balasore	Powerloom		
+242	Orissa	Cuttack	Cuttack	Rice Mills		
+243	Orissa	Cuttack	Cuttack	Chemicals & Pharmaceuticals		
+244	Orissa	Cuttack	Cuttack (Jagatpur)	Engineering & Fabrication	engg	cuttack
+245	Orissa	Cuttack	Cuttack	Spices		
+246	Orissa	Dhenkanal	Dhenkanal	Powerloom		
+247	Orissa	Ganjam	Ganjam	Powerloom		
+248	Orissa	Ganjam	Ganjam	Rice Mills		
+249	Orissa	Koraput	Koraput	Rice Mills		
+250	Orissa	Puri	Puri	Rice Mills		
+251	Orissa	Sambhalpur	Sambhalpur	Rice Mills		
+252	Punjab	Amritsar	Amritsar	Rice Mills		
+253	Punjab	Amritsar	Amritsar	Shoddy Yarn		
+254	Punjab	Amritsar	Amritsar	Powerloom		
+255	Punjab	Fatehgarh Sahib	Mandi Govindgarh	Steel Re-rolling	rolling	fatehgarh-sahib
+256	Punjab	Gurdaspur	Batala	Machine Tools	machinetools	gurdaspur
+257	Punjab	Gurdaspur	Batala, Gurdaspur	Rice Mills		
+258	Punjab	Gurdaspur	Batala	Castings & Forging	castforge	gurdaspur
+259	Punjab	Jalandhar	Jalandhar	Sports Goods		
+260	Punjab	Jalandhar	Jalandhar	Agricultural Implements	agri	jalandhar
+261	Punjab	Jalandhar	Jalandhar	Handtools	handtools	jalandhar
+262	Punjab	Jalandhar	Jalandhar	Rubber Goods	rubber	jalandhar
+263	Punjab	Jalandhar	Kartarpur	Wooden Furniture	wood	jalandhar
+264	Punjab	Jalandhar	Jalandhar	Leather Tanning		
+265	Punjab	Jalandhar	Jalandhar	Leather Footwear		
+266	Punjab	Jalandhar	Jalandhar	Surgical Instruments	handtools	jalandhar
+267	Punjab	Kapurthala	Kapurthala	Rice Mills		
+268	Punjab	Kapurthala	Phagwara	Diesel Engines	pumps	kapurthala
+269	Punjab	Ludhiana	Ludhiana	Auto Components	auto	ludhiana
+270	Punjab	Ludhiana	Ludhiana	Bicycle Parts	cycle	ludhiana
+271	Punjab	Ludhiana	Ludhiana	Hosiery		
+272	Punjab	Ludhiana	Ludhiana	Sewing M/C Components	cycle	ludhiana
+273	Punjab	Ludhiana	Ludhiana	Industrial Fasteners	fasteners	ludhiana
+274	Punjab	Ludhiana	Ludhiana	Handtools	handtools	ludhiana
+275	Punjab	Ludhiana	Ludhiana	Machine Tools	machinetools	ludhiana
+276	Punjab	Ludhiana	Ludhiana	Forging	forging	ludhiana
+277	Punjab	Ludhiana	Ludhiana	Electroplating	plating	ludhiana
+278	Punjab	Moga	Moga	Wheat Threshers	agri	moga
+279	Punjab	Patiala	Patiala	Agricultural Implements	agri	patiala
+280	Punjab	Patiala	Patiala	Cutting Tools	handtools	patiala
+281	Punjab	Sangrur	Sangrur	Rice Mills		
+282	Rajasthan	Alwar,S. Madhopur, Bharatpur	Alwar, S. Madhopur Bharatpur belt	Oil Mills		
+283	Rajasthan	Ajmer	Kishangarh	Marble Slabs		
+284	Rajasthan	Ajmer	Kishangarh	Powerloom		
+285	Rajasthan	Alwar	Alwar	Chemicals		
+286	Rajasthan	Bikaner	Bikaner	Papad Mangodi, Namkin		
+287	Rajasthan	Bikaner	Bikaner	Plaster of Paris		
+288	Rajasthan	Dausa	Mahuwa	Sand Stone		
+289	Rajasthan	Gaganagar	Ganganagar	Food Processing		
+290	Rajasthan	Jaipur	Jaipur	Gems & Jewellery		
+291	Rajasthan	Jaipur	Jaipur	Ball Bearing	bearing	jaipur
+292	Rajasthan	Jaipur	Jaipur	Electrical Engineering Equipment	electrical	jaipur
+293	Rajasthan	Jaipur	Jaipur	Food Products		
+294	Rajasthan	Jaipur	Jaipur	Garments		
+295	Rajasthan	Jaipur	Jaipur	Lime		
+296	Rajasthan	Jaipur	Jaipur	Mechanical Engineering Equipment	engg	jaipur
+297	Rajasthan	Jhalawar	Jhalawar	Marble Slabs		
+298	Rajasthan	Nagaur	Nagaur	Handtools	handtools	nagaur
+299	Rajasthan	Sikar	Shikhawati	Wooden Furniture	wood	sikar
+300	Rajasthan	Sirohi	Sirohi	Marble Slabs		
+301	Rajasthan	Udaipur	Udaipur	Marble Slabs		
+302	Tamil Nadu	Chennai	Chennai	Auto components	auto	chennai
+303	Tamil Nadu	Chennai	Chennai	Leather Products		
+304	Tamil Nadu	Chennai	Chennai	Electroplating	plating	chennai
+305	Tamil Nadu	Coimbatore	Coimbatore	Diesel Engines	pumps	coimbatore
+306	Tamil Nadu	Coimbatore	Coimbatore	Agricultural Implements	agri	coimbatore
+307	Tamil Nadu	Coimbatore	Tirupur	Hosiery		
+308	Tamil Nadu	Coimbatore	Coimbatore	Machine Tools	machinetools	coimbatore
+309	Tamil Nadu	Coimbatore	Coimbatore	Castings & Forging	castforge	coimbatore
+310	Tamil Nadu	Coimbatore	Coimbatore, Palladam, Kannam Palayam	Powerloom		
+311	Tamil Nadu	Coimbatore	Coimbatore	Wet Grinding Machines	appliance	coimbatore
+312	Tamil Nadu	Erode	Surampatti	Powerloom		
+313	Tamil Nadu	Karur	Karur	Powerloom		
+314	Tamil Nadu	Madurai	Madurai	Readymade Garments		
+315	Tamil Nadu	Madurai	Madurai	Rice Mills		
+316	Tamil Nadu	Madurai	Madurai	Dal Mills		
+317	Tamil Nadu	Namakkal	Thiruchengode	Rigs	body	namakkal
+318	Tamil Nadu	Salem	Salem	Readymade Garments		
+319	Tamil Nadu	Salem	Salem	Starch & Sago		
+320	Tamil Nadu	Thanjavur	Thanjavur	Rice Mills		
+321	Tamil Nadu	Tiruchirappalli	Tiruchirappalli	Engineering Equipment	engg	tiruchirappalli
+322	Tamil Nadu	Tiruchirappalli	Tiruchirapalli (Rural)	Artificial Diamonds		
+323	Tamil Nadu	Tuticorin	Kovilpathi	Safety Matches		
+324	Tamil Nadu	Vellore	Ambur,Vaniyambadi, Pallar Valley	Leather Tanning		
+325	Tamil Nadu	Virdhunagar	Rajapalayam	Cotton Mills(Gauge Cloth)		
+326	Tamil Nadu	Virudhunagar	Virudhunagar	Tin Container	fab	virudhunagar
+327	Tamil Nadu	Virudhunagar	Sivakasi	Printing		
+328	Tamil Nadu	Virudhunagar	Sivakasi	Safety Matches & Fire Works		
+329	Tamil Nadu	Virudhunagar	Srivilliputhur	Toilet Soap		
+330	Uttar Pradesh	Agra	Agra	Foundry	foundry	agra
+331	Uttar Pradesh	Agra	Agra	Leather Footwear		
+332	Uttar Pradesh	Agra	Agra	Mechanical Engineering Equipment	engg	agra
+333	Uttar Pradesh	Aligarh	Aligarh	Brass & Gunmetal Statues	brass	aligarh
+334	Uttar Pradesh	Aligarh	Aligarh	Locks	locks	aligarh
+335	Uttar Pradesh	Aligarh	Aligarh	Building Hardware	locks	aligarh
+336	Uttar Pradesh	Allahabad	Mau	Powerloom		
+337	Uttar Pradesh	Allahabad	Mau Aima	Leather Products		
+338	Uttar Pradesh	Banda	Banda	Powerloom		
+339	Uttar Pradesh	Bulandshahr	Khurja	Ceramics		
+340	Uttar Pradesh	Firozabad	Firozabad	Glass Products		
+341	Uttar Pradesh	Gautam Buddha Nagar	Noida	Electronic Goods	electronics	noida
+342	Uttar Pradesh	Gautam Buddha Nagar	Noida	Toys	toys	noida
+343	Uttar Pradesh	Gautam Buddha Nagar	Noida	Chemicals		
+344	Uttar Pradesh	Gautam Buddha Nagar	Noida	Electrical Engineering Equipment	electrical	noida
+345	Uttar Pradesh	Gautam Buddha Nagar	Noida	Garments		
+346	Uttar Pradesh	Gautam Buddha Nagar	Noida	Mechanical Engineering Equipment	engg	noida
+347	Uttar Pradesh	Gautam Buddha Nagar	Noida	Packaging Material		
+348	Uttar Pradesh	Gautam Buddha Nagar	Noida	Plastic Products	plastics	noida
+349	Uttar Pradesh	Ghaziabad	Ghaziabad	Chemicals		
+350	Uttar Pradesh	Ghaziabad	Ghaziabad	Mechanical Engineering Equipment	engg	ghaziabad
+351	Uttar Pradesh	Ghaziabad	Ghaziabad	Packaging Material		
+352	Uttar Pradesh	Gorakhpur	Gorakhpur	Powerloom		
+353	Uttar Pradesh	Hathras	Hathras	Sheetwork (Globe, Lamp)	sheetwork	hathras
+354	Uttar Pradesh	Jhansi	Jhansi	Powerloom		
+355	Uttar Pradesh	Kannauj	Kannauj	Perfumery & Essential Oils		
+356	Uttar Pradesh	Kanpur	Kanpur	Saddlery		
+357	Uttar Pradesh	Kanpur	Kanpur	Cotton Hosiery		
+358	Uttar Pradesh	Kanpur	Kanpur	Leather Products		
+359	Uttar Pradesh	Meerut	Meerut	Sports Goods		
+360	Uttar Pradesh	Meerut	Meerut	Scissors	handtools	meerut
+361	Uttar Pradesh	Moradabad	Moradabad	Brassware	brass	moradabad
+362	Uttar Pradesh	Muzaffarnagar	Muzaffarnagar	Rice Mills		
+363	Uttar Pradesh	Saharanpur	Saharanpur	Rice Mills		
+364	Uttar Pradesh	Saharanpur	Saharanpur	Woodwork	wood	saharanpur
+365	Uttar Pradesh	Varanasi	Varanasi	Sheetwork (Globe, Lamp)	sheetwork	varanasi
+366	Uttar Pradesh	Varanasi	Varanasi	Powerloom		
+367	Uttar Pradesh	Varanasi	Varanasi	Agricultural Implements	agri	varanasi
+368	Uttar Pradesh	Varanasi	Varanasi	Electric Fan	appliance	varanasi
+369	Uttaranchal	Dehradun	Dehradun	Miniature Vacuum Bulb		
+370	Uttaranchal	Haridwar	Roorkee	Survey Instruments	instruments	haridwar
+371	Uttaranchal	Udham Singh Nagar	Rudrapur	Rice Mills		
+372	West Bengal	Bankura	Barjora	Fishing Hooks (Information awaited)		
+373	West Bengal	HMC & Bally Municipal area	Howrah	Foundry	foundry	howrah
+374	West Bengal	Howrah	Bargachia,Mansinghapur, Hantal, Sahadatpur & Jagatballavpur	Locks	locks	howrah
+375	West Bengal	Howrah	HMC & Bally Municipal area Sevok Rd	Steel Re-rolling	rolling	howrah
+376	West Bengal	Howrah	Domjur	Artificial & Real Jewellery		
+377	West Bengal	Cooch Bihar	Cooch Bihar-I, Tufanganj,Mathabangha, Mekhliganj	Sitalpati/ Furniture		
+378	West Bengal	Kolkata	Wellington, Khanpur	Electric Fans	appliance	kolkata
+379	West Bengal	Kolkata	Sovabazar, Cossipur	Hosiery		
+380	West Bengal	Kolkata	Metiaburuj Ward No. 138 to 141	Readymade Garments		
+381	West Bengal	Kolkata	Tiljala, Topsia, Phoolbagan	Leather Goods		
+382	West Bengal	Kolkata	Daspara(Ultadanga), Ahiritola	Dal Mills		
+383	West Bengal	Kolkata	Taltala, Lenin, Sarani	Mechanical Engineering Equipment	engg	kolkata
+384	West Bengal	Kolkata	Bowbazar, Kalighat	Wood Products	wood	kolkata
+385	West Bengal	Nadia	Matiary,Dharmada,Nabadwip	Bell/Metal Utensils	utensils	nadia
+386	West Bengal	Nadia	Ranaghat	Powerloom		
+387	West Bengal	Purulia	Jhalda Proper, Purulia,Begunkodar & Tanasi	Handtools	handtools	purulia
+388	West Bengal	South 24 Parganas	Kalyanpur,Purandarpur, Dhopagachi	Surgical Instruments	handtools	south-24-parganas

@@ -1,0 +1,19 @@
+product air-cooler
+name: Desert air cooler
+hi: एयर कूलर
+bn: এয়ার কুলার
+sector: home
+trade: 847960
+standard: IS 3315
+line: 15000 a year at Rs 5200, value added 25%, 50 jobs
+
+part cabinet, 1 x 9 kg steel sheet: shear > bend > powder
+part fan blade, 1 x 0.6 kg aluminium sheet: stamp > balance
+part fan motor, 1 x 2.8 kg electrical steel: lam > wind > varnish > balance
+part tank, 1 x 2.4 kg polypropylene: inject | frp
+part louvres, 1 x 0.8 kg ABS: inject
+part wiring, 1 x 0.2 kg copper: harness
+buy 1 x cooler pump
+buy 3 x cooling pad
+test: test.e, test.r
+ship: fit, cert

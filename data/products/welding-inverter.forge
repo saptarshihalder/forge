@@ -1,0 +1,19 @@
+product welding-inverter
+name: Inverter welding set, 200 A
+hi: वेल्डिंग इन्वर्टर
+bn: ওয়েল্ডিং ইনভার্টার
+sector: shop
+trade: 851539
+standard: IS/IEC 60974
+line: 12000 a year at Rs 6800, value added 28%, 50 jobs
+
+part control board, 1 x 0.2 kg FR4: pcb > smt > code
+part power board, 1 x 0.9 kg FR4: pcb > smt
+part transformer and choke, 1 x 1.1 kg ferrite and copper: wind > varnish
+part case, 1 x 2.6 kg steel sheet: shear > bend > powder
+part front panel, 2 x 0.2 kg ABS: inject
+part wiring, 1 x 0.3 kg copper: harness
+buy 1 x aluminium heat sink
+buy 1 x cooling fan
+test: test.e, test.r
+ship: fit, cert

@@ -1,0 +1,23 @@
+product solar-pump
+name: Solar pump set, 3 HP
+hi: सोलर पंप
+bn: সোলার পাম্প
+sector: farm
+trade: 841370
+standard: MNRE specification
+line: 1500 a year at Rs 110000, value added 25%, 60 jobs
+
+part pump end, 1 x 9 kg grey iron: pattern > cast.fe > turn > drill > powder
+part impeller, 1 x 0.6 kg bronze: cast.cu > turn > balance
+part shaft, 1 x 1.2 kg EN8 steel: turn.cnc > grind.cyl
+part stator, 1 x 5 kg electrical steel: lam > wind > varnish
+part magnet rotor, 1 x 2.4 kg steel and ferrite: lam > magnet > balance
+part motor body, 1 x 3 kg aluminium: cast.al | die.al > turn > drill
+part controller board, 1 x 0.4 kg FR4: pcb > smt > code
+part controller box, 1 x 3 kg steel sheet: shear > bend > powder
+part panel frame, 1 x 95 kg structural steel: shear > drill > weld > galv
+part cable set, 1 x 2 kg copper: harness
+buy 9 x 340 W solar panel
+buy 2 x 6205 bearing
+test: test.p, test.e, test.r
+ship: fit, cert

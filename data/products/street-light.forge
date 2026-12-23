@@ -1,0 +1,18 @@
+product street-light
+name: LED street light, 60 W
+hi: एलईडी स्ट्रीट लाइट
+bn: এলইডি স্ট্রিট লাইট
+sector: power
+trade: 940542
+standard: IS 10322
+line: 40000 a year at Rs 1900, value added 28%, 50 jobs
+
+part housing, 1 x 1.6 kg aluminium: die.al > drill > powder
+part LED board, 1 x 0.2 kg aluminium-core board: pcb > smt
+part driver, 1 x 0.3 kg FR4: pcb > smt
+part lens, 1 x 0.2 kg polycarbonate: tool > inject
+part gasket, 1 x 0.03 kg silicone rubber: rubber
+part pole bracket, 1 x 0.7 kg steel: shear > bend > weld > powder
+part wiring, 1 x 0.1 kg copper: harness
+test: test.p, test.e, test.r
+ship: fit, cert

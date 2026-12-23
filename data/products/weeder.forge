@@ -1,0 +1,18 @@
+product weeder
+name: Power weeder, 5 HP
+hi: पावर वीडर
+bn: পাওয়ার উইডার
+sector: farm
+trade: 843229
+line: 3000 a year at Rs 38000, value added 28%, 65 jobs
+
+part gearbox case, 2 x 2.4 kg aluminium: cast.al | cast.fe > bore > drill
+part gears, 4 x 0.6 kg 20MnCr5 steel: forge > turn > gear > carb > grind.cyl
+part shafts, 2 x 1.1 kg EN353 steel: turn.cnc > slot > carb > grind.cyl
+part tines, 24 x 0.35 kg spring steel: shear > forge > harden
+part frame and handles, 1 x 11 kg steel tube: tube > weld > powder
+part guard, 1 x 3 kg steel sheet: shear > bend > powder
+buy 1 x 5 HP petrol engine
+buy 6 x bearing and oil seal
+test: test.r
+ship: fit

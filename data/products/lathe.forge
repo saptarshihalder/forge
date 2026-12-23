@@ -1,0 +1,22 @@
+product lathe
+name: Centre lathe, 1 metre
+hi: लेथ मशीन
+bn: লেদ মেশিন
+sector: shop
+trade: 845819
+standard: IS 1878
+line: 350 a year at Rs 260000, value added 42%, 90 jobs
+
+part bed, 1 x 320 kg grey iron: pattern > cast.fe > mill > induct > grind.surf
+part headstock, 1 x 95 kg grey iron: pattern > cast.fe > bore > drill
+part spindle, 1 x 18 kg alloy steel: forge > turn.cnc > induct > grind.cyl
+part gears, 14 x 1.4 kg EN353 steel: turn > gear > carb
+part lead screw, 1 x 9 kg EN8 steel: turn.cnc > slot
+part carriage and slides, 1 x 70 kg grey iron: cast.fe > mill > grind.surf
+part tailstock, 1 x 28 kg grey iron: cast.fe > bore > hone
+part hand wheels, 3 x 1.5 kg grey iron: cast.fe > turn > chrome
+part guards and tray, 1 x 30 kg steel sheet: shear > bend > powder
+part electricals, 1 x 4 kg copper and steel: panel
+buy 1 x 3 HP motor
+test: gauge, test.r
+ship: fit
