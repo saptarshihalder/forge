@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // forge compile <product|file.forge> --at <district>
 // forge ladder --at <district> [--budget 50] [--goal value|jobs|imports]
+// forge make --at <district> --machines turn:3,weld:2,stamp:1 [--workers 8] [--cash 50000] [--free 0.5] [--theirs]
 // forge check --at <district>
 // forge seed
 // forge clear <debts.csv> [--cash 100000]
@@ -17,9 +18,12 @@ import { bridge, clear, parseDebts } from '../engine/clearing.ts';
 import { GAUGES, judge, type Gauge } from '../engine/coupon.ts';
 import * as L from '../engine/ladder.ts';
 import { format, parse } from '../engine/lang.ts';
-import { loadWorld } from '../engine/load.ts';
+import { loadBook, loadWorld } from '../engine/load.ts';
 import * as N from '../engine/national.ts';
 import { COURIER, NOBODY, inline, route } from '../engine/route.ts';
+import { grow } from '../engine/grow.ts';
+import { outlook, output } from '../engine/returns.ts';
+import { askFirst, hireable, whatToMake } from '../engine/shop.ts';
 import type { Goal } from '../engine/world.ts';
 
 const world = loadWorld();
@@ -75,13 +79,31 @@ function ladder(at: string | undefined, budget: number | undefined, goal: Goal) 
     return;
   }
   const p = L.plan(P, lad, budget), c0 = L.chances(P, new Uint8Array(P.n)), c1 = L.chances(P, p.set);
-  console.log(`Spend ${rs(p.cost)}. Worth ${unit(p.value)}, up from ${unit(lad.rungs[0].value)}. No plan at this budget beats ${unit(p.ceiling)}.\n`);
+  const [low, likely, high] = outlook(output(world, c1) - output(world, c0), p.cost);
+  console.log(`Spend ${rs(p.cost)}. If every line sold out: ${unit(p.value)}, up from ${unit(lad.rungs[0].value)}. No plan at this budget beats ${unit(p.ceiling)}.`);
+  console.log(`Likely new income: ${rs(likely.fresh)} a year (${rs(low.fresh)} to ${rs(high.fresh)}), and ${rs(likely.plant + likely.stock)} more for ordinary machines, sheds and stock.\n`);
   const items = [...p.set.keys()].filter((k) => p.set[k]).map((k) => ({ k, ...L.how(world, P, p.set, k) }));
   for (const verb of ['find', 'borrow', 'build', 'buy'] as const)
     for (const i of items.filter((x) => x.verb === verb).sort((a, b) => b.cost - a.cost))
       console.log(`  ${verb.padEnd(7)} ${world.caps[i.k].id.padEnd(10)} ${rs(i.cost).padStart(14)}  ${world.caps[i.k].machine}`);
   const lit = world.products.map((x, i) => ({ x, a: c0[i], b: c1[i] })).filter((y) => y.b - y.a > 0.15).sort((a, b) => b.b - a.b);
   console.log(`\nMoves most: ${lit.slice(0, 12).map((y) => `${y.x.name.en} ${pct(y.a)} to ${pct(y.b)}`).join('; ')}`);
+}
+
+function make(at: string | undefined, machines: string | undefined, workers: number, cash: number, free: number, theirs: boolean) {
+  const d = districtOr(at), book = loadBook(world), near = hireable(world, believe(world, d));
+  if (!machines) fail('Say what machines there are, for example --machines turn:3,weld:2,stamp:1');
+  const has = new Map(machines.split(',').map((m): [number, number] => {
+    const [id, n] = m.split(':');
+    if (!world.capIds.has(id)) fail(`No machine called "${id}". Known: ${[...world.capIds].join(', ')}`);
+    return [world.cap(id).index, Number(n ?? 1)];
+  }));
+  const shop = { machines: has, workers, cash, free, theirs }, list = whatToMake(world, book, shop, near), r = (x: number) => `Rs ${Math.round(x).toLocaleString('en-IN')}`;
+  if (!list.length) return console.log('Nothing on the list pays with these machines and this money.');
+  for (const c of list.slice(0, 8)) console.log(`${c.item.name.en.padEnd(34)} ${r(c.now.profit).padStart(11)} a month   ${r(c.profit[0])} to ${r(c.profit[2])}   ${pct(c.ahead).padStart(4)} pay back in a year   held back by ${c.now.limit}`);
+  const ask = askFirst(list)[0], WHAT = { price: 'the price buyers pay', month: 'how many buyers need a month', minutes: 'how many minutes one takes' };
+  if (ask) console.log(`\nAsk first: ${WHAT[ask.about]}, ${ask.item.name.en}. The choice flips at ${Math.round(ask.flip!)}.`);
+  console.log(`\n${grow(world, book, shop, near, list[0]).map((s) => `Month ${Math.round(s.at)}: ${r(s.profit)} a month, ${s.items.map((i) => i.name.en).join(' + ')}${s.add && 'cap' in s.add ? `, after ${s.add.built ? 'building' : 'buying'} ${world.caps[s.add.cap].thing}` : ''}`).join('\n')}`);
 }
 
 function check(at: string | undefined) {
@@ -172,18 +194,19 @@ if (!isMainThread) {
 } else {
   const { values, positionals } = parseArgs({
     allowPositionals: true,
-    options: { at: { type: 'string' }, budget: { type: 'string' }, goal: { type: 'string', default: 'value' }, cash: { type: 'string' }, write: { type: 'boolean', default: false } },
+    options: { at: { type: 'string' }, budget: { type: 'string' }, goal: { type: 'string', default: 'value' }, cash: { type: 'string' }, write: { type: 'boolean', default: false }, machines: { type: 'string' }, workers: { type: 'string', default: '4' }, free: { type: 'string', default: '0.5' }, theirs: { type: 'boolean', default: false } },
   });
   const [command, arg] = positionals;
   if (command === 'compile' && arg) compile(arg, values.at);
   else if (command === 'ladder') ladder(values.at, values.budget === undefined ? undefined : Number(values.budget), values.goal as Goal);
+  else if (command === 'make') make(values.at, values.machines, Number(values.workers), Number(values.cash ?? 50_000), Number(values.free), values.theirs);
   else if (command === 'check') check(values.at);
   else if (command === 'seed') seed();
   else if (command === 'clear') clearing(arg, values.cash ? Number(values.cash) : undefined);
   else if (command === 'coupon') coupon(arg);
   else if (command === 'national') await national(values.write);
   else {
-    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 8).map((l) => l.replace('// ', '  ')).join('\n'));
+    console.log(readFileSync(new URL(import.meta.url), 'utf8').split('\n').slice(1, 9).map((l) => l.replace('// ', '  ')).join('\n'));
     process.exitCode = command ? 1 : 0;
   }
 }

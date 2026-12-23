@@ -1,0 +1,13 @@
+id	name_en	name_hi	name_bn	rs_kg
+ms	Mild steel	माइल्ड स्टील	মাইল্ড স্টিল	64
+en8	EN8 steel	EN8 स्टील	EN8 স্টিল	78
+ss	Stainless steel	स्टेनलेस स्टील	স্টেইনলেস স্টিল	215
+al	Aluminium	एल्युमिनियम	অ্যালুমিনিয়াম	270
+ci	Rough iron casting	ढलवाँ लोहा	ঢালাই লোহা	92
+brass	Brass	पीतल	পিতল	640
+gi	Galvanised sheet	जस्ती चादर	গ্যালভানাইজড শিট	80
+spring	Spring steel	स्प्रिंग स्टील	স্প্রিং স্টিল	98
+pp	Plastic granules	प्लास्टिक दाना	প্লাস্টিক দানা	115
+rubber	Rubber compound	रबर	রাবার	170
+cu	Copper wire	ताँबे का तार	তামার তার	900
+none	Bought parts only	सिर्फ़ ख़रीदे पुर्ज़े	শুধু কেনা যন্ত্রাংশ	0

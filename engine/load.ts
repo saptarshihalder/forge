@@ -1,6 +1,7 @@
 // Reads /data from disk. Node only; the browser bundles the same files instead.
 
 import { readFileSync, readdirSync } from 'node:fs';
+import { buildBook, type Book } from './shop.ts';
 import { buildWorld, type World } from './world.ts';
 
 const DATA = new URL('../data/', import.meta.url);
@@ -18,3 +19,5 @@ export function loadWorld(): World {
     ),
   });
 }
+
+export const loadBook = (world: World): Book => buildBook(world, { items: read('items.tsv'), rates: read('rates.tsv'), materials: read('materials.tsv') });
