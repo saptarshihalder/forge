@@ -3,6 +3,7 @@ import { useEffect } from 'preact/hooks';
 import { clear } from '../../engine/clearing.ts';
 import { judge } from '../../engine/coupon.ts';
 import { chances, how, ladder, plan, setUp, type Verb } from '../../engine/ladder.ts';
+import { outlook, output } from '../../engine/returns.ts';
 import { world } from '../data.ts';
 import { count, list, lower, money } from '../format.ts';
 import { bills, chance, here, order, place, rs, tests, today } from './store.ts';
@@ -15,7 +16,7 @@ function draft(budget: number) {
   const sum = (x: Float64Array) => Math.round(x.reduce((m, v) => m + v, 0));
   return {
     rows: world.caps.filter((c) => p.set[c.index]).map((c) => ({ c, ...how(world, P, p.set, c.index) })).filter((r) => r.verb !== 'find').sort((x, y) => y.ifMissing - x.ifMissing),
-    from: sum(a), to: sum(b), was: P.products.reduce((m, x, i) => m + x.worth * a[i], 0), value: p.value,
+    from: sum(a), to: sum(b), money: outlook(output(world, b) - output(world, a), p.cost),
     gains: world.products.map((x, i) => ({ x, d: b[i] - a[i] })).filter((g) => g.d > 0.2).sort((m, n) => n.d - m.d).slice(0, 6).map((g) => lower(g.x.name.en.split(',')[0])),
   };
 }
@@ -55,8 +56,8 @@ export function LetterView() {
           </p>
           {x.rows.length > 0 && <table><tbody>{x.rows.map((r) => <tr><th scope="row">{r.c.machine}</th><td>{DOES[r.verb]}{r.verb === 'borrow' && r.c.borrowFrom ? ` from ${r.c.borrowFrom[0].toLowerCase()}${r.c.borrowFrom.slice(1)}` : ''}</td><td>{money(r.ifMissing)}</td></tr>)}</tbody></table>}
           <p>
-            By our estimate this takes {dist.name} from about {x.from} of 40 common products to about {x.to}, and from {money(x.was)} to {money(x.value)} of value added a year
-            {x.gains.length > 0 && <>. The largest gains are in {list(x.gains)}</>}. These are planning figures. Prices are good to about 40% either way, and quotations will follow.
+            By our estimate this takes {dist.name} from about {x.from} of 40 common products to about {x.to}
+            {x.gains.length > 0 && <>. The largest gains are in {list(x.gains)}</>}. If these find buyers, that should add about {money(x.money[1].fresh)} a year in wages and profit, somewhere between {money(x.money[0].fresh)} and {money(x.money[2].fresh)}. The workshops themselves would need about {money(x.money[1].plant + x.money[1].stock)} more for ordinary machines, sheds and steel. These are planning figures. Prices are good to about 40% either way, and quotations will follow.
           </p>
           <p>We would be glad to show you the workshops and the records.</p>
           <p class="from">{who.value || 'Name and phone'}</p>

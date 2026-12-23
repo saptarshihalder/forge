@@ -35,7 +35,7 @@ export function Days() {
         <p class="stopping">
           <b>When to stop.</b> If 30 doors give fewer than 10 answers, or nobody has signed a notice by day 35, stop and find out why before spending another day.
         </p>
-        <p class="kit-link"><a class="btn" href="field.html">Open the field kit</a> <span>The forms, drawings, notices and letters for all five steps, in English, Hindi and Bangla.</span></p>
+        <p class="kit-link"><a class="btn" href="field.html">Open the field kit</a> <span>Everything for all five steps, in English, Hindi and Bangla. New to it? <a href="field.html#tour">Take the two-minute walkthrough</a>.</span></p>
       </div>
     </section>
   );
@@ -44,7 +44,8 @@ export function Days() {
 const DOUBTS: [string, ComponentChildren][] = [
   ['Nobody has gone to look.', 'What a district has is worked out from official lists of clusters and one office’s count of workshops. No single workshop is on record.'],
   ['The first guess is only a guess.', <>We hid what is known about each district and asked Forge to fill it in. It did no better than simply counting how many kinds of industry a place has. <a href="https://github.com/saptarshihalder/forge/blob/main/docs/PAPER.md#the-hold-out-test">The test is written up here</a>. Only visits can fix that.</>],
-  ['Prices are rough.', 'Machines are priced to about 40% either way. Ask three sellers before buying anything.'],
+  ['Prices are rough.', 'Machines are priced to about 40% either way. What small shops sell, and for how much, is our estimate too. Ask three sellers and two buyers before spending anything.'],
+  ['Income is a guess with a range.', 'It rests on official averages for how much of a sale is wages and profit. How much would sell, and how much of that is new to India, is our judgement.'],
   ['It can’t see people.', 'It knows nothing of power cuts, skill, rent, or whether an owner wants the work.'],
   ['Cancelling bills needs signatures.', 'A single agreement between firms is an ordinary contract. A permanent service may need the Reserve Bank’s approval, so take legal advice before running one.'],
 ];

@@ -6,7 +6,7 @@ import { chosen, district, goal, solution, stop } from '../state.ts';
 
 const TICKS = [0, 1, 10, 100, 500];
 const show = (v: number) => (goal.value === 'jobs' ? count(v) : money(v));
-const WHAT = { value: 'Value added a year', jobs: 'Jobs', imports: 'Imports replaced a year' };
+const WHAT = { value: 'Value added a year if it all sells', jobs: 'Jobs', imports: 'Imports replaced a year' };
 /** A round step that gives three or four gridlines. */
 const step = (top: number) => [1, 2, 5, 10].map((m) => m * 10 ** Math.floor(Math.log10(top / 4))).find((s) => top / s <= 4.5) ?? top;
 

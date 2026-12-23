@@ -2,6 +2,7 @@
 
 import { computed, signal, useSignalEffect } from '@preact/signals';
 import { useEffect, useMemo, useRef } from 'preact/hooks';
+import { outlook } from '../../engine/returns.ts';
 import { world } from '../data.ts';
 import { count, list, lower, money } from '../format.ts';
 import { Iron } from '../iron/Iron.tsx';
@@ -15,12 +16,16 @@ interface Point {
   cost: number;
   value: number;
   ceiling: number;
-  jobs: number;
+  /** output a year if every line ran full and sold out */
+  sales: number;
   /** cost, capabilities to add, products to make */
   districts: [number, number[], number[]][];
 }
 const points = signal<Point[]>([]), at = signal(11), over = signal<number | null>(null);
 const now = computed(() => points.value[at.value]);
+
+/** Two figures are plenty for a guess. */
+const round = (n: number) => Number(n.toPrecision(2));
 
 export function India() {
   const plate = useRef<Plate | null>(null), spots = useRef<[number, number][]>([]), size = useRef(8);
@@ -91,7 +96,7 @@ export function India() {
     return best < 0 ? null : best;
   };
 
-  const p = now.value, zero = points.value[0];
+  const p = now.value, zero = points.value[0], [low, likely, high] = outlook(p ? p.sales - zero.sales : 0, p?.cost ?? 0);
   return (
     <section class="iron-bg india" id="india">
       <div class="wrap india-in">
@@ -109,16 +114,18 @@ export function India() {
           </div>
           {p && (
             <dl class="score" aria-live="polite">
-              <div><dt>spent in {p.districts.filter((d) => d[0] > 0).length} districts</dt><dd>{money(p.cost)}</dd></div>
-              <div><dt>earned every year{at.value > 0 && <>, up from {money(zero.value)}</>}</dt><dd>{money(p.value)}</dd></div>
-              <div><dt>jobs{at.value > 0 && <>, up from {count(zero.jobs)}</>}</dt><dd>{count(p.jobs)}</dd></div>
+              <div><dt>for the missing machines, in {p.districts.filter((d) => d[0] > 0).length} districts</dt><dd>{money(p.cost)}</dd></div>
+              <div><dt>more for ordinary machines, sheds and steel</dt><dd>{money(likely.plant + likely.stock)}</dd></div>
+              <div><dt>of new income a year{at.value > 0 && <>, between {money(low.fresh)} and {money(high.fresh)}</>}</dt><dd>{money(likely.fresh)}</dd></div>
+              <div><dt>jobs{at.value > 0 && <>, between {count(round(low.jobs))} and {count(round(high.jobs))}</>}</dt><dd>{count(round(likely.jobs))}</dd></div>
             </dl>
           )}
           {p && (
             <p class="small">
-              No way of sharing out this money could earn more than {Math.max(1, Math.ceil(100 * (p.ceiling / p.value - 1)))}% extra, and that is proven. It is still a small start. It counts
-              only 40 products, and only what India imported in 2025. The country’s factories already add about ₹46 lakh crore a year, so catching up
-              with Vietnam takes thousands of products more. Each is one short text file.
+              Income here means wages and profit India did not have before. It allows for lines that don’t sell and for sales taken from
+              other Indian makers. It counts only 40 products, and only what India imported in 2025. The country’s factories already
+              add about ₹46 lakh crore a year, so catching up with Vietnam takes thousands of products more. Each is one short text file.
+              No other way of sharing this money could unlock more than {Math.max(1, Math.ceil(100 * (p.ceiling / p.value - 1)))}% extra, and that is proven.
             </p>
           )}
         </div>

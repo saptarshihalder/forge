@@ -160,8 +160,8 @@ export function Hero() {
             together, which missing machine would unlock the most, and where the first rupee should go.
           </p>
           <p class="hero-act">
-            <a class="btn" href="#product">See how it works</a>
-            <a class="btn quiet" href="field.html">Open the field kit</a>
+            <a class="btn" href="field.html#make">What can my workshop make?</a>
+            <a class="btn quiet" href="#product">See how it works</a>
           </p>
         </div>
         <div class="hero-map" ref={map} />

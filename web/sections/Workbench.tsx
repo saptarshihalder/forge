@@ -1,5 +1,6 @@
 import { useSignal } from '@preact/signals';
 import { chances, how, SEARCH, type Verb } from '../../engine/ladder.ts';
+import { outlook, output } from '../../engine/returns.ts';
 import { RUPEES_PER_DOLLAR, type Goal } from '../../engine/world.ts';
 import { world } from '../data.ts';
 import { count, list, lower, money, percent } from '../format.ts';
@@ -13,7 +14,7 @@ const states = [...Map.groupBy(world.districts, (d) => d.state)].sort((a, b) => 
 const none = new Uint8Array(world.caps.length);
 const secured = () => chosen.value?.set ?? none;
 const able = () => chances(problem.value, secured());
-const GOALS: [Goal, string][] = [['value', 'Earnings'], ['jobs', 'Jobs'], ['imports', 'Fewer imports']];
+const GOALS: [Goal, string][] = [['value', 'Income'], ['jobs', 'Jobs'], ['imports', 'Fewer imports']];
 const amount = (v: number) => (goal.value === 'jobs' ? count(v) : money(v));
 
 export function DistrictPicker(p: { id: string }) {
@@ -55,7 +56,8 @@ const makes = (set: Uint8Array) => Math.round(chances(problem.value, set).reduce
 function Answer() {
   const s = solution.value, p = chosen.value, d = district.value;
   if (!s || !p || s.district !== d.id) return <p class="answer">Working out {d.name}…</p>;
-  const now = makes(none), then = makes(p.set);
+  const now = makes(none), then = makes(p.set), P = problem.value;
+  const [low, likely, high] = outlook(output(world, chances(P, p.set)) - output(world, chances(P, none)), p.cost);
   return (
     <div class="answer" aria-live="polite">
       <p>
@@ -63,7 +65,12 @@ function Answer() {
           ? <>With no money at all, {d.name} can probably make <b>{now} of these 40 products</b>.</>
           : <>{money(budget.value)} takes {d.name} from {now} of these 40 products to <b>{then}</b>.</>}
       </p>
-      {goal.value === 'value' && <p class="small">{budget.value > 0 ? `That is worth about ${money(p.value)} a year to the people who live there, up from ${money(s.rungs[0].value)}.` : `That is worth about ${money(s.rungs[0].value)} a year to the people who live there.`}</p>}
+      {budget.value > 0 && likely.fresh > 0 && (
+        <p class="small">
+          If it finds buyers, that should add about <b>{money(likely.fresh)}</b> a year in wages and profit, somewhere between {money(low.fresh)} and {money(high.fresh)}.
+          The workshops would also need about {money(likely.plant + likely.stock)} for ordinary machines, sheds and steel.
+        </p>
+      )}
     </div>
   );
 }
@@ -144,6 +151,7 @@ function Working() {
           <LadderChart />
           <p class="small">
             {s && p && budget.value > 0 && (gap < 0.002 ? 'No plan at this price can do better, and that is proven. ' : `No plan at this price can pass ${amount(p.ceiling)}. `)}
+            The chart shows what a plan could add if every line ran full and sold out. The sum above the plan allows for unsold work and for sales taken from other Indian makers.
             Each price is what a step should cost on average, counting the chance that it turns out to be there already, plus {money(SEARCH)} to
             go and look. Machine prices are planning estimates, good to about 40% either way. What a district has is inferred from
             official cluster lists, not counted. A dollar is taken as ₹{RUPEES_PER_DOLLAR}.
