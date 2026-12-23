@@ -117,13 +117,14 @@ export function simulate(shops: Shop[], order: Order, policy: Policy, seed: numb
 
   if (policy === 'fountain' || policy === 'single') {
     // Whoever is free takes the next lot. Nothing is assigned in advance.
+    let made = 0;
     for (let guard = 0; guard < 20000; guard++) {
       let i = 0;
       for (let j = 1; j < free.length; j++) if (free[j] < free[i]) i = j;
-      if (free[i] >= NEVER) break;
-      const have = arrived(deliveries, order.pieces);
-      if (have <= free[i]) break;
-      free[i] = make(i, free[i], order.lot).end;
+      if (free[i] >= NEVER || (made >= order.pieces && arrived(deliveries, order.pieces) <= free[i])) break;
+      const d = make(i, free[i], order.lot);
+      made += d.good;
+      free[i] = d.end;
     }
     days = arrived(deliveries, order.pieces);
   } else {
