@@ -2,6 +2,8 @@
 
 **India already has the factory. It's in pieces.**
 
+[Open the site](https://saptarshihalder.github.io/forge/) or [the field kit](https://saptarshihalder.github.io/forge/field.html), which works without signal after the first visit.
+
 ![Forge: a map of India in cast iron, with 124 engineering districts glowing](docs/img/forge.jpg)
 
 A lathe in one lane, a foundry in the next, a winding shop two districts away. Each is too small to
