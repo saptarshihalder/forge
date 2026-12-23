@@ -22,9 +22,11 @@ jobs:
       - run: npm ci
       - run: npm run ${{ matrix.run }}
 
+  # Skipped until Pages is switched on: Settings > Pages > Source > GitHub Actions.
+  # The first time, start this workflow by hand from the Actions tab.
   package:
     needs: check
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || github.event.repository.has_pages)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -38,11 +40,8 @@ jobs:
         with:
           path: dist
 
-  # Skipped until Pages is switched on: Settings > Pages > Source > GitHub Actions.
-  # The first time, start this workflow by hand from the Actions tab.
   deploy:
     needs: package
-    if: github.event_name == 'workflow_dispatch' || github.event.repository.has_pages
     runs-on: ubuntu-latest
     permissions:
       pages: write
