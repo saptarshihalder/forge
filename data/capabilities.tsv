@@ -1,65 +1,65 @@
-id	family	name_en	name_hi	name_bn	machine	buy_lakh	build_lakh	build_needs	borrow_lakh	borrow_from	what
-cast.fe	pour	Iron casting	लोहा ढलाई	লোহা ঢালাই	Cupola or 500 kg induction furnace with a sand plant	65	30	weld,shear,panel			Melts grey iron and pours it into sand moulds. Pump casings, lathe beds, manhole covers.
-cast.al	pour	Aluminium casting	एल्युमिनियम ढलाई	অ্যালুমিনিয়াম ঢালাই	Tilting crucible furnace and gravity dies	8	3.2	weld,shear,turn			Pours aluminium into metal dies by gravity. Motor end shields, housings.
-die.al	pour	Die casting	डाई कास्टिंग	ডাই কাস্টিং	160 t cold-chamber die-casting machine	42					Injects aluminium under pressure for thin, repeatable parts. Fan hubs, rotor bars, LED housings.
-cast.cu	pour	Brass casting	पीतल ढलाई	পিতল ঢালাই	Pit furnace with sand or shell moulds	6	2.2	weld,shear			Pours brass, bronze and gunmetal. Impellers, valve trim, lock cylinders.
-cast.inv	pour	Investment casting	इन्वेस्टमेंट कास्टिंग	ইনভেস্টমেন্ট কাস্টিং	Wax injector, slurry line, autoclave, furnace	110					Lost-wax casting for small, precise steel parts.
-forge	pour	Hot forging	फोर्जिंग	ফোর্জিং	1 t drop hammer with a reheating furnace	48	26	cast.fe,bore,turn,weld			Hammers red-hot steel in dies. Spanners, crank arms, couplings.
-sinter	pour	Sintering	सिंटरिंग	সিন্টারিং	60 t compaction press and mesh-belt furnace	120					Presses metal powder and fuses it. Self-oiling bushes, small gears.
-pattern	pour	Pattern making	पैटर्न बनाना	প্যাটার্ন তৈরি	Pattern shop with a CNC router	6	2.4	weld,turn,panel,code			Makes the wood, resin or metal master that a mould is formed around.
-shear	sheet	Shearing	शीट व बार कटिंग	শিট ও বার কাটিং	Shearing machine and band saw	7					Cuts sheet, bar and tube to size.
-profile	sheet	Laser or plasma cutting	लेज़र / प्लाज़्मा कटिंग	লেজার / প্লাজমা কাটিং	3 kW fibre laser, or a CNC plasma table	38	6.5	weld,turn,panel,code			Cuts any outline out of plate from a drawing file, with no die.
-bend	sheet	Press brake	शीट बेंडिंग	শিট বেন্ডিং	100 t hydraulic press brake	16	7	weld,mill,turn			Folds sheet to an exact angle. Boxes, brackets, channels.
-stamp	sheet	Press stamping	प्रेस वर्क	প্রেস ওয়ার্ক	63 t power press	8.5	5.5	cast.fe,bore,gear,turn			Punches the same shape thousands of times with a die.
-draw	sheet	Deep drawing	डीप ड्रॉइंग	ডিপ ড্রয়িং	150 t hydraulic deep-draw press	27	13	weld,bore,turn,grind.cyl			Pulls flat sheet into a seamless cup. Cookers, motor bodies, fan canopies.
-tube	sheet	Tube bending	पाइप बेंडिंग	পাইপ বেন্ডিং	Mandrel tube bender	8	2.6	weld,turn,mill			Bends pipe without crushing it. Bed frames, wheelchairs, handlebars.
-weld	sheet	Welding	वेल्डिंग	ওয়েল্ডিং	MIG and arc sets with fixtures	2.5					Joins steel with an arc.
-tig	sheet	TIG welding	टिग वेल्डिंग	টিগ ওয়েল্ডিং	TIG sets with argon and a rotary table	3					Clean welds in stainless steel and aluminium.
-turn	machine	Lathe turning	लेथ टर्निंग	লেদ টার্নিং	Geared-head lathes	4					Turns round parts to about a tenth of a millimetre.
-turn.cnc	machine	CNC turning	सीएनसी टर्निंग	সিএনসি টার্নিং	CNC lathe, or a manual lathe refitted with CNC	17	5.5	turn,panel,code,grind.surf			Turns round parts to a few hundredths, the same every time.
-mill	machine	Milling	मिलिंग	মিলিং	Small vertical machining centre	26					Cuts flats, slots, pockets and hole patterns.
-drill	machine	Drilling and tapping	ड्रिलिंग व टैपिंग	ড্রিলিং ও ট্যাপিং	Radial drill with a tapping head	3					Makes holes and threads them.
-bore	machine	Boring	बोरिंग	বোরিং	Horizontal boring machine, used	15					Opens large holes true and in line. Gearboxes, cylinders, headstocks.
-grind.cyl	machine	Cylindrical grinding	सिलिंड्रिकल ग्राइंडिंग	সিলিন্ড্রিক্যাল গ্রাইন্ডিং	Cylindrical grinder	11					Finishes shafts to a bearing fit, about a hundredth of a millimetre.
-grind.surf	machine	Surface grinding	सरफेस ग्राइंडिंग	সারফেস গ্রাইন্ডিং	Surface grinder	6					Finishes flats and die faces.
-gear	machine	Gear cutting	गियर कटिंग	গিয়ার কাটিং	Gear hobbing machine, used	14					Cuts gear teeth.
-tool	precise	Die and mould making	डाई व मोल्ड बनाना	ডাই ও মোল্ড তৈরি	Tool room: machining centre, EDM, grinders	45			6	A government MSME Technology Centre, on a job basis	Makes the dies and moulds every other press depends on.
-edm	precise	Wire EDM	वायर कट	ওয়্যার কাট	Wire-cut EDM machine	14			2	A government MSME Technology Centre, on a job basis	Cuts hardened steel with an electric spark.
-hone	precise	Honing	होनिंग	হোনিং	Vertical honing machine	8	2.5	turn,weld,drill			Gives cylinders a smooth, oil-holding bore.
-slot	precise	Keyways and broaching	की-वे / स्लॉटिंग	কি-ওয়ে / স্লটিং	Slotting machine and broaches	4					Cuts keyways and splines so parts turn together.
-thread	precise	Fastener making	नट-बोल्ट बनाना	নাট-বোল্ট তৈরি	Cold header and thread roller	34					Makes bolts, screws and spokes from wire.
-spring	precise	Spring coiling	स्प्रिंग बनाना	স্প্রিং তৈরি	CNC spring coiler	13	2	turn,weld,panel			Coils wire into springs.
-balance	precise	Dynamic balancing	डायनामिक बैलेंसिंग	ডায়নামিক ব্যালান্সিং	Soft-bearing balancing machine	6.5	1.6	turn,weld,code			Removes the wobble from anything that spins.
-wire	precise	Wire forming	वायर फॉर्मिंग	ওয়্যার ফর্মিং	Straighten, cut, form and spot-weld line	9	3.5	weld,turn,panel			Draws and shapes wire. Guards, spokes, grilles.
-harden	skin	Harden and temper	हार्डनिंग व टेम्परिंग	হার্ডেনিং ও টেম্পারিং	Electric chamber furnace, quench and temper tanks	24	7	weld,shear,panel			Heats and quenches steel so it holds an edge or a load.
-carb	skin	Case carburising	कार्बराइज़िंग	কার্বুরাইজিং	Gas carburising pit furnace	38	13	weld,tig,panel,test.p			Gives gears and pins a hard skin over a tough core.
-induct	skin	Induction hardening	इंडक्शन हार्डनिंग	ইন্ডাকশন হার্ডেনিং	50 kW induction heater with a scanner	12	5	weld,braze,panel,smt			Hardens just the surface that wears, in seconds.
-blast	skin	Shot blasting	शॉट ब्लास्टिंग	শট ব্লাস্টিং	Airless shot-blast cabinet	9	3.8	weld,shear,turn			Strips sand and scale so paint can hold.
-zinc	skin	Zinc plating	ज़िंक प्लेटिंग	জিঙ্ক প্লেটিং	Barrel and rack plating line with effluent treatment	22	10	weld,frp,panel			Stops small steel parts rusting.
-galv	skin	Hot-dip galvanising	गैल्वनाइज़िंग	গ্যালভানাইজিং	Zinc kettle, pickling line and fume hood	240					Dips whole structures in molten zinc for decades outdoors.
-powder	skin	Powder coating	पाउडर कोटिंग	পাউডার কোটিং	Spray booth, curing oven and pre-treatment tanks	11	3.8	weld,shear,panel			Bakes on a tough, even coat of paint.
-chrome	skin	Chrome and anodising	क्रोम व एनोडाइज़िंग	ক্রোম ও অ্যানোডাইজিং	Nickel-chrome or anodising line with effluent treatment	26	13	weld,frp,panel			Bright, hard finishes for what people touch and see.
-lam	copper	Lamination stamping	लैमिनेशन स्टैंपिंग	ল্যামিনেশন স্ট্যাম্পিং	80 t press with lamination dies	36					Punches the thin electrical steel that motors are made of.
-wind	copper	Coil winding	कॉइल वाइंडिंग	কয়েল ওয়াইন্ডিং	Coil winders and inserting tools	5	1.3	turn,panel,code			Winds copper into motor and transformer coils.
-varnish	copper	Vacuum varnishing	वैक्यूम वार्निशिंग	ভ্যাকুয়াম ভার্নিশিং	Vacuum tank, pump and curing oven	11	3.6	weld,test.p,panel			Soaks windings in varnish so they survive heat and damp.
-magnet	copper	Magnet and rotor assembly	मैग्नेट व रोटर असेंबली	ম্যাগনেট ও রোটর অ্যাসেম্বলি	Magnetiser, gluing fixtures and rotor press	8.5	3	wind,panel,turn			Fits and charges magnets for efficient BLDC motors.
-panel	copper	Panel wiring	पैनल वायरिंग	প্যানেল ওয়্যারিং	Wiring bench, crimpers and testers	2.5					Wires starters, switches and control boxes.
-harness	copper	Wire harness	वायर हार्नेस	ওয়্যার হারনেস	Terminal crimping press and test board	4					Cuts, crimps and bundles the wiring inside a product.
-pack	copper	Battery pack assembly	बैटरी पैक असेंबली	ব্যাটারি প্যাক অ্যাসেম্বলি	Cell sorter, spot or laser welder, pack tester	30	11	panel,smt,code,harness			Builds tested lithium packs from bought-in cells.
-braze	copper	Brazing	ब्रेज़िंग	ব্রেজিং	Torch and induction brazing station	4					Joins copper, brass and thin steel without melting them.
-pcb	board	PCB making	पीसीबी बनाना	পিসিবি তৈরি	Etching, plating and inspection line	260			1.5	A PCB house elsewhere in India, by courier	Makes bare circuit boards.
-smt	board	SMT assembly	एसएमटी असेंबली	এসএমটি অ্যাসেম্বলি	Pick-and-place line with a reflow oven	45					Places and solders components on circuit boards.
-code	board	Firmware	फर्मवेयर	ফার্মওয়্যার	Engineers, laptops, debug kit	1.5			0.3	Final-year projects at an engineering college	Writes the software inside controllers and chargers.
-inject	board	Injection moulding	इंजेक्शन मोल्डिंग	ইনজেকশন মোল্ডিং	150 t injection moulding machine	19	12	cast.fe,bore,grind.cyl,panel			Shoots plastic into a mould. Housings, impellers, toys.
-extrude	board	Plastic extrusion	प्लास्टिक एक्सट्रूज़न	প্লাস্টিক এক্সট্রুশন	Single-screw extruder with a sizing line	24	11	turn,harden,weld,panel,grind.cyl			Pushes plastic through a die. Pipe, drip line, profiles.
-rubber	board	Rubber moulding	रबर मोल्डिंग	রাবার মোল্ডিং	Heated compression press	7	2.8	weld,grind.surf,panel			Moulds seals, gaskets, grips and wheels.
-frp	board	Fibreglass	फाइबरग्लास (एफआरपी)	ফাইবারগ্লাস (এফআরপি)	Moulds, spray gun and extraction	2.5					Lays glass fibre and resin into shells and tanks.
-foam	board	PU foaming	पीयू फोमिंग	পিইউ ফোমিং	Metering machine with mould jigs	14					Fills cavities with insulating foam.
-fit	prove	Precision assembly	असेंबली व फिटिंग	অ্যাসেম্বলি ও ফিটিং	Assembly line with presses, jigs and torque tools	3.5	1.4	weld,drill			Puts the product together so it runs true.
-gauge	prove	Metrology room	माप-जाँच (मेट्रोलॉजी)	মাপজোক (মেট্রোলজি)	Bore gauges, height gauge, profile projector, CMM	14			0.6	A polytechnic or engineering college metrology lab	Measures parts well enough to settle an argument.
-test.p	prove	Pressure and leak test	प्रेशर व लीक टेस्ट	প্রেশার ও লিক টেস্ট	Hydrostatic pump and leak bench	3.5	0.9	weld,turn			Proves that pumps, valves and cylinders hold.
-test.e	prove	Electrical safety test	इलेक्ट्रिकल सेफ्टी टेस्ट	ইলেকট্রিক্যাল সেফটি টেস্ট	High-voltage, insulation and earth-bond testers	5			0.8	A college electrical machines lab	Proves that it will not shock anyone.
-test.r	prove	Performance rig	परफॉर्मेंस टेस्ट रिग	পারফরম্যান্স টেস্ট রিগ	Flow loop, dynamometer or endurance rig	9	2.4	weld,panel,code			Runs the product hard and records what it does.
-gas	prove	Refrigerant charging	गैस चार्जिंग	গ্যাস চার্জিং	Vacuum pump, charging station, leak detector	9					Evacuates and charges cooling circuits.
-ndt	prove	Material and weld lab	मटेरियल व वेल्ड लैब	মেটেরিয়াল ও ওয়েল্ড ল্যাব	Tensile tester, spectrometer, ultrasonic set	26			0.8	A college materials lab or an accredited lab, per test	Checks that the steel is the steel you paid for.
-cert	prove	Certification desk	बीआईएस / प्रमाणन डेस्क	বিআইএস / সার্টিফিকেশন ডেস্ক	Licence fees, test reports and one person who owns the file	6					Gets the BIS licence that many products cannot be sold without.
+id	family	name_en	name_hi	name_bn	machine	buy_lakh	build_lakh	build_needs	borrow_lakh	borrow_from	what	thing
+cast.fe	pour	Iron casting	लोहा ढलाई	লোহা ঢালাই	Cupola or 500 kg induction furnace with a sand plant	65	30	weld,shear,panel			Melts grey iron and pours it into sand moulds. Pump casings, lathe beds, manhole covers.	an iron furnace
+cast.al	pour	Aluminium casting	एल्युमिनियम ढलाई	অ্যালুমিনিয়াম ঢালাই	Tilting crucible furnace and gravity dies	8	3.2	weld,shear,turn			Pours aluminium into metal dies by gravity. Motor end shields, housings.	an aluminium furnace
+die.al	pour	Die casting	डाई कास्टिंग	ডাই কাস্টিং	160 t cold-chamber die-casting machine	42					Injects aluminium under pressure for thin, repeatable parts. Fan hubs, rotor bars, LED housings.	a die-casting machine
+cast.cu	pour	Brass casting	पीतल ढलाई	পিতল ঢালাই	Pit furnace with sand or shell moulds	6	2.2	weld,shear			Pours brass, bronze and gunmetal. Impellers, valve trim, lock cylinders.	a brass furnace
+cast.inv	pour	Investment casting	इन्वेस्टमेंट कास्टिंग	ইনভেস্টমেন্ট কাস্টিং	Wax injector, slurry line, autoclave, furnace	110					Lost-wax casting for small, precise steel parts.	an investment casting line
+forge	pour	Hot forging	फोर्जिंग	ফোর্জিং	1 t drop hammer with a reheating furnace	48	26	cast.fe,bore,turn,weld			Hammers red-hot steel in dies. Spanners, crank arms, couplings.	a forging hammer
+sinter	pour	Sintering	सिंटरिंग	সিন্টারিং	60 t compaction press and mesh-belt furnace	120					Presses metal powder and fuses it. Self-oiling bushes, small gears.	a sintering press
+pattern	pour	Pattern making	पैटर्न बनाना	প্যাটার্ন তৈরি	Pattern shop with a CNC router	6	2.4	weld,turn,panel,code			Makes the wood, resin or metal master that a mould is formed around.	a pattern shop
+shear	sheet	Shearing	शीट व बार कटिंग	শিট ও বার কাটিং	Shearing machine and band saw	7					Cuts sheet, bar and tube to size.	a shearing machine
+profile	sheet	Laser or plasma cutting	लेज़र / प्लाज़्मा कटिंग	লেজার / প্লাজমা কাটিং	3 kW fibre laser, or a CNC plasma table	38	6.5	weld,turn,panel,code			Cuts any outline out of plate from a drawing file, with no die.	a laser cutter
+bend	sheet	Press brake	शीट बेंडिंग	শিট বেন্ডিং	100 t hydraulic press brake	16	7	weld,mill,turn			Folds sheet to an exact angle. Boxes, brackets, channels.	a press brake
+stamp	sheet	Press stamping	प्रेस वर्क	প্রেস ওয়ার্ক	63 t power press	8.5	5.5	cast.fe,bore,gear,turn			Punches the same shape thousands of times with a die.	a power press
+draw	sheet	Deep drawing	डीप ड्रॉइंग	ডিপ ড্রয়িং	150 t hydraulic deep-draw press	27	13	weld,bore,turn,grind.cyl			Pulls flat sheet into a seamless cup. Cookers, motor bodies, fan canopies.	a deep-draw press
+tube	sheet	Tube bending	पाइप बेंडिंग	পাইপ বেন্ডিং	Mandrel tube bender	8	2.6	weld,turn,mill			Bends pipe without crushing it. Bed frames, wheelchairs, handlebars.	a tube bender
+weld	sheet	Welding	वेल्डिंग	ওয়েল্ডিং	MIG and arc sets with fixtures	2.5					Joins steel with an arc.	a welding bench
+tig	sheet	TIG welding	टिग वेल्डिंग	টিগ ওয়েল্ডিং	TIG sets with argon and a rotary table	3					Clean welds in stainless steel and aluminium.	a TIG welding set
+turn	machine	Lathe turning	लेथ टर्निंग	লেদ টার্নিং	Geared-head lathes	4					Turns round parts to about a tenth of a millimetre.	a lathe
+turn.cnc	machine	CNC turning	सीएनसी टर्निंग	সিএনসি টার্নিং	CNC lathe, or a manual lathe refitted with CNC	17	5.5	turn,panel,code,grind.surf			Turns round parts to a few hundredths, the same every time.	a CNC lathe
+mill	machine	Milling	मिलिंग	মিলিং	Small vertical machining centre	26					Cuts flats, slots, pockets and hole patterns.	a milling machine
+drill	machine	Drilling and tapping	ड्रिलिंग व टैपिंग	ড্রিলিং ও ট্যাপিং	Radial drill with a tapping head	3					Makes holes and threads them.	a radial drill
+bore	machine	Boring	बोरिंग	বোরিং	Horizontal boring machine, used	15					Opens large holes true and in line. Gearboxes, cylinders, headstocks.	a boring machine
+grind.cyl	machine	Cylindrical grinding	सिलिंड्रिकल ग्राइंडिंग	সিলিন্ড্রিক্যাল গ্রাইন্ডিং	Cylindrical grinder	11					Finishes shafts to a bearing fit, about a hundredth of a millimetre.	a cylindrical grinder
+grind.surf	machine	Surface grinding	सरफेस ग्राइंडिंग	সারফেস গ্রাইন্ডিং	Surface grinder	6					Finishes flats and die faces.	a surface grinder
+gear	machine	Gear cutting	गियर कटिंग	গিয়ার কাটিং	Gear hobbing machine, used	14					Cuts gear teeth.	a gear-cutting machine
+tool	precise	Die and mould making	डाई व मोल्ड बनाना	ডাই ও মোল্ড তৈরি	Tool room: machining centre, EDM, grinders	45			6	A government MSME Technology Centre, on a job basis	Makes the dies and moulds every other press depends on.	a die and mould shop
+edm	precise	Wire EDM	वायर कट	ওয়্যার কাট	Wire-cut EDM machine	14			2	A government MSME Technology Centre, on a job basis	Cuts hardened steel with an electric spark.	a wire-cut machine
+hone	precise	Honing	होनिंग	হোনিং	Vertical honing machine	8	2.5	turn,weld,drill			Gives cylinders a smooth, oil-holding bore.	a honing machine
+slot	precise	Keyways and broaching	की-वे / स्लॉटिंग	কি-ওয়ে / স্লটিং	Slotting machine and broaches	4					Cuts keyways and splines so parts turn together.	a slotting machine
+thread	precise	Fastener making	नट-बोल्ट बनाना	নাট-বোল্ট তৈরি	Cold header and thread roller	34					Makes bolts, screws and spokes from wire.	a bolt-making machine
+spring	precise	Spring coiling	स्प्रिंग बनाना	স্প্রিং তৈরি	CNC spring coiler	13	2	turn,weld,panel			Coils wire into springs.	a spring coiler
+balance	precise	Dynamic balancing	डायनामिक बैलेंसिंग	ডায়নামিক ব্যালান্সিং	Soft-bearing balancing machine	6.5	1.6	turn,weld,code			Removes the wobble from anything that spins.	a balancing machine
+wire	precise	Wire forming	वायर फॉर्मिंग	ওয়্যার ফর্মিং	Straighten, cut, form and spot-weld line	9	3.5	weld,turn,panel			Draws and shapes wire. Guards, spokes, grilles.	a wire-forming line
+harden	skin	Harden and temper	हार्डनिंग व टेम्परिंग	হার্ডেনিং ও টেম্পারিং	Electric chamber furnace, quench and temper tanks	24	7	weld,shear,panel			Heats and quenches steel so it holds an edge or a load.	a hardening furnace
+carb	skin	Case carburising	कार्बराइज़िंग	কার্বুরাইজিং	Gas carburising pit furnace	38	13	weld,tig,panel,test.p			Gives gears and pins a hard skin over a tough core.	a carburising furnace
+induct	skin	Induction hardening	इंडक्शन हार्डनिंग	ইন্ডাকশন হার্ডেনিং	50 kW induction heater with a scanner	12	5	weld,braze,panel,smt			Hardens just the surface that wears, in seconds.	an induction hardener
+blast	skin	Shot blasting	शॉट ब्लास्टिंग	শট ব্লাস্টিং	Airless shot-blast cabinet	9	3.8	weld,shear,turn			Strips sand and scale so paint can hold.	a shot-blast cabinet
+zinc	skin	Zinc plating	ज़िंक प्लेटिंग	জিঙ্ক প্লেটিং	Barrel and rack plating line with effluent treatment	22	10	weld,frp,panel			Stops small steel parts rusting.	a zinc plating line
+galv	skin	Hot-dip galvanising	गैल्वनाइज़िंग	গ্যালভানাইজিং	Zinc kettle, pickling line and fume hood	240					Dips whole structures in molten zinc for decades outdoors.	a galvanising bath
+powder	skin	Powder coating	पाउडर कोटिंग	পাউডার কোটিং	Spray booth, curing oven and pre-treatment tanks	11	3.8	weld,shear,panel			Bakes on a tough, even coat of paint.	a powder coating booth
+chrome	skin	Chrome and anodising	क्रोम व एनोडाइज़िंग	ক্রোম ও অ্যানোডাইজিং	Nickel-chrome or anodising line with effluent treatment	26	13	weld,frp,panel			Bright, hard finishes for what people touch and see.	a chrome plating line
+lam	copper	Lamination stamping	लैमिनेशन स्टैंपिंग	ল্যামিনেশন স্ট্যাম্পিং	80 t press with lamination dies	36					Punches the thin electrical steel that motors are made of.	a lamination press
+wind	copper	Coil winding	कॉइल वाइंडिंग	কয়েল ওয়াইন্ডিং	Coil winders and inserting tools	5	1.3	turn,panel,code			Winds copper into motor and transformer coils.	a coil winder
+varnish	copper	Vacuum varnishing	वैक्यूम वार्निशिंग	ভ্যাকুয়াম ভার্নিশিং	Vacuum tank, pump and curing oven	11	3.6	weld,test.p,panel			Soaks windings in varnish so they survive heat and damp.	a varnishing tank
+magnet	copper	Magnet and rotor assembly	मैग्नेट व रोटर असेंबली	ম্যাগনেট ও রোটর অ্যাসেম্বলি	Magnetiser, gluing fixtures and rotor press	8.5	3	wind,panel,turn			Fits and charges magnets for efficient BLDC motors.	a magnet assembly bench
+panel	copper	Panel wiring	पैनल वायरिंग	প্যানেল ওয়্যারিং	Wiring bench, crimpers and testers	2.5					Wires starters, switches and control boxes.	a panel wiring bench
+harness	copper	Wire harness	वायर हार्नेस	ওয়্যার হারনেস	Terminal crimping press and test board	4					Cuts, crimps and bundles the wiring inside a product.	a wire harness bench
+pack	copper	Battery pack assembly	बैटरी पैक असेंबली	ব্যাটারি প্যাক অ্যাসেম্বলি	Cell sorter, spot or laser welder, pack tester	30	11	panel,smt,code,harness			Builds tested lithium packs from bought-in cells.	a battery pack line
+braze	copper	Brazing	ब्रेज़िंग	ব্রেজিং	Torch and induction brazing station	4					Joins copper, brass and thin steel without melting them.	a brazing station
+pcb	board	PCB making	पीसीबी बनाना	পিসিবি তৈরি	Etching, plating and inspection line	260			1.5	A PCB house elsewhere in India, by courier	Makes bare circuit boards.	a circuit board line
+smt	board	SMT assembly	एसएमटी असेंबली	এসএমটি অ্যাসেম্বলি	Pick-and-place line with a reflow oven	45					Places and solders components on circuit boards.	a chip-mounting line
+code	board	Firmware	फर्मवेयर	ফার্মওয়্যার	Engineers, laptops, debug kit	1.5			0.3	Final-year projects at an engineering college	Writes the software inside controllers and chargers.	a firmware team
+inject	board	Injection moulding	इंजेक्शन मोल्डिंग	ইনজেকশন মোল্ডিং	150 t injection moulding machine	19	12	cast.fe,bore,grind.cyl,panel			Shoots plastic into a mould. Housings, impellers, toys.	an injection moulder
+extrude	board	Plastic extrusion	प्लास्टिक एक्सट्रूज़न	প্লাস্টিক এক্সট্রুশন	Single-screw extruder with a sizing line	24	11	turn,harden,weld,panel,grind.cyl			Pushes plastic through a die. Pipe, drip line, profiles.	a plastic extruder
+rubber	board	Rubber moulding	रबर मोल्डिंग	রাবার মোল্ডিং	Heated compression press	7	2.8	weld,grind.surf,panel			Moulds seals, gaskets, grips and wheels.	a rubber press
+frp	board	Fibreglass	फाइबरग्लास (एफआरपी)	ফাইবারগ্লাস (এফআরপি)	Moulds, spray gun and extraction	2.5					Lays glass fibre and resin into shells and tanks.	a fibreglass shop
+foam	board	PU foaming	पीयू फोमिंग	পিইউ ফোমিং	Metering machine with mould jigs	14					Fills cavities with insulating foam.	a foaming machine
+fit	prove	Precision assembly	असेंबली व फिटिंग	অ্যাসেম্বলি ও ফিটিং	Assembly line with presses, jigs and torque tools	3.5	1.4	weld,drill			Puts the product together so it runs true.	an assembly bench
+gauge	prove	Metrology room	माप-जाँच (मेट्रोलॉजी)	মাপজোক (মেট্রোলজি)	Bore gauges, height gauge, profile projector, CMM	14			0.6	A polytechnic or engineering college metrology lab	Measures parts well enough to settle an argument.	a measuring room
+test.p	prove	Pressure and leak test	प्रेशर व लीक टेस्ट	প্রেশার ও লিক টেস্ট	Hydrostatic pump and leak bench	3.5	0.9	weld,turn			Proves that pumps, valves and cylinders hold.	a pressure test rig
+test.e	prove	Electrical safety test	इलेक्ट्रिकल सेफ्टी टेस्ट	ইলেকট্রিক্যাল সেফটি টেস্ট	High-voltage, insulation and earth-bond testers	5			0.8	A college electrical machines lab	Proves that it will not shock anyone.	an electrical safety tester
+test.r	prove	Performance rig	परफॉर्मेंस टेस्ट रिग	পারফরম্যান্স টেস্ট রিগ	Flow loop, dynamometer or endurance rig	9	2.4	weld,panel,code			Runs the product hard and records what it does.	an endurance test rig
+gas	prove	Refrigerant charging	गैस चार्जिंग	গ্যাস চার্জিং	Vacuum pump, charging station, leak detector	9					Evacuates and charges cooling circuits.	a gas charging station
+ndt	prove	Material and weld lab	मटेरियल व वेल्ड लैब	মেটেরিয়াল ও ওয়েল্ড ল্যাব	Tensile tester, spectrometer, ultrasonic set	26			0.8	A college materials lab or an accredited lab, per test	Checks that the steel is the steel you paid for.	a materials lab
+cert	prove	Certification desk	बीआईएस / प्रमाणन डेस्क	বিআইএস / সার্টিফিকেশন ডেস্ক	Licence fees, test reports and one person who owns the file	6					Gets the BIS licence that many products cannot be sold without.	a certification desk

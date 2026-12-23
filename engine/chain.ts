@@ -6,7 +6,7 @@
 // that set out, how many arrive, and where do the rest stop?
 
 import type { Product, Step } from './lang.ts';
-import type { World } from './world.ts';
+import type { Capability, World } from './world.ts';
 
 export interface Chain {
   n: number;
@@ -105,4 +105,23 @@ function solve(a: Float64Array, n: number): Float64Array {
     x[r] = s / a[r * w + r];
   }
   return x;
+}
+
+/** Six plain stages. All but a few moves between steps go forward through them. */
+export const STAGES = ['shape', 'cut', 'coat', 'wire', 'fit', 'test'] as const;
+export type Stage = (typeof STAGES)[number];
+
+/** Steps that belong with a different stage than the rest of their family. */
+const MOVED: Record<string, Stage> = {
+  fit: 'fit', gas: 'fit', pcb: 'wire', smt: 'wire', code: 'wire', harden: 'cut', carb: 'cut', induct: 'cut',
+  tool: 'shape', wire: 'shape', spring: 'shape', lam: 'shape', braze: 'shape',
+};
+const HOME: Record<string, Stage> = { pour: 'shape', sheet: 'shape', board: 'shape', machine: 'cut', precise: 'cut', skin: 'coat', copper: 'wire', prove: 'test' };
+export const stageOf = (c: Pick<Capability, 'id' | 'family'>): Stage => MOVED[c.id] ?? HOME[c.family];
+
+/** Whole numbers out of 100 that still add to 100: how many stop at each stage, and how many finish. */
+export function outOf100(shares: number[]): number[] {
+  const whole = shares.map((x) => Math.floor(100 * x + 1e-9)), spare = 100 - whole.reduce((a, b) => a + b, 0);
+  shares.map((x, i) => [100 * x - whole[i], i]).sort((a, b) => b[0] - a[0]).slice(0, spare).forEach(([, i]) => whole[i]++);
+  return whole;
 }

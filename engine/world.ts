@@ -9,6 +9,8 @@ export interface Capability {
   family: string;
   name: { en: string; hi: string; bn: string };
   machine: string;
+  /** the machine in everyday words, with its article: "a pressure test rig" */
+  thing: string;
   what: string;
   /** Rs lakh. */
   buy: number;
@@ -108,7 +110,7 @@ function lookup<T extends { id: string }>(items: T[], kind: string) {
 export function buildWorld(src: Sources): World {
   const caps = tsv(src.capabilities).map((r, index): Capability => ({
     id: r.id, index, family: r.family, name: { en: r.name_en, hi: r.name_hi, bn: r.name_bn },
-    machine: r.machine, what: r.what, buy: Number(r.buy_lakh), build: num(r.build_lakh),
+    machine: r.machine, thing: r.thing, what: r.what, buy: Number(r.buy_lakh), build: num(r.build_lakh),
     needs: list(r.build_needs), borrow: num(r.borrow_lakh), borrowFrom: r.borrow_from,
   }));
   const capIds = new Set(caps.map((c) => c.id));

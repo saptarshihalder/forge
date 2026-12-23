@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { believe } from '../engine/belief.ts';
-import { chainOf, ifCertain, journeys, walk } from '../engine/chain.ts';
+import { chainOf, ifCertain, journeys, outOf100, stageOf, STAGES, walk } from '../engine/chain.ts';
 import { rng } from '../engine/num.ts';
 import { close, world } from './helpers.ts';
 
@@ -58,4 +58,26 @@ test('the solve agrees with sending parts out one at a time', () => {
 test('making a step certain never hurts', () => {
   const q = believe(world, world.district('bhopal')), now = walk(all, q).finish;
   ifCertain(all, q).forEach((f) => assert.ok(f >= now - 1e-12));
+});
+
+test('the six stages cover every step, and counts out of 100 add to 100', () => {
+  const used = new Set(world.caps.map(stageOf));
+  assert.deepEqual([...used].sort(), [...STAGES].sort());
+  for (const d of world.districts) {
+    const w = walk(all, believe(world, d)), by = STAGES.map((s) => world.caps.reduce((a, c) => a + (stageOf(c) === s ? w.stuck[c.index] : 0), 0));
+    const n = outOf100([...by, w.finish]);
+    assert.equal(n.reduce((a, b) => a + b, 0), 100);
+    n.forEach((x, i) => assert.ok(Math.abs(x - 100 * [...by, w.finish][i]) < 1));
+  }
+});
+
+test('work runs forward through the stages, bar a few returns', () => {
+  const w = walk(all, new Float64Array(all.n).fill(1)), at = world.caps.map((c) => STAGES.indexOf(stageOf(c)));
+  let moves = 0, back = 0;
+  for (let i = 0; i < all.n; i++) for (let j = 0; j < all.n; j++) {
+    const f = w.visits[i] * all.next[i * all.n + j];
+    moves += f;
+    if (at[j] < at[i]) back += f;
+  }
+  assert.ok(back / moves < 0.02, `${((100 * back) / moves).toFixed(1)}% of moves go back`);
 });

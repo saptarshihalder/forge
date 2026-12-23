@@ -11,7 +11,7 @@ test('there are 64 capabilities, eight to a family, named in three languages', (
   assert.equal(families.size, 8);
   for (const f of families.values()) assert.equal(f.length, 8);
   for (const c of world.caps) {
-    assert.ok(c.name.en && c.name.hi && c.name.bn && c.machine && c.what, c.id);
+    assert.ok(c.name.en && c.name.hi && c.name.bn && c.machine && c.what && /^an? /.test(c.thing), c.id);
     assert.match(c.name.hi, /[\u0900-\u097f]/, c.id);
     assert.match(c.name.bn, /[\u0980-\u09ff]/, c.id);
   }
