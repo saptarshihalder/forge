@@ -71,7 +71,7 @@ The kit saves to the browser's storage. A service worker keeps a copy, so it ope
 
 ## Choices
 
-- **No neural network.** There are no labels to train on. Forty visits give real data; a list of
+- **No neural network.** There are no labels to train on. Thirty visits give real data; a list of
   cluster names does not.
 - **No marketplace first.** An empty marketplace helps nobody. Cancelling a debt helps on day one, and
   the bills people bring reveal who trades with whom.

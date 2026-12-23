@@ -63,7 +63,7 @@ write to the District Industries Centre.
 
 ## Read next
 
-- [The first ninety days](docs/PLAN.md), for two people with no money
+- [The first ninety days](docs/PLAN.md), for a few students with no money
 - [How it is built](docs/ARCHITECTURE.md)
 - [Working paper](docs/PAPER.md): the method, the proof, and the test it failed
 - [Law and money](docs/LEGAL.md): job work, set-off, grants

@@ -1,18 +1,18 @@
 # The first ninety days
 
-Two people, one district, no money. The aim is one real order delivered by workshops that had never
+Five people, one district, no money. The aim is one real order delivered by workshops that had never
 worked together, and a file of evidence for whoever funds the next machine.
 
 Start with what helps the owner today. Nobody fills in a form so that a stranger can build a
 database. They will talk to someone who can make ₹50,000 of debt disappear, or bring work.
 
-| Days | Do | Count it as done when | Stop and rethink if |
+| Days | Do | Count it as done when | Stop and find out why if |
 |---|---|---|---|
-| 1 to 15 | Visit 40 workshops. Ask what is on the kit's "ask first" list, whom they owe, who owes them. | 40 visits saved, 25 with at least one bill | fewer than 1 in 3 will talk |
-| 16 to 30 | Cancel bills. Take the circles the kit finds, confirm each sum with both sides, print, sign. | one circle signed by every firm in it | no circle after 60 bills |
-| 31 to 50 | Test ten shops. Two test pieces each, measured on a college's instruments. | ten results on paper, shops have copies | measurements by two people disagree by more than the gauge error |
-| 51 to 75 | Deliver one order. Something simple, 200 pieces, small lots, several shops. | the buyer accepts and pays | fewer than 8 in 10 pieces are good after the second lot |
-| 76 to 90 | Ask for the first machine. Print the letter, attach the records, take the DIC manager to two workshops. | a meeting, and a written answer | |
+| 1 to 20 | **Knock on 30 doors.** Ten minutes each. Ask what is on the kit's "ask first" list, whom they owe, who owes them. | 30 visits saved, most with at least one bill | fewer than 10 will answer |
+| 15 to 35 | **Cancel one circle of bills.** Confirm each sum with both sides, print the notices, sign. | every firm in one circle has signed | nobody has signed by day 35 |
+| 25 to 50 | **Test 12 shops.** Two small pieces each, measured with a borrowed micrometer. | 12 results, and each shop has its copy | two people measuring one piece disagree by more than the gauge error |
+| 40 to 70 | **Build the missing machine.** In Howrah, probably a pressure test rig at about ₹90,000, paid for by the shops that will use it. | it passes a part a buyer already trusts, and fails one with a leak | the shops won't share the cost: they may not need it |
+| 60 to 90 | **Deliver one order.** One buyer, one dull product, a few hundred pieces in small lots. Then print the letter and take the records to the District Industries Centre. | the buyer accepts and pays | fewer than 8 in 10 pieces are good after the second lot |
 
 ## Who does the work
 
