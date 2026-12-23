@@ -110,3 +110,16 @@ test('every real district gets a full ladder with a proof', () => {
     for (let i = 1; i < lad.rungs.length; i++) assert.ok(subset(lad.rungs[i - 1].set, lad.rungs[i].set));
   }
 });
+
+test('a plan never does worse than a rule of thumb, and its totals are right', () => {
+  for (const d of world.districts.filter((_, i) => i % 6 === 0)) {
+    const P = L.setUp(world, believe(world, d)), ladder = L.ladder(P);
+    const rules = (['greedy', 'popular', 'cheapest'] as const).map((r) => L.ruleOfThumb(P, r));
+    for (const budget of [3, 30, 250]) {
+      const p = L.plan(P, ladder, budget);
+      assert.ok(close(p.cost, L.cost(P, p.set)) && close(p.value, L.value(P, p.set)), d.id);
+      assert.ok(p.cost <= budget + 1e-6 && p.value <= p.ceiling + 1e-6, d.id);
+      for (const c of rules) assert.ok(L.reached(c, budget) <= p.value * (1 + 1e-9), `${d.id} at ${budget}`);
+    }
+  }
+});

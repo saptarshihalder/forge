@@ -217,32 +217,109 @@ export interface Plan {
   rung: number;
 }
 
+/** Running totals for a set that only grows, so each question costs a few links instead of a full recount. */
+class Tally {
+  readonly P: Problem;
+  readonly set: Uint8Array;
+  /** worth of each product as things stand */
+  readonly term: Float64Array;
+  /** chance the tools to build each capability are on hand */
+  readonly tools: Float64Array;
+  cost: number;
+  value = 0;
+
+  constructor(P: Problem, set: Uint8Array) {
+    this.P = P;
+    this.set = set.slice();
+    this.term = Float64Array.from(P.products, (p) => p.req.reduce((a, k) => (set[k] ? a : a * P.q[k]), p.worth));
+    this.tools = Float64Array.from({ length: P.n }, (_, k) => (P.saving[k] > 0 ? buildable(P, set, k) : 0));
+    this.cost = cost(P, set);
+    this.term.forEach((t) => (this.value += t));
+  }
+  copy(from: Tally): this {
+    this.set.set(from.set);
+    this.term.set(from.term);
+    this.tools.set(from.tools);
+    [this.cost, this.value] = [from.cost, from.value];
+    return this;
+  }
+  /** What adding k would do to value and cost. */
+  gain(k: number): [number, number] {
+    const { P, term, tools, set } = this, up = 1 / P.q[k] - 1;
+    let dv = 0, dc = SEARCH + (1 - P.q[k]) * (P.price[k] - P.saving[k] * tools[k]);
+    for (const p of P.usedBy[k]) dv += term[p] * up;
+    for (const m of P.toolFor[k]) if (set[m]) dc -= (1 - P.q[m]) * P.saving[m] * tools[m] * up;
+    return [dv, dc];
+  }
+  add(k: number) {
+    const [dv, dc] = this.gain(k), { P, term, tools } = this;
+    this.value += dv;
+    this.cost += dc;
+    for (const p of P.usedBy[k]) term[p] /= P.q[k];
+    for (const m of P.toolFor[k]) tools[m] /= P.q[k];
+    this.set[k] = 1;
+  }
+}
+
+const rules = new WeakMap<Problem, Curve[]>();
+
 /**
  * Best plan we can find for a budget. On a rung it is optimal. Between rungs the problem is as
- * hard as a knapsack, so this tries several starts and keeps the best; `ceiling` says how far
- * from perfect the answer could possibly be.
+ * hard as a knapsack, so this tries many starts and keeps the best; `ceiling` says how far from
+ * perfect the answer could possibly be. The rules of thumb are among the starts, so it never
+ * does worse than they would. `seeds` are extra starts, such as the plan for a smaller budget.
  */
-export function plan(P: Problem, L: Ladder, budget: number): Plan {
+export function plan(P: Problem, L: Ladder, budget: number, opts: { starts?: number; seeds?: Uint8Array[] } = {}): Plan {
   let r = 0;
   while (r + 1 < L.rungs.length && L.rungs[r + 1].cost <= budget + 1e-9) r++;
   const start = L.rungs[r];
   let win = { set: start.set, cost: start.cost, value: start.value };
   if (r + 1 < L.rungs.length) {
-    const next = L.rungs[r + 1], fits = (s: Uint8Array) => cost(P, s) <= budget + 1e-9;
-    const starts: Uint8Array[] = [start.set, shed(P, next, start.set, budget), shed(P, next, new Uint8Array(P.n), budget)];
-    // A product is worth chasing only as a whole, so also try each one as the first purchase.
+    const next = L.rungs[r + 1], starts = new Map<string, Tally>(), sure = new Set<Tally>();
+    const consider = (s: Uint8Array, always = false) => {
+      const id = s.join(''), t = starts.get(id) ?? new Tally(P, s);
+      if (t.cost > budget + 1e-9) return;
+      starts.set(id, t);
+      if (always) sure.add(t);
+    };
+    for (const s of [start.set, shed(P, next, start.set, budget), shed(P, next, new Uint8Array(P.n), budget), ...(opts.seeds ?? [])]) consider(s, true);
     for (const p of P.products) {
-      const s = start.set.slice();
-      for (const k of p.req) s[k] = 1;
-      if (fits(s)) starts.push(s);
-      // Most of a route is often nearly certain already; skip what is cheap to leave to chance.
-      const lean = start.set.slice();
-      for (const k of p.req) if (P.q[k] < 0.8) lean[k] = 1;
-      if (fits(lean)) starts.push(lean);
+      // A product is worth chasing only as a whole. Much of a route is often nearly certain
+      // already, so also try leaving the likely parts to chance.
+      const s = start.set.slice(), lean = start.set.slice();
+      for (const k of p.req) {
+        s[k] = 1;
+        if (P.q[k] < 0.8) lean[k] = 1;
+      }
+      consider(s);
+      consider(lean);
     }
-    for (const s of starts) {
-      const t = fill(P, s, budget), v = value(P, t);
-      if (v > win.value) win = { set: t, cost: cost(P, t), value: v };
+    if (!rules.has(P)) rules.set(P, (['greedy', 'popular', 'cheapest'] as const).map((x) => ruleOfThumb(P, x)));
+    for (const c of rules.get(P)!) {
+      const s = new Uint8Array(P.n);
+      c.order.slice(0, c.cost.findLastIndex((x) => x <= budget + 1e-9)).forEach((k) => (s[k] = 1));
+      consider(s, true);
+    }
+    // Spend what is left on the most promising starts.
+    const promise = (t: Tally) => t.value + next.rate * (budget - t.cost);
+    const ranked = [...starts.values()].filter((t) => !sure.has(t)).sort((a, b) => promise(b) - promise(a));
+    const keep = (t: Tally) => {
+      fill(P, t, budget);
+      if (t.value <= win.value * (1 + 1e-12)) return false;
+      win = { set: t.set, cost: t.cost, value: t.value };
+      return true;
+    };
+    for (const t of [...sure, ...ranked.slice(0, opts.starts ?? 24)]) keep(t);
+    // Then see whether giving any one thing up buys something better.
+    for (let better = true, turns = 0; better && turns < 4; turns++) {
+      better = false;
+      const from = win.set;
+      for (let k = 0; k < P.n; k++) {
+        if (!from[k]) continue;
+        const s = from.slice();
+        s[k] = 0;
+        better = keep(new Tally(P, s)) || better;
+      }
     }
   }
   return { ...win, ceiling: Math.max(ceiling(L, budget), win.value), rung: r };
@@ -268,31 +345,25 @@ function shed(P: Problem, from: { set: Uint8Array; cost: number }, keep: Uint8Ar
 }
 
 /** Keep adding the best value per rupee that still fits: single capabilities, or whole products. */
-function fill(P: Problem, from: Uint8Array, budget: number): Uint8Array {
-  let s: Uint8Array = from.slice();
+function fill(P: Problem, t: Tally, budget: number): void {
+  const trial = new Tally(P, t.set);
   for (;;) {
-    const c0 = cost(P, s), v0 = value(P, s);
-    let pick: Uint8Array | undefined, score = 0;
-    const consider = (t: Uint8Array) => {
-      const c = cost(P, t);
-      if (c > budget + 1e-9) return;
-      const gain = (value(P, t) - v0) / Math.max(1e-6, c - c0);
-      if (gain > score) (score = gain), (pick = t.slice());
-    };
+    let pick: number[] | undefined, score = 0;
     for (let k = 0; k < P.n; k++) {
-      if (s[k]) continue;
-      s[k] = 1;
-      consider(s);
-      s[k] = 0;
+      if (t.set[k]) continue;
+      const [dv, dc] = t.gain(k), g = dv / Math.max(1e-6, dc);
+      if (g > score && t.cost + dc <= budget + 1e-9) (score = g), (pick = [k]);
     }
     for (const p of P.products) {
-      const t = s.slice();
-      let missing = 0;
-      for (const k of p.req) if (!t[k]) (t[k] = 1), missing++;
-      if (missing > 1) consider(t);
+      const missing = p.req.filter((k) => !t.set[k]);
+      if (missing.length < 2) continue;
+      trial.copy(t);
+      for (const k of missing) trial.add(k);
+      const g = (trial.value - t.value) / Math.max(1e-6, trial.cost - t.cost);
+      if (g > score && trial.cost <= budget + 1e-9) (score = g), (pick = missing);
     }
-    if (!pick) return s;
-    s = pick;
+    if (!pick) return;
+    for (const k of pick) t.add(k);
   }
 }
 
