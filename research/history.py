@@ -14,9 +14,13 @@ of them looks at how much a place grew.
   5. A district counts only if it starts with at least 1,000 manufacturing workers.
 
 There are two panels. "long" needs all four censuses. "short" needs the last three, and so keeps
-the big cities that 1990 missed.
+the big cities that 1990 missed. "spare" is like "short", but holds the districts that rule 4 leaves
+out with 30% to 60% of their people. The first simulator never saw them, so they can test the second.
 
-usage: python history.py <folder of unzipped SHRUG tables> <output csv>
+It also writes data/history/lights.csv: night light by district and year, from the same source, and
+people in 2011.
+
+usage: python history.py <folder of unzipped SHRUG tables> <output folder>
 """
 import sys
 import polars as pl
@@ -48,7 +52,8 @@ def main(folder, out):
 
     everyone = people.group_by('pc11_state_id', 'pc11_district_id').agg(pl.col('b').sum().alias('everyone'))
     rows = []
-    for panel, years in (('long', ['1990', '1998', '2005', '2013']), ('short', ['1998', '2005', '2013'])):
+    for panel, years, least, most in (('long', ['1990', '1998', '2005', '2013'], .6, 2), ('short', ['1998', '2005', '2013'], .6, 2),
+                                      ('spare', ['1998', '2005', '2013'], .3, .6)):
         keep = None
         for y in years:
             ok = counts[y].filter((pl.col('pc11_state_id') != DELHI)
@@ -64,10 +69,10 @@ def main(folder, out):
                         .with_columns(pl.lit(int(y)).alias('year'), pl.lit(panel).alias('panel')))
         t = pl.concat(part).with_columns(pl.sum_horizontal([f'i{i}' for i in INDUSTRIES]).alias('manufacturing'))
         first = t.filter((pl.col('year') == int(years[0])) & (pl.col('manufacturing') >= 1000)).select('pc11_state_id', 'pc11_district_id')
-        fit = held.filter(pl.col('coverage') >= .6).join(first, on=['pc11_state_id', 'pc11_district_id'])
+        fit = held.filter((pl.col('coverage') >= least) & (pl.col('coverage') < most)).join(first, on=['pc11_state_id', 'pc11_district_id'])
         t = t.join(fit.select('pc11_state_id', 'pc11_district_id', 'coverage'), on=['pc11_state_id', 'pc11_district_id'])
         rows.append(t)
-        kept, all_ = t.group_by('year').agg(pl.col('manufacturing').sum()).sort('year'), {}
+        kept = t.group_by('year').agg(pl.col('manufacturing').sum()).sort('year')
         print(panel, keep.height, 'places,', fit.height, 'districts of', everyone.height)
         for y, m in kept.iter_rows():
             total = counts[str(y)].select(pl.sum_horizontal([f'emp_shric_{i}' for i in INDUSTRIES]).sum()).item()
@@ -80,8 +85,17 @@ def main(folder, out):
          .select('panel', 'pc11_state_id', 'pc11_district_id', pl.col('state_name').alias('state'), pl.col('district_name').alias('district'),
                  'year', pl.col('coverage').round(3), *[pl.col(f'i{i}').round(0).cast(pl.Int64) for i in INDUSTRIES])
          .sort('panel', 'pc11_state_id', 'pc11_district_id', 'year'))
-    t.write_csv(out)
-    print(out, t.shape)
+    t.write_csv(f'{out}/districts.csv')
+    print('districts.csv', t.shape)
+
+    v = (pl.read_csv(f'{folder}/viirs/viirs_annual_pc11dist.csv', **text).filter(pl.col('category') == 'average-masked')
+         .select(pl.col('pc11_state_id').str.zfill(2), pl.col('pc11_district_id').str.zfill(3), pl.lit('y').add(pl.col('year')).alias('year'),
+                 pl.col('viirs_annual_sum').cast(pl.Float64).round(0).alias('light'))
+         .pivot('year', index=['pc11_state_id', 'pc11_district_id'], values='light'))
+    v = (everyone.with_columns(pl.col('everyone').round(0).cast(pl.Int64)).rename({'everyone': 'people'})
+         .join(v, on=['pc11_state_id', 'pc11_district_id']).sort('pc11_state_id', 'pc11_district_id'))
+    v.write_csv(f'{out}/lights.csv')
+    print('lights.csv', v.shape, v.columns)
 
 if __name__ == '__main__':
     main(*sys.argv[1:3])
