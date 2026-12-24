@@ -7,6 +7,7 @@ import { Ideas } from './sections/Ideas.tsx';
 import { India } from './sections/India.tsx';
 import { Days, Foot, Limits } from './sections/Start.tsx';
 import { Workbench } from './sections/Workbench.tsx';
+import { Years } from './sections/Years.tsx';
 import './style.css';
 
 function App() {
@@ -19,6 +20,7 @@ function App() {
       <Workbench />
       <Ideas />
       <India />
+      <Years />
       <Days />
       <Limits />
     </main>

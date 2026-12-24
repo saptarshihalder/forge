@@ -44,6 +44,7 @@ export function Days() {
 const DOUBTS: [string, ComponentChildren][] = [
   ['Nobody has gone to look.', 'What a district has is worked out from official lists of clusters and one office’s count of workshops. No single workshop is on record.'],
   ['The first guess is only a guess.', <>We hid what is known about each district and asked Forge to fill it in. It did no better than simply counting how many kinds of industry a place has. <a href="https://github.com/saptarshihalder/forge/blob/main/docs/PAPER.md#the-hold-out-test">The test is written up here</a>. Only visits can fix that.</>],
+  ['It can’t pick winners.', <>We tried to say which districts would grow, using real counts of workers from 1990 to 2013. Saying the same for all of them did just as well. <a href="https://github.com/saptarshihalder/forge/blob/main/docs/HISTORY.md">The tests are written up here</a>.</>],
   ['Prices are rough.', 'Machines are priced to about 40% either way. What small shops sell, and for how much, is our estimate too. Ask three sellers and two buyers before spending anything.'],
   ['Income is a guess with a range.', 'It rests on official averages for how much of a sale is wages and profit. How much would sell, and how much of that is new to India, is our judgement.'],
   ['It can’t see people.', 'It knows nothing of power cuts, skill, rent, or whether an owner wants the work.'],
@@ -66,6 +67,7 @@ const SOURCES: [string, string][] = [
   ['Late payments to small firms, The Week', 'https://www.theweek.in/wire-updates/business/2026/01/29/survey-flags-delayed-payment-challenge-for-msmes-suggests-expansion-of-cash-flow-based-lending.html'],
   ['Cancelling debts in Slovenia, Fleischman, Dini and Littera', 'https://www.mdpi.com/1911-8074/13/12/295'],
   ['Howrah workshops, District Industries Centre', 'https://howrah.gov.in/bn/district-industry-center/'],
+  ['Workers by district, SHRUG 2.2, Development Data Lab, CC BY-NC-SA 4.0', 'https://www.devdatalab.org/shrug_download/'],
   ['District map, DataMeet, CC BY 4.0', 'https://github.com/datameet/maps'],
 ];
 
@@ -73,7 +75,7 @@ export function Foot() {
   return (
     <footer class="iron-bg foot">
       <div class="wrap">
-        <p>Forge is free to use and change, under the MIT licence. <a href="https://github.com/saptarshihalder/forge">Get the code and the data</a>.</p>
+        <p>Forge is free to use and change, under the MIT licence. <a href="https://github.com/saptarshihalder/forge">Get the code and the data</a>. The counts of workers by district may not be used for profit.</p>
         <ul>{SOURCES.map(([name, url]) => <li><a href={url}>{name}</a></li>)}</ul>
         <p class="small">Trade figures are India’s 2025 imports from UN Comtrade. The full list of sources is in docs/DATA.md.</p>
       </div>

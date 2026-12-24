@@ -170,6 +170,18 @@ only for that rule.
 With three lathes, two welding sets, a press, eight people and ₹50,000 in Howrah, the best single product leaves about ₹3,000 a month after wages (one in ten
 worse than -₹300, one in ten better than ₹6,700). If the buyer sends the steel, the best leaves about ₹15,000. All of the item data behind this are our estimates.
 
+## Twenty years
+
+We asked whether a model fitted to India's Economic Censuses of 1990 and 1998 could say how manufacturing work in 450 districts would change by 2013, with the pass marks
+[committed first](HISTORY.md). A model with mean reversion, related industries and variety did worse than giving every district the national growth rate (RMSE in logs 0.549 against
+0.477), and its 80% ranges held 68%. A simpler one, tested on 83 districts not used before, did no better than the national rate (0.525 for both) but its ranges held.
+
+What is left is a random walk. With $g$ the national growth rate,
+$$\log\frac{x_t}{x_0} = t\,(g-0.004) + 0.105\sqrt{t}\;T_5 .$$
+The variance of district growth rose almost in step with time over 7, 8, 15 and 23 years, so shocks to a district are close to permanent. Two consequences follow. District totals are nearly useless for
+judging a plan: a 10% effect after five years needs about 125 districts in each arm. And more kinds of industry at a given size went with faster growth (0.21 per standard
+deviation from 1998 to 2013, 90% interval 0.13 to 0.30, and 0.26 with variety measured in 1990), but this did not improve forecasts and did not show clearly in night light since 2013.
+
 ## Limits
 
 - Capabilities are treated as independent within a district. Real shops cluster, so chances for a whole product are likely off in both directions.
@@ -177,7 +189,7 @@ worse than -₹300, one in ten better than ₹6,700). If the buyer sends the ste
 - Import substitution is an accounting limit on demand, not a forecast that Indian goods win on price.
 - The 52 items, their prices, minutes and monthly sales are estimates. Prices were set from our own costs plus a margin, so they cannot show that any item is unusually profitable.
 - Nothing has been validated in the field.
-- We do not simulate twenty years of growth. Such a model should first reproduce how known districts grew, and we have not collected that history.
+- The twenty-year simulator cannot say which districts will grow. See below.
 
 ## What would change our minds
 
@@ -193,6 +205,9 @@ node research/export.ts > engine.json
 pip install -r research/requirements.txt
 python research/verify.py engine.json
 python research/holdout.py
+node research/first-test.ts
+node research/backtest.ts
+python research/years.py
 ```
 
 `verify.py` recomputes beliefs, rungs, clearing and test-piece verdicts by other methods. Fifty rungs

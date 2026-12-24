@@ -18,6 +18,7 @@
     "test": "node --test 'test/*.test.ts'",
     "forge": "node cli/forge.ts",
     "national": "node cli/forge.ts national --write",
+    "history": "node research/backtest.ts --write",
     "check": "npm run typecheck && npm test && npm run build"
   },
   "license": "MIT",

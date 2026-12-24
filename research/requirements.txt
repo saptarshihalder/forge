@@ -1,2 +1,4 @@
 numpy>=2
 scipy>=1.14
+# only for history.py
+polars>=1

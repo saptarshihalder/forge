@@ -151,12 +151,30 @@
    ]
   }
  ],
- "rules": {
-  "kind": 0.00389,
-  "size": -0.01989,
-  "gap": -0.00417,
-  "luck": 0.1029,
-  "tail": 5
+ "shipped": {
+  "rules": {
+   "kind": 0,
+   "size": 0,
+   "gap": -0.00417,
+   "luck": 0.1046,
+   "tail": 5
+  },
+  "nation": 0.02276,
+  "fresh": {
+   "50": 0.446,
+   "80": 0.747,
+   "90": 0.807
+  },
+  "statesHeldOut": {
+   "50": 0.493,
+   "80": 0.789,
+   "90": 0.889
+  },
+  "from1990": {
+   "50": 0.476,
+   "80": 0.781,
+   "90": 0.88
+  }
  },
  "passed": {
   "fresh districts: closer than an average": false,

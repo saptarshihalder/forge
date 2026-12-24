@@ -341,6 +341,34 @@ input[type='range']::-moz-range-thumb { width: 26px; height: 26px; border-radius
 .job { flex: 1 1 300px; min-height: 7.6em; color: var(--soft); }
 .india figcaption b { color: var(--chalk); }
 
+/* Twenty years of one district */
+.years .answer p:first-child { max-width: 40ch; }
+.years .pick input:checked + span { background: var(--chalk); color: var(--blue); }
+.years .pick input:focus-visible + span { outline-color: #fff; }
+.years .pick input:checked:focus-visible + span { outline-color: var(--blue); }
+.years a { color: inherit; text-underline-offset: 4px; }
+.fan { margin-top: 26px; }
+.fan .plot { height: clamp(300px, 38vw, 460px); cursor: default; }
+.fan path.b80 { fill: rgb(255 255 255 / 0.13); }
+.fan path.b50 { fill: rgb(255 255 255 / 0.17); }
+.fan path.mid { stroke: var(--chalk); stroke-width: 2; stroke-dasharray: 2 6; }
+.fan path.was { stroke: var(--chalk); stroke-width: 2; }
+.fan path.plan-line { stroke: #8fe3b0; stroke-width: 3; }
+.fan path.one { stroke: #ffb454; stroke-width: 3; stroke-dasharray: 1; animation: draw 1.4s linear; }
+@keyframes draw { from { stroke-dashoffset: 1; } }
+@media (prefers-reduced-motion: reduce) { .fan path.one { animation: none; } }
+.fan circle.real { fill: var(--chalk); stroke: var(--blue); }
+.fan figcaption { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px; font-size: 0.94rem; color: var(--soft); }
+.fan figcaption i { display: inline-block; width: 22px; height: 0; margin-right: 8px; vertical-align: middle; border-top: 3px solid; }
+.fan figcaption .k-real { width: 12px; height: 12px; border: 0; border-radius: 50%; background: var(--chalk); }
+.fan figcaption .k-mid { border-top-style: dotted; border-color: var(--chalk); }
+.fan figcaption .k-50, .fan figcaption .k-80 { height: 14px; border: 0; border-radius: 2px; background: rgb(255 255 255 / 0.3); }
+.fan figcaption .k-80 { background: rgb(255 255 255 / 0.13); }
+.fan figcaption .k-plan { border-color: #8fe3b0; }
+.fan figcaption .k-one { border-color: #ffb454; }
+.years .act { align-items: start; }
+.years .act .small { flex: 1 1 420px; max-width: 52rem; }
+
 /* Ninety days, read off a steel rule */
 .rule { position: relative; height: 72px; margin-top: 44px; border-radius: 3px; background: linear-gradient(#dfe3e2, #b9c0bf); color: var(--ink); box-shadow: 0 3px 0 rgb(0 0 0 / 0.3); }
 .rule svg { position: absolute; inset: 0; width: 100%; height: 100%; }

@@ -72,6 +72,9 @@ complete an order for a thousand, so never wait for a particular shop.
 
 **Clearing.** Cancelling the most debt without changing anyone's net position is a minimum-cost flow.
 
+**Twenty years.** A random walk whose size is fitted to four censuses. Two cleverer models failed their
+tests and were dropped. [The record](HISTORY.md).
+
 ## The page and the kit
 
 `web/index.html` is the page and `web/field.html` the kit. Preact draws them. The ironwork is one
@@ -87,9 +90,11 @@ The kit saves to the browser's storage. A service worker keeps a copy, so it ope
 
 | Command | What it shows |
 |---|---|
-| `npm test` | 56 tests, including brute force on small cases |
+| `npm test` | 63 tests, including brute force on small cases |
 | `python research/verify.py engine.json` | the engine's answers, recomputed by different methods in Python |
 | `python research/holdout.py` | how well beliefs predict clusters they were not told about |
+| `node research/backtest.ts` | the twenty-year ranges against districts and years they were not fitted to |
+| `python research/years.py` | the same ranges, fitted and counted again with scipy |
 | `node research/compare.ts` | the planner against rules of thumb and exhaustive search |
 
 ## Choices

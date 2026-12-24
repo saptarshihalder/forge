@@ -12,6 +12,7 @@
 | `data/items.tsv` | 52 things small workshops sell: steps, minutes, weight, price range, monthly sales, search words | Ours. Estimates. Prices come from our cost of making each one plus a margin, so they are not market quotations. |
 | `data/rates.tsv` | Job-work charge, running cost and small-machine price for 47 machines and skills | Ours, set against published [CNC cost guides](https://www.mechhub.in/blog/CNC_Machining_Cost_in_India_2026) and [listings](https://www.dial4trade.com/mechsword-technologies/lathe-cnc-job-work-pdid-8563373.htm), which disagree by a factor of two or more. |
 | `data/materials.tsv` | Price a kilo of 12 materials | Ours. Check locally; steel moves month to month. |
+| `data/history/` | Workers in 29 industries by district in 1990, 1998, 2005 and 2013, night light from 2012 to 2023, and the simulator's test results | [SHRUG 2.2](https://www.devdatalab.org/shrug_download/), Development Data Lab, from the Economic Censuses. CC BY-NC-SA 4.0: not for commercial use. Cleaned by `research/history.py` |
 | `data/national.json` | National plan | Computed by `npm run national`. |
 
 The wage in `engine/shop.ts`, ₹85 an hour, sits a little above the skilled minimum in
@@ -31,4 +32,5 @@ Nothing here says what any single workshop owns. That needs a visit.
 
 ## Licence
 
-The files marked "ours" are CC BY 4.0. The rest belong to the sources above.
+The files marked "ours" are CC BY 4.0. The rest belong to the sources above. `data/history` is
+CC BY-NC-SA 4.0 and may not be used commercially.

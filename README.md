@@ -87,16 +87,19 @@ would add if it ran full and sold out, ₹13 crore here. That is a ceiling, not 
   gaps in small engineering goods. It does not close the gap with China.
 - No tenders are fetched for you. We found no public feed that government portals allow others to use,
   so you search and paste.
-- There is no twenty-year forecast. One would need testing against how real districts grew, and that
-  has not been done.
+- Nobody can say which districts will do well. We built a twenty-year simulator and tested it on real
+  counts of workers from 1990 to 2013. It could not pick winners, and that failed twice. How far a
+  district can drift held up, so [that is all the site shows](docs/HISTORY.md).
 
 ## Read next
 
 - [Walkthrough](docs/WALKTHROUGH.md), for anyone holding a phone
 - [The first ninety days](docs/PLAN.md), for a few students with no money
 - [How it is built](docs/ARCHITECTURE.md)
+- [Twenty years, tested on history](docs/HISTORY.md): the rules, the results and what failed
 - [Working paper](docs/PAPER.md): the method, the proof, and the test it failed
 - [Law and money](docs/LEGAL.md): job work, set-off, grants
 - [Where the data comes from](docs/DATA.md)
 
-Code is MIT. Data marked "ours" is CC BY 4.0.
+Code is MIT. Data marked "ours" is CC BY 4.0. The district history in `data/history` is CC BY-NC-SA 4.0,
+so it may not be used commercially.
