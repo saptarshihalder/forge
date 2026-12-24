@@ -131,7 +131,8 @@ little too narrow. The smallest third of districts did worst, at 73%.
 
 - **A district's total cannot show whether a plan worked.** Luck moves it too much. Noticing a tenth
   more jobs after five years needs about 125 districts with the plan and 125 without. Compare
-  workshops instead: those that joined, and similar ones that did not.
+  workshops instead: those that joined, and similar ones that did not. The field kit
+  [does this](WALKTHROUGH.md#did-it-help).
 - **Gains lasted.** Districts that pulled ahead from 1990 to 1998 were still as far ahead in 2013. That
   is why the site lets added jobs stay. It is a pattern among districts, not proof about a plan.
 - **Variety is worth testing.** It is the one early idea that passed its first test, and it is Forge's

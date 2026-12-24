@@ -51,20 +51,55 @@ No order yet? Open *Where do I find orders?* for the government portals and the 
 
 ## I am helping a district
 
-1. **Visit a workshop.** Ten minutes, with the owner's agreement: machines, how busy, who owes whom. The
-   app tells you which machines to ask about first.
+1. **Visit a workshop.** Ten minutes, with the owner's agreement: how many people work there, machines, how
+   busy, who owes whom. The app tells you which machines to ask about first.
 2. **Cancel bills.** When debts run in a circle, it says how much can be crossed off and prints a notice
    for each firm.
 3. **Test a workshop.** Drawings for two small test pieces, and a result from your measurements.
 4. **Write to the DIC.** A letter to the District Industries Centre, from what you have recorded.
 
+5. **Did it help?** The next section.
+
 [The first ninety days](PLAN.md) puts these in order.
+
+## Did it help?
+
+<img src="img/compare.jpg" width="300" align="right" alt="The answer for seven made-up pairs, with the likely range to the right of the dashed line">
+
+The app [shows this with made-up workshops](https://saptarshihalder.github.io/forge/field.html#tour-compare)
+too. A workshop that joined and grew proves little, because a good year lifts everyone. So each one is set
+beside a twin: same district, same kind of work, about the same size, not joined.
+
+1. **Count first.** At every visit, ask how many people work there, owner included, and last month's
+   sales if they will say. A workshop with no count before it joined can't be used.
+2. **Say who joined.** Open **Did it help?**, tap the workshop, give the day it took its first work and
+   press *They joined*. The app picks the twin. You can't, which keeps the choice fair. If nothing suits, it
+   says what kind of workshop to visit next. You have 45 days from the first count to find one.
+3. **Wait ninety days.** The list says who to count and from when. If a twin wants to join, let it wait until
+   both have been counted, if you can.
+4. **Count both again,** at most 45 days apart. Write 0 if one has closed. If you can't find one, ask the
+   neighbours. Leaving out the closed ones makes things look better than they are.
+5. **Read the bar.** The truth should lie inside it nine times in ten. All of it right of the dashed line:
+   those who joined did better. All of it left: they did worse. If it crosses the line, nobody can say yet,
+   however good the middle looks.
+6. **Print it.** The sheet has no names on it. The letter to the DIC carries the result too, good or bad.
+
+**How many pairs?** Five give a first answer. We tried it on made-up shops of 3 to 14 people, where in ninety
+days one in ten leaves, about as many arrive, and one shop in fifty closes. If joining added 20 people for
+every 100, five pairs noticed one time in six, ten pairs half the time, and twenty pairs more than eight
+times in ten.
+
+**What it can't tell you.** Keen owners join first, and might have grown anyway. When more want to join than
+you can take, toss a coin for who goes first. Then the gap is down to joining and luck, not keenness.
+Work can also be drawn away from a twin, which makes joining look better than it is.
+
+<br clear="both">
 
 ## Keep it safe
 
 Everything stays on the phone. **Save to a file** each week. If the phone is lost, open that file on the new
 one. A colleague can open it too: their visits and yours are joined and nothing is counted twice. The
-file holds names, phone numbers and debts, so send it only to people who should see them.
+file holds names, phone numbers, sales and debts, so send it only to people who should see them.
 
 ## When it looks wrong
 

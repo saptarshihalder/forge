@@ -22,6 +22,9 @@ Forge works that out.
   many days to promise and what to charge.
 - **If you want to help a district,** pick one. It says which machine is holding everybody back and what
   to do with the first ₹90,000.
+- **If you want to know whether it helped,** the kit sets each workshop that joined beside a similar one
+  that did not, and says when the gap is too close to call.
+  [Two-minute walkthrough](https://saptarshihalder.github.io/forge/field.html#tour-compare)
 
 <p>
 <img src="docs/img/make.jpg" width="32%" alt="A phone showing the best thing for a sample workshop to make, with a bad month and a good month">
@@ -29,7 +32,7 @@ Forge works that out.
 <img src="docs/img/tour.jpg" width="32%" alt="The walkthrough, with one part of the page lit and a sentence explaining it">
 </p>
 
-[The walkthrough, with pictures](docs/WALKTHROUGH.md)
+[Everything in the kit, with pictures](docs/WALKTHROUGH.md)
 
 ## Try it
 

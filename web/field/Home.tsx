@@ -16,8 +16,11 @@ const Tile = (p: { to: string; icon: string; name: string; what: string; big?: b
   <a class={p.big ? 'tile big' : 'tile'} href={`#${p.to}`}><Icon id={p.icon} size={p.big ? 44 : 34} /><span><b>{p.name}</b>{p.what}</span></a>
 );
 
+/** "Did it help?" */
+export const helped = () => t('Did it help?', 'क्या फ़ायदा हुआ?', 'কাজে লাগল কি?');
+
 export function HomeView({ tour }: { tour(): void }) {
-  const said = useSignal(''), any = Object.values(mine.value.machines).some((n) => n > 0), lots = order.value.lots.filter((l) => l.good === undefined).length;
+  const said = useSignal(''), any = Object.values(mine.value.machines).some((n) => n > 0), lots = order.value.lots.filter((l) => l.good === undefined).length, joined = here.value.filter((v) => v.joined).length;
   const load = async (e: { currentTarget: HTMLInputElement }) => {
     const input = e.currentTarget, file = input.files?.[0];
     if (!file) return;
@@ -39,6 +42,7 @@ export function HomeView({ tour }: { tour(): void }) {
         <Tile to="bills" icon="cert" name={t('Cancel bills', 'बिल आपस में काटें', 'বিল কাটাকাটি')} what={t('Debts that run in a circle', 'घेरे में घूमते बक़ाये', 'বৃত্তে ঘোরা বকেয়া')} />
         <Tile to="test" icon="bore" name={t('Test a workshop', 'कारख़ाने की जाँच', 'কারখানার পরীক্ষা')} what={t('Two small pieces of steel', 'लोहे के दो छोटे टुकड़े', 'লোহার দুটি ছোট টুকরো')} />
         <Tile to="letter" icon="code" name={t('Write to the DIC', 'DIC को चिट्ठी', 'DIC-কে চিঠি')} what={t('Ask for shared machines', 'साझा मशीनें माँगें', 'যৌথ মেশিন চান')} />
+        <Tile to="compare" icon="balance" name={helped()} what={joined ? t(`${joined} joined`, `${joined} जुड़े`, `${joined}টি যোগ দিয়েছে`) : t('Workshops that joined, beside similar ones that did not', 'जुड़े हुए कारख़ाने, और वैसे ही जो नहीं जुड़े', 'যাঁরা যোগ দিয়েছেন, আর তেমনই যাঁরা দেননি')} />
       </div>
       <h2>{t('Keep it safe', 'सँभालकर रखें', 'যত্নে রাখুন')}</h2>
       <p class="said" role="status">{said.value}</p>

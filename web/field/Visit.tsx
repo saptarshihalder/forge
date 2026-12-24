@@ -1,9 +1,10 @@
 import { useSignal } from '@preact/signals';
 import { useEffect } from 'preact/hooks';
 import { ladder, setUp, worthChecking } from '../../engine/ladder.ts';
+import type { Count } from '../../engine/twins.ts';
 import { world } from '../data.ts';
 import { Busy, Machines, named } from './parts.tsx';
-import { chance, here, newId, place, showDate, t, today, visits, type Visit } from './store.ts';
+import { chance, here, keep, newId, place, showDate, t, today, visits, type Visit } from './store.ts';
 
 const fresh = (): Visit => ({ id: newId(), date: today(), district: place.value, name: '', phone: '', type: '', caps: [], count: {}, free: 0.5, owes: [], owed: [] });
 
@@ -43,9 +44,15 @@ export function VisitView() {
   const set = (x: Partial<Visit>) => ((v.value = { ...v.value, ...x }), (said.value = ''));
   const type = world.types.get(v.value.type), usual = (id: string) => ['core', 'common', 'some'].includes(type?.has.get(id) ?? '');
   const first = world.caps.filter((c) => (type ? usual(c.id) : ['machine', 'sheet'].includes(c.family)) || next.includes(c.index) || v.value.caps.includes(c.id));
+  // The first count is part of the visit; later ones are made on the comparison page.
+  const [count1, ...later] = v.value.counts ?? [];
+  const count = (x: { people?: number; sales?: number }) => {
+    set({ counts: [{ ...(count1 ?? { date: today() }), ...x } as Count, ...later] });
+  };
+  const num = (s: string) => (s === '' ? undefined : Number(s));
   const save = (e: Event) => {
     e.preventDefault();
-    visits.value = [...visits.value.filter((o) => o.id !== v.value.id), { ...v.value, name: v.value.name.trim(), district: place.value }];
+    keep([...visits.value.filter((o) => o.id !== v.value.id), { ...v.value, name: v.value.name.trim(), district: place.value, counts: v.value.counts?.filter((c) => c.people !== undefined) }]);
     said.value = t(`Saved ${v.value.name}.`, `${v.value.name} सहेज लिया।`, `${v.value.name} সেভ হয়েছে।`);
     v.value = fresh();
     scrollTo({ top: 0 });
@@ -68,6 +75,10 @@ export function VisitView() {
             {[...world.types.values()].map((x) => <option value={x.id}>{named({ en: x.name, hi: x.hi, bn: x.bn })}</option>)}
           </select>
         </div>
+        <div class="grid">
+          <div class="field"><label for="v-people">{t('People working here, owner too', 'मालिक समेत कितने लोग', 'মালিকসহ কতজন কাজ করেন')}</label><input id="v-people" type="number" inputMode="numeric" min="1" required={count1?.sales !== undefined} value={count1?.people ?? ''} onInput={(e) => count({ people: num(e.currentTarget.value) })} /></div>
+          <div class="field"><label for="v-sales">{t('Sales last month, if they will say', 'पिछले महीने की बिक्री, अगर बताएँ', 'গত মাসের বিক্রি, যদি বলেন')}</label><input id="v-sales" type="number" inputMode="numeric" min="0" placeholder="₹" value={count1?.sales ?? ''} onInput={(e) => count({ sales: num(e.currentTarget.value) })} /></div>
+        </div>
         <fieldset class="field">
           <legend>{t('What machines are here? Tap once for each.', 'यहाँ कौन-सी मशीनें हैं? हर एक के लिए एक बार दबाएँ।', 'এখানে কী কী মেশিন আছে? প্রতিটির জন্য একবার চাপুন।')}</legend>
           <Machines first={first.map((c) => c.id)} n={Object.fromEntries(v.value.caps.map((c) => [c, v.value.count?.[c] ?? 1]))} set={(n) => set({ caps: Object.keys(n).filter((c) => n[c] > 0), count: n })} />
@@ -84,7 +95,7 @@ export function VisitView() {
           <li key={x.id}>
             <span><b>{x.name}</b> {showDate(x.date)}</span>
             <button type="button" class="link" onClick={() => ((v.value = x), scrollTo({ top: 0 }))}>{t('Change', 'बदलें', 'বদলান')}</button>
-            <button type="button" class="link" onClick={() => confirm(t(`Delete ${x.name}?`, `${x.name} हटाएँ?`, `${x.name} মুছবেন?`)) && (visits.value = visits.value.filter((o) => o.id !== x.id))}>{t('Delete', 'हटाएँ', 'মুছুন')}</button>
+            <button type="button" class="link" onClick={() => confirm(t(`Delete ${x.name}?`, `${x.name} हटाएँ?`, `${x.name} মুছবেন?`)) && keep(visits.value.filter((o) => o.id !== x.id))}>{t('Delete', 'हटाएँ', 'মুছুন')}</button>
           </li>
         ))}
       </ul>

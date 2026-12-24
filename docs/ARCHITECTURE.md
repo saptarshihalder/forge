@@ -72,6 +72,10 @@ complete an order for a thousand, so never wait for a particular shop.
 
 **Clearing.** Cancelling the most debt without changing anyone's net position is a minimum-cost flow.
 
+**Twins.** Did joining help? Each workshop that joined is set beside a similar one, chosen from the first counts
+only and then kept. The range is the exact one from Wilcoxon's signed-rank test. It needs five pairs, and one
+runaway shop can't carry it.
+
 **Twenty years.** A random walk whose size is fitted to four censuses. Two cleverer models failed their
 tests and were dropped. [The record](HISTORY.md).
 
@@ -81,8 +85,8 @@ tests and were dropped. [The record](HISTORY.md).
 WebGL2 shader: shapes become a height map, the height map is lit, and heat spreads through it. Where
 WebGL2 is missing, plain flat drawings stand in.
 
-The kit is one page with a home screen: what to make, plan an order, visit, bills, test, letter. The walkthrough swaps in a made-up
-workshop, saves nothing while it runs, and puts the real records back.
+The kit is one page with a home screen: what to make, plan an order, visit, bills, test, letter, did it
+help. The two walkthroughs swap in made-up workshops, save nothing while they run, and put the real records back.
 
 The kit saves to the browser's storage. A service worker keeps a copy, so it opens without signal.
 
@@ -90,7 +94,7 @@ The kit saves to the browser's storage. A service worker keeps a copy, so it ope
 
 | Command | What it shows |
 |---|---|
-| `npm test` | 63 tests, including brute force on small cases |
+| `npm test` | 72 tests, including brute force on small cases |
 | `python research/verify.py engine.json` | the engine's answers, recomputed by different methods in Python |
 | `python research/holdout.py` | how well beliefs predict clusters they were not told about |
 | `node research/backtest.ts` | the twenty-year ranges against districts and years they were not fitted to |

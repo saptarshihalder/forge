@@ -6,6 +6,7 @@ import { chances, how, ladder, plan, setUp, type Verb } from '../../engine/ladde
 import { outlook, output } from '../../engine/returns.ts';
 import { world } from '../data.ts';
 import { count, list, lower, money } from '../format.ts';
+import { result } from './Compare.tsx';
 import { bills, chance, here, order, place, rs, tests, today } from './store.ts';
 
 const BUDGETS = [1, 5, 15, 50];
@@ -30,7 +31,7 @@ export function LetterView() {
     return () => clearTimeout(wait);
   }, [budget.value, chance.value]);
   const x = d.value, dist = world.district(place.value), seen = here.value.length, passed = tests.value.filter((q) => judge(q.readings).holds !== null).length;
-  const c = clear(bills.value), made = order.value.lots.reduce((s, l) => s + (l.good ?? 0), 0);
+  const c = clear(bills.value), made = order.value.lots.reduce((s, l) => s + (l.good ?? 0), 0), r = result.value;
   const done = [
     seen > 0 && `visited ${seen} workshop${seen > 1 ? 's' : ''} and listed their machines`,
     passed > 0 && `tested ${passed} workshop${passed > 1 ? 's' : ''} with measured test pieces`,
@@ -59,6 +60,11 @@ export function LetterView() {
             By our estimate this takes {dist.name} from about {x.from} of 40 common products to about {x.to}
             {x.gains.length > 0 && <>. The largest gains are in {list(x.gains)}</>}. If these find buyers, that should add about {money(x.money[1].fresh)} a year in wages and profit, somewhere between {money(x.money[0].fresh)} and {money(x.money[2].fresh)}. The workshops themselves would need about {money(x.money[1].plant + x.money[1].stock)} more for ordinary machines, sheds and steel. These are planning figures. Prices are good to about 40% either way, and quotations will follow.
           </p>
+          {r.range && (
+            <p>
+              We also compared {r.pairs} workshops that joined with {r.pairs} similar ones that did not. At least ninety days later, for every 100 people at the start, those that joined had {Math.abs(Math.round(r.typical))} {r.typical < 0 ? 'fewer' : 'more'} than the others. The likely range is {Math.round(r.range[0])} to {Math.round(r.range[1])}{r.range[0] <= 0 && r.range[1] >= 0 && ', so it is too early to say that joining helped'}.
+            </p>
+          )}
           <p>We would be glad to show you the workshops and the records.</p>
           <p class="from">{who.value || 'Name and phone'}</p>
         </article>

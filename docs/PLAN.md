@@ -8,7 +8,7 @@ database. They will talk to someone who can make ₹50,000 of debt disappear, or
 
 | Days | Do | Count it as done when | Stop and find out why if |
 |---|---|---|---|
-| 1 to 20 | **Knock on 30 doors.** Ten minutes each. Offer first: put their machines into *What should I make?* and leave them the answer. Ask what is on the kit's "ask first" list, whom they owe, who owes them. | 30 visits saved, most with at least one bill | fewer than 10 will answer |
+| 1 to 20 | **Knock on 30 doors.** Ten minutes each. Offer first: put their machines into *What should I make?* and leave them the answer. Ask how many people work there, what is on the kit's "ask first" list, whom they owe, who owes them. | 30 visits saved, most with at least one bill | fewer than 10 will answer |
 | 15 to 35 | **Cancel one circle of bills.** Confirm each sum with both sides, print the notices, sign. | every firm in one circle has signed | nobody has signed by day 35 |
 | 25 to 50 | **Test 12 shops.** Two small pieces each, measured with a borrowed micrometer. | 12 results, and each shop has its copy | two people measuring one piece disagree by more than the gauge error |
 | 40 to 70 | **Build the missing machine.** In Howrah, probably a pressure test rig at about ₹90,000, paid for by the shops that will use it. | it passes a part a buyer already trusts, and fails one with a leak | the shops won't share the cost: they may not need it |
@@ -42,6 +42,13 @@ re-ranks its questions after every visit, by how much the answer would improve t
 - Read [Law and money](LEGAL.md) before the first signature.
 - Have a native speaker check the Hindi and Bangla forms before the first print.
 - Pay for the steel in the test pieces. The shop is giving you its time.
+
+## Did it help?
+
+Count people at every first visit, before anyone joins. The kit gives each workshop that takes work a twin that
+has not, and says when to count both again: ninety days after it joined, so after this plan ends. Aim
+for twenty pairs. Five is the least that gives any answer. If more workshops want in than you can take,
+toss a coin for who goes first. [How to do it](WALKTHROUGH.md#did-it-help).
 
 ## After ninety days
 

@@ -5,6 +5,7 @@ import { believe, type Survey } from '../../engine/belief.ts';
 import { agree, type Claim } from '../../engine/clearing.ts';
 import type { Maker } from '../../engine/job.ts';
 import { hireable, type Workshop } from '../../engine/shop.ts';
+import { pairUp, type Count } from '../../engine/twins.ts';
 import { GAUGES, type CouponId, type Reading } from '../../engine/coupon.ts';
 import { world } from '../data.ts';
 
@@ -23,6 +24,11 @@ export interface Visit {
   /** rupees */
   owes: { who: string; amount: number }[];
   owed: { who: string; amount: number }[];
+  /** people and sales, each time they were asked */
+  counts?: Count[];
+  /** the day they joined, and the similar workshop they are compared with */
+  joined?: string;
+  twin?: string;
 }
 export interface Test {
   id: string;
@@ -134,6 +140,8 @@ export const showDate = (d: string) => (d ? new Date(`${d}T12:00`).toLocaleDateS
 export const rs = (n: number) => `₹${Math.round(n).toLocaleString('en-IN')}`;
 
 export const here = computed(() => visits.value.filter((v) => v.district === place.value));
+/** Change the visits. Whoever has joined gets a similar workshop to be compared with. */
+export const keep = (vs: Visit[]) => (visits.value = pairUp(vs));
 export const names = computed(() => [...new Set([mine.value.name, ...visits.value.flatMap((v) => [v.name, ...[...v.owes, ...v.owed].map((x) => x.who)]), ...tests.value.map((x) => x.shop)])].filter(Boolean).sort());
 
 const surveys = computed((): Survey[] => [...Map.groupBy(here.value.filter((v) => v.type), (v) => v.type)].map(([type, vs]) => {
@@ -174,10 +182,12 @@ export function saveFile() {
 export function addFile(text: string): number | null {
   try {
     const k = JSON.parse(text) as Partial<Kit>, text2 = (x: unknown) => typeof x === 'string';
+    const isDay = (x: unknown) => text2(x) && /^\d{4}-\d\d-\d\d$/.test(x as string), some = (n: unknown) => Number.isFinite(n) && (n as number) >= 0;
+    const counted = (v: Visit) => (v.counts ?? []).every((c) => isDay(c.date) && some(c.people) && (c.sales === undefined || some(c.sales))) && (v.joined === undefined || isDay(v.joined)) && (v.twin === undefined || text2(v.twin));
     const debt = (x: { who: unknown; amount: unknown }) => text2(x?.who) && Number.isFinite(x.amount);
     const vs = k.visits ?? [], ts = k.tests ?? [];
     if (!k.visits && !k.tests) return null;
-    if (!vs.every((v) => text2(v.id) && text2(v.name) && text2(v.type) && world.districts.some((d) => d.id === v.district) && v.caps.every((c) => world.caps.some((x) => x.id === c)) && v.owes.every(debt) && v.owed.every(debt))) return null;
+    if (!vs.every((v) => text2(v.id) && text2(v.name) && text2(v.type) && world.districts.some((d) => d.id === v.district) && v.caps.every((c) => world.caps.some((x) => x.id === c)) && v.owes.every(debt) && v.owed.every(debt) && counted(v))) return null;
     if (!ts.every((x) => text2(x.id) && text2(x.shop) && ['T1', 'M1', 'S1'].includes(x.coupon) && x.readings.every((r) => Number.isFinite(r.size) && Number.isFinite(r.got) && r.gauge in GAUGES))) return null;
     const newV = vs.filter((v) => !visits.value.some((o) => o.id === v.id)), newT = ts.filter((x) => !tests.value.some((o) => o.id === x.id));
     // On a new phone the file is this person's own copy, so their workshop and order come back too.
@@ -185,9 +195,17 @@ export function addFile(text: string): number | null {
       const w = whole(k), good = Object.entries(w.mine.machines).every(([c, n]) => world.capIds.has(c) && Number.isFinite(n)) && Array.isArray(w.order.lots) && Array.isArray(w.order.custom.steps);
       if (good) [mine.value, order.value] = [w.mine, w.order];
     }
-    visits.value = [...visits.value, ...newV];
+    // The same workshop on two phones: put its counts together.
+    let more = 0;
+    const both = visits.value.map((o) => {
+      const v = vs.find((x) => x.id === o.id), extra = (v?.counts ?? []).filter((c) => !o.counts?.some((x) => x.date === c.date));
+      if (!v || (!extra.length && (o.joined || !v.joined))) return o;
+      more++;
+      return { ...o, counts: [...(o.counts ?? []), ...extra].sort((a, b) => (a.date < b.date ? -1 : 1)), joined: o.joined ?? v.joined, twin: o.twin ?? v.twin };
+    });
+    keep([...both, ...newV]);
     tests.value = [...tests.value, ...newT];
-    return newV.length + newT.length;
+    return newV.length + newT.length + more;
   } catch {
     return null;
   }

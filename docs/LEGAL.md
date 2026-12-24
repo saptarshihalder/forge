@@ -70,6 +70,6 @@ to every buyer.
 
 ## People's records
 
-The kit keeps names, phones and debts on the phone and sends nothing. Whoever shares an exported file
+The kit keeps names, phones, sales and debts on the phone and sends nothing. Whoever shares an exported file
 is responsible for it. Get consent, collect only what you need, and delete on request. The Digital
 Personal Data Protection Act, 2023 may apply once this is more than a class project.
